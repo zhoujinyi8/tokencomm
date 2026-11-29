@@ -1,0 +1,22 @@
+{
+  "passed": 11,
+  "failed": 0,
+  "checks": [
+    "fixed-geometry clean container accepted",
+    "short input classified before native call",
+    "oversize input refused",
+    "damaged header retained as parser erasure",
+    "unexpected dimensions refused",
+    "failure denominator retained; conditional mean labeled",
+    "erasure metric imputation refused",
+    "setup failure cannot masquerade as channel erasure",
+    "duplicate frame refused",
+    "nonfinite decoded metric refused",
+    "all-erasure group has no quality mean"
+  ],
+  "helper_sha256": "407a39cbda9e1e542622592f21dd68aa303fb9bcf5fe6b3a4711c9318365029e",
+  "test_sha256": "2bed377be1ff8c942a1380d9c2d3c0d74a6c63b6b01705a84e69d76188d8cd4c",
+  "new_pure_checks": 11,
+  "prior_pure_checks": 60,
+  "total_pure_checks": 71
+}

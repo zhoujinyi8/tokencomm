@@ -47,3 +47,4 @@ jobs:
         python -c "from test_imagenet100_manifest import verify; result = verify(); assert result['passed'] == 9 and result['failed'] == 0; print(result)"
         python -c "from test_cheng_rate_selection import verify; result = verify(); assert result['passed'] == 9 and result['failed'] == 0; print(result)"
         python -c "from test_cheng_byte_transport import verify; result = verify(); assert result['passed'] == 8 and result['failed'] == 0; print(result)"
+        python -c "from test_cheng_endpoint_policy import verify; result = verify(); assert result['passed'] == 11 and result['failed'] == 0; print(result)"
