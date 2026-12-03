@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-28T18:02:02.318267+00:00",
+  "source_sha256": "ef5f65ec4c5b9b07052536ff18689b26db4f270970313d974f225f74d822e9ba",
+  "base_plan_sha256": "20ace1687f40bd66836ffa562ec0f5a802c685cfcf99c51f49468e9d88c35699",
+  "indices": [
+    250,
+    251
+  ],
+  "variants": [
+    "unaltered",
+    "append_zero",
+    "append_55"
+  ],
+  "suffix_bytes_per_stream": 8192,
+  "decoder_threads": 4,
+  "selection": "Post-hoc mechanism probe of previously observed same-input discrepancy: fixed image0/trial0/9dB, plus same-image clean positive control. No performance estimation.",
+  "hypothesis": "Compare suffix perturbations beyond received entropy bytes; this can guide stream-exhaustion investigation but does not uniquely identify a root cause or repair the receiver.",
+  "original_received_bytes_overwritten": false,
+  "child_total_timeout_seconds": 360,
+  "quality_curve_claim": false,
+  "paper_baseline_ready": false
+}

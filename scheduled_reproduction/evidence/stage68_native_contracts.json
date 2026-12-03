@@ -1,0 +1,18 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    "native bulk roundtrip including bypass symbols",
+    "empty stream refused by both APIs",
+    "short stream refused by both APIs",
+    "unaligned stream refused by both APIs",
+    "bulk exhaustion refused before read",
+    "stream exhaustion refused before read",
+    "interleaved instances restore their active bounds",
+    "decoder reuse resets bounds and state"
+  ],
+  "binary_sha256": "aee84a4fd36f82e5bb511c3af0e96d6f3d9e5859c9e2f1364d676e016220e030",
+  "test_sha256": "fad2b84aaa3a56aa94a51956d355cd7542ba117e59b4adf6caaad44fec78acfe",
+  "native_extension_executed": true,
+  "model_inference_performed": false
+}

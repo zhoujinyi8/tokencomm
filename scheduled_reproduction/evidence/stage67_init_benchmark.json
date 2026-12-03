@@ -1,0 +1,7 @@
+{
+  "total_seconds": 51.655999999988126,
+  "model_setup_seconds": 0.9839999999967404,
+  "setup_threads": 1,
+  "all_state_tensors_equal": true,
+  "checkpoint_sha256": "9d06fe8d363b12b18916997469a3076858cab1c73a5d9e7edf00e9107d90c2d7"
+}
