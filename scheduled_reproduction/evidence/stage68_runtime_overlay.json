@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-29T11:35:33.442714+00:00",
+  "science_plan_sha256": "65601b4d1be7444fba6f27ba7f62148e7fec98aba0b303bd5290e32d51c8f651",
+  "original_runner_sha256": "91ae243f1ca57a93282d6c6459e6c25106dd3298f9cde88b46f82e4a18972261",
+  "runner_sha256": "a8c8262519498a6934ac6f0a12bd8affd925bb1056113d55117186e91bb1824b",
+  "reason": "CompressAI eager imports caused the alternate backend identity assertion to fail before any model result. Bind already imported google decoder and encoder aliases explicitly.",
+  "attempt1_model_results": 0,
+  "owned_process_tree_stopped": false,
+  "science_policy_changed": false,
+  "clean_acceptance_changed": false,
+  "decoder_deadlines_changed": false,
+  "attempt1_worker_exit_code": 1,
+  "attempt1_exited_before_stop_attempt": true
+}
