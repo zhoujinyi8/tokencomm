@@ -2,6 +2,8 @@
 
 ## Stage 81 · Matched three-seed class ablation, trial 1
 
+[Sensitivity after excluding the shared reception](reports/TokCom_stage81_overlap.md) · The 80 other archived receptions still share the same ten development images. The historical seed gives a +0.01649 CLIP class effect at 8 dB on those four trials, compared with -0.00112 on trial 1. This is a post hoc check, not additional generation. Run `python verify_stage81_overlap.py` for the cross-check.
+
 [Chinese report](reports/TokCom_stage81_trial1.md) · [Figure](reports/TokCom_stage81_trial1.svg)
 
 60 fresh class-free MaskGIT outputs and 60 matched supplied-class controls. Ten images, two SNRs, three seeds and one stored reception per image and SNR. Each original seed reproduced the historical output and both dummy-label probes passed. This is the first balanced subset of the planned 300 class-free runs. It must not be counted twice.

@@ -87,3 +87,8 @@ jobs:
         python report_stage81_cmi.py --out "$RUNNER_TEMP/three-seeds"
         cmp "$RUNNER_TEMP/three-seeds/TokCom_stage81_trial1.md" ../../../reports/TokCom_stage81_trial1.md
         cmp "$RUNNER_TEMP/three-seeds/TokCom_stage81_trial1.svg" ../../../reports/TokCom_stage81_trial1.svg
+    - name: Cross-check the other four historical trials and bounded resume plan
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_window
+        python verify_stage81_overlap.py
