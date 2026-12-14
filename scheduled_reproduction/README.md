@@ -1,5 +1,13 @@
 # Scheduled TokCom reproduction
 
+## Stage 81 · Matched three-seed class ablation, trial 1
+
+[Chinese report](reports/TokCom_stage81_trial1.md) · [Figure](reports/TokCom_stage81_trial1.svg)
+
+60 fresh class-free MaskGIT outputs and 60 matched supplied-class controls. Ten images, two SNRs, three seeds and one stored reception per image and SNR. Each original seed reproduced the historical output and both dummy-label probes passed. This is the first balanced subset of the planned 300 class-free runs. It must not be counted twice.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_stage81_cmi.py --trial1`. The public replay recounts paired ID transitions and recomputes the image-level intervals without weights. The archive study below uses five receive trials with a single seed. Its first-seed records overlap this panel.
+
 ## Stage 81 · Class information and packet masks at six SNRs
 
 [Chinese report](reports/TokCom_stage81_factorial.md) · [Figure](reports/TokCom_stage81_factorial.svg)

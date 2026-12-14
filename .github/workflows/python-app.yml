@@ -79,3 +79,11 @@ jobs:
         python report_stage81_factorial.py --out "${{ runner.temp }}/factorial"
         cmp "${{ runner.temp }}/factorial/TokCom_stage81_factorial.md" ../../../reports/TokCom_stage81_factorial.md
         cmp "${{ runner.temp }}/factorial/TokCom_stage81_factorial.svg" ../../../reports/TokCom_stage81_factorial.svg
+    - name: Verify the matched trial 1 class ablation and rebuild its report
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_cmi
+        python verify_stage81_cmi.py --trial1
+        python report_stage81_cmi.py --out "$RUNNER_TEMP/three-seeds"
+        cmp "$RUNNER_TEMP/three-seeds/TokCom_stage81_trial1.md" ../../../reports/TokCom_stage81_trial1.md
+        cmp "$RUNNER_TEMP/three-seeds/TokCom_stage81_trial1.svg" ../../../reports/TokCom_stage81_trial1.svg

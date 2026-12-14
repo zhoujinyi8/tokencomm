@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parent
 SEEDS=[20261124,20261125,20261126]
 SNRS=[6,8]
 NAMES=['residual_ter','psnr_raw','lpips_normalized','clip_clipped']
-TRIALS={79:[1],80:[0,1,2,3,4]}
+TRIALS={79:[1],80:[0,1,2,3,4],81:[0,1,2,3,4]}
 MASK=(1<<256)-1
 
 
@@ -27,8 +27,8 @@ def stem(s,i,t):
     return f'snr{0 if s==6 else 4}_image{i:02d}_trial{t}'
 
 
-def validate(doc,stage):
-    trials=TRIALS[stage]
+def validate(doc,stage,trials=None):
+    if trials is None:trials=TRIALS[stage]
     check(doc['stage']==stage and doc['trials']==trials and doc['seeds']==SEEDS,'protocol')
     grid=set(product(SNRS,range(10),trials,SEEDS))
     rows={}
@@ -98,15 +98,17 @@ def variation(y):
                 rms_trial_of_seed_means=label(np.sqrt(trials_within)) if y.shape[1]>1 else None)
 
 
-def summarize(doc,stage):
-    rows=validate(doc,stage)
-    trials=TRIALS[stage]
+def summarize(doc,stage,trials=None):
+    if trials is None:trials=TRIALS[stage]
+    rows=validate(doc,stage,trials)
     draws=np.random.default_rng(7906).integers(0,10,size=(20000,10))
     report=dict(stage=stage,images=10,physical_receptions=20*len(trials),generations=len(rows),
                 generation_seeds=SEEDS,trials=trials,by_snr={},
                 convention='Original 10 development images, one per class. Mean over seeds and trials within each image, then over equally weighted images. Percentile 95% pointwise bootstrap resamples paired images, preserving all trials and seeds (20000 draws, seed 7906). No multiplicity correction. Descriptive, not generalization to ImageNet100.',
                 variation_definition='RMS within-reception generation variation includes seed interactions. Trial RMS uses trial-specific means over three seeds, centered within each image. Both use population denominators for the observed grid.',
                 limits='Fixed generation seeds. Receiver CRC with supplied class. No receiver side information cost or independent holdout test. Trial indices paired across SNR do not imply identical noise.')
+    if stage==81:
+        report['limits']='No class provided. Receiver CRC with fixed seeds. Development images only. Trial identifiers match across SNR but noise need not.'
     means={}
     for s in SNRS:
         group=[rows[s,i,t,z] for i,t,z in product(range(10),trials,SEEDS)]

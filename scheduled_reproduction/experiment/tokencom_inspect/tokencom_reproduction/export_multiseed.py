@@ -32,18 +32,30 @@ def bitmap(mask):
     return np.packbits(mask.reshape(256),bitorder='big').tobytes().hex()
 
 
-def export(stage):
+def export(stage,trial1=False):
     base='stage'+str(stage)
     plan=RUN/(base+'_plan.json')
     p=read(plan)
-    a=read(RUN/(base+'_token_audit.json'))
-    q=read(RUN/(base+'_score_summary.json'))
+    tag=base+('_trial1' if trial1 else '')
+    if trial1:
+        check(stage==81,'subset identity')
+        p.update(cases=[c for c in p['cases'] if c['trial']==1],trials=[1],expected_cases=60)
+    a=read(RUN/(tag+'_token_audit.json'))
+    q=read(RUN/(tag+'_score_summary.json'))
     check(a['all_checks_passed'] and q['complete'] and a['plan_sha256']==q['plan_sha256']==sha(plan),'incomplete')
     check(len(p['cases'])==len(a['case_sha256'])==len(q['case_sha256'])==p['expected_cases'],'coverage')
     check(q['stage62_seed_exact_ids']==p['expected_cases']//3,'historical baseline differs')
     rows=[]
     signals={}
     ids={}
+    if stage==81:
+        check(p['path']=='receiver_crc_without_cmi' and p['class_mode']==0,'unconditional arm')
+        parent=read(RUN/'stage80_token_audit.json',p['stage80_audit_sha256'])
+        check(parent['all_checks_passed'] and parent['plan_sha256']==p['stage80_plan_sha256'],'parent audit')
+        parent_rows=read(RUN/'stage80_public_rows.json',p['stage80_public_sha256'])
+        by_key={r['key']:r for r in parent_rows['rows']}
+        check(p['cases']==[c for c in read(RUN/'stage80_plan.json',p['stage80_plan_sha256'])['cases']
+                           if c['trial'] in p['trials']],'grid')
     for c in p['cases']:
         k,stem=c['key'],c['stem']
         receipt=RUN/(base+'_cases')/(k+'.json')
@@ -68,13 +80,26 @@ def export(stage):
             out.update(after_bits=bitmap(y!=tx))
             for kind in ('direct','generated'):
                 out[kind]={m:score[kind][m] for m in METRICS}
+            if stage==81:
+                prior=RUN/'stage80_cases'/(k+'.json')
+                ref=read(prior,parent['case_sha256'][k])
+                check(all(ref[t]==c[t] for t in c) and sha(prior.with_suffix('.npz'))==ref['array_sha256'],k)
+                with np.load(prior.with_suffix('.npz'),allow_pickle=False) as old:
+                    supplied=old['ids'].reshape(-1).astype('<i4')
+                check(hashlib.sha256(supplied.tobytes()).hexdigest()==ref['ids_sha256'] and
+                      bitmap(supplied!=tx)==by_key[k]['after_bits'] and out['direct']==by_key[k]['direct'],k)
+                out.update(changed_vs_cmi_bits=bitmap(y!=supplied),dropped_steps=r['dropped_steps'],
+                           dummy_label=r['dummy_label'],probe_999_exact=r['probe_999_exact'])
             rows.append(out)
     for stem,group in ids.items():
         check(sorted(group)==p['seeds'],stem)
         signals[stem]['changed']={f'{x}_vs_{y}':bitmap(group[x]!=group[y]) for x,y in combinations(sorted(group),2)}
     doc=dict(stage=stage,plan_sha256=sha(plan),seeds=p['seeds'],trials=p['trials'],rows=rows,signals=signals,
              source='Recorded 256-position masks and equality indicators in canonical token order, packed MSB first. Each hexadecimal digit represents four Boolean flags. No image or token values. Quality metrics are from independent local VQGAN decoding. Receiver CRC plus supplied class, equal image weights.')
-    target=RUN/(base+'_public_rows.json')
+    if stage==81:
+        doc.update(stage80_public_sha256=p['stage80_public_sha256'],
+                   source='Receiver CRC, no class, dummy 0. MSB-first bitmaps mark original and residual errors, masks and ID differences between seeds and versus matched stage80 supplied-class outputs. Metrics from independent local VQGAN decoding. No images or raw token values.')
+    target=RUN/(tag+'_public_rows.json')
     raw=(json.dumps(doc,separators=(',',':'),allow_nan=False)+'\n').encode()
     if target.exists():check(target.read_bytes()==raw,'output differs')
     else:target.write_bytes(raw)
@@ -83,5 +108,7 @@ def export(stage):
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser()
-    cli.add_argument('stage',type=int,choices=(79,80))
-    export(cli.parse_args().stage)
+    cli.add_argument('stage',type=int,choices=(79,80,81))
+    cli.add_argument('--trial1',action='store_true',help='Stage81 matched single-reception subset')
+    opts=cli.parse_args()
+    export(opts.stage,opts.trial1)

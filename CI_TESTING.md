@@ -19,3 +19,5 @@ Stage 79 adds 18 lightweight unit checks plus a paired replay of 60 development 
 Stage 80 adds 10 lightweight unit checks plus a paired replay of 300 development generations from published scores and position indicators. This requires no weights. The full panel includes the first 60 once. Repeated seeds are not independent images.
 
 Stage 81 adds 28 pure checks, a replay of all 300 archived receptions, and a byte comparison for the regenerated report and figure. This single-seed replay uses stage62 scores. It does not count as new generation or as evidence of a finished three-seed ablation.
+
+The trial 1 subset adds ten checks for paired class changes, crossed seed consistency and image-level uncertainty. It replays 60 matched pairs, 20 historical controls and two placeholder records. Only the local run uses the weights. Total protocol tests across all stages: 179.
