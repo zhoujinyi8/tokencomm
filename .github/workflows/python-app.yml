@@ -104,3 +104,10 @@ jobs:
         for file in TokCom_stage81_trials01.md TokCom_stage81_trials01.svg TokCom_stage81_trials01_120_pairs.csv; do
           cmp "$RUNNER_TEMP/class01/$file" "../../../reports/$file"
         done
+    - name: Rebuild exploratory image results for 80 unanimous outputs
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_unanimous test_stage81_vote_receiver
+        mkdir -p "$RUNNER_TEMP/unanimous"
+        python verify_stage81_unanimous.py --out "$RUNNER_TEMP/unanimous"
+        cmp "$RUNNER_TEMP/unanimous/TokCom_stage81_unanimous.md" "../../../reports/TokCom_stage81_unanimous.md"

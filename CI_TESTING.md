@@ -25,3 +25,5 @@ The trial 1 subset adds ten checks for paired class changes, crossed seed consis
 Four additional planning tests cover partial, complete and malformed resume grids, bringing the protocol total to 183. The overlap replay excludes trial 1 from historical comparisons, while retaining the original ten image clusters.
 
 The two-trial stage81 replay adds 45 focused tests for the 228 total protocol checks. It rebuilds 120 matched pairs from 40 stored receptions, audits controls and token transitions and checks byte-identical report, SVG and CSV exports. The ten image clusters are retained during resampling.
+
+The unanimous receiver supplement adds 15 tests for a total of 243 protocol checks. CI audits its 80 saved score rows and reruns the paired statistics using the same 10 images. It byte-compares the reconstructed supplement. Neural image scoring itself requires the local weights and raw inputs.

@@ -2,6 +2,8 @@
 
 ## Stage 81 · Cumulative class comparison, trials 0 and 1
 
+[Supplementary image scores for unanimous replacement](reports/TokCom_stage81_unanimous.md) · In each class condition, replace a CRC-masked position only if all three candidate IDs agree. The 80 scored outputs use the same 40 stored receptions. This is an exploratory receiver rule chosen after inspecting token errors. It adds no new independent images or primary generation pairs. Run `python verify_stage81_unanimous.py --out .` in the experiment directory to rebuild the supplement from the public metrics.
+
 [Chinese report](reports/TokCom_stage81_trials01.md) · [Paired figure](reports/TokCom_stage81_trials01.svg) · [120 matched rows](reports/TokCom_stage81_trials01_120_pairs.csv)
 
 We added 60 class-free outputs for trial 0 and retained the 60 from trial 1 exactly once. This brings coverage to **120 of 300 pairs** on 40 saved receptions. Trials 2–4 remain. Each trial holds ten development images at both SNRs with three fixed generation seeds. For each output the paired control uses the same CRC mask and seed with the true class supplied. The reference seed reproduces all 10,240 historical token IDs in the class-free arm.
