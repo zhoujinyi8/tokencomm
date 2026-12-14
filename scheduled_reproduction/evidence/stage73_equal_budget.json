@@ -1,0 +1,555 @@
+{
+  "stage": 73,
+  "script_sha256": "0b19e0d318ac242b43aef66236be4191d55acf553aa37616c71691bbe5f7c872",
+  "audit_sha256": "eec7c3d127b55b34ad458e9b53464d609d2759f0ae23c48309da8db1f8bd73ed",
+  "method": "Post-hoc paired hard-budget sensitivity. Before round 1 reserve floor(initial_data_packets * percent / 100) slots per frame, each 26 forward QAM. Metadata costs count against this same reservation. Only whole rounds. No slot pooling. Per-packet cap 32.",
+  "assumptions": "Correct reliable control. Cost one or two transmissions per started 5 metadata bytes. This is a charge sensitivity, not simulated control reliability. Reverse channel airtime excluded. Same 300 development frames.",
+  "checked_first_acceptance_against_all_recorded_caps": true,
+  "by_metadata_copies_then_budget_percent": {
+    "1": {
+      "100": {
+        "frames": 300,
+        "total_reserved_qam": 535080,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 0,
+            "damaged": 0,
+            "erased": 300,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 0,
+            "damaged": 0,
+            "erased": 300,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 0,
+            "damaged": 0,
+            "erased": 300,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          }
+        }
+      },
+      "125": {
+        "frames": 300,
+        "total_reserved_qam": 666120,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 79,
+            "damaged": 0,
+            "erased": 221,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 84,
+            "damaged": 0,
+            "erased": 216,
+            "gained_exact_vs_packet": 6,
+            "lost_exact_vs_packet": 1
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 67,
+            "damaged": 0,
+            "erased": 233,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 13
+          }
+        }
+      },
+      "150": {
+        "frames": 300,
+        "total_reserved_qam": 801840,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 152,
+            "damaged": 0,
+            "erased": 148,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 150,
+            "damaged": 0,
+            "erased": 150,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 2
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 147,
+            "damaged": 0,
+            "erased": 153,
+            "gained_exact_vs_packet": 2,
+            "lost_exact_vs_packet": 7
+          }
+        }
+      },
+      "175": {
+        "frames": 300,
+        "total_reserved_qam": 933660,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 199,
+            "damaged": 0,
+            "erased": 101,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 197,
+            "damaged": 0,
+            "erased": 103,
+            "gained_exact_vs_packet": 2,
+            "lost_exact_vs_packet": 4
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 197,
+            "damaged": 0,
+            "erased": 103,
+            "gained_exact_vs_packet": 2,
+            "lost_exact_vs_packet": 4
+          }
+        }
+      },
+      "200": {
+        "frames": 300,
+        "total_reserved_qam": 1070160,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 227,
+            "damaged": 0,
+            "erased": 73,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 228,
+            "damaged": 0,
+            "erased": 72,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 233,
+            "damaged": 0,
+            "erased": 67,
+            "gained_exact_vs_packet": 7,
+            "lost_exact_vs_packet": 1
+          }
+        }
+      },
+      "250": {
+        "frames": 300,
+        "total_reserved_qam": 1336920,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 267,
+            "damaged": 0,
+            "erased": 33,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 269,
+            "damaged": 0,
+            "erased": 31,
+            "gained_exact_vs_packet": 2,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 269,
+            "damaged": 0,
+            "erased": 31,
+            "gained_exact_vs_packet": 4,
+            "lost_exact_vs_packet": 2
+          }
+        }
+      },
+      "300": {
+        "frames": 300,
+        "total_reserved_qam": 1605240,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 292,
+            "damaged": 1,
+            "erased": 7,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 293,
+            "damaged": 0,
+            "erased": 7,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 297,
+            "damaged": 0,
+            "erased": 3,
+            "gained_exact_vs_packet": 6,
+            "lost_exact_vs_packet": 1
+          }
+        }
+      },
+      "350": {
+        "frames": 300,
+        "total_reserved_qam": 1872000,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 299,
+            "damaged": 1,
+            "erased": 0,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 299,
+            "damaged": 0,
+            "erased": 1,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 300,
+            "damaged": 0,
+            "erased": 0,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 0
+          }
+        }
+      },
+      "400": {
+        "frames": 300,
+        "total_reserved_qam": 2140320,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 299,
+            "damaged": 1,
+            "erased": 0,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 26,
+            "exact": 299,
+            "damaged": 0,
+            "erased": 1,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 130,
+            "exact": 300,
+            "damaged": 0,
+            "erased": 0,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 0
+          }
+        }
+      }
+    },
+    "2": {
+      "100": {
+        "frames": 300,
+        "total_reserved_qam": 535080,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 0,
+            "damaged": 0,
+            "erased": 300,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 0,
+            "damaged": 0,
+            "erased": 300,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 0,
+            "damaged": 0,
+            "erased": 300,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          }
+        }
+      },
+      "125": {
+        "frames": 300,
+        "total_reserved_qam": 666120,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 79,
+            "damaged": 0,
+            "erased": 221,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 76,
+            "damaged": 0,
+            "erased": 224,
+            "gained_exact_vs_packet": 2,
+            "lost_exact_vs_packet": 5
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 50,
+            "damaged": 0,
+            "erased": 250,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 29
+          }
+        }
+      },
+      "150": {
+        "frames": 300,
+        "total_reserved_qam": 801840,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 152,
+            "damaged": 0,
+            "erased": 148,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 146,
+            "damaged": 0,
+            "erased": 154,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 6
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 129,
+            "damaged": 0,
+            "erased": 171,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 23
+          }
+        }
+      },
+      "175": {
+        "frames": 300,
+        "total_reserved_qam": 933660,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 199,
+            "damaged": 0,
+            "erased": 101,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 194,
+            "damaged": 0,
+            "erased": 106,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 6
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 182,
+            "damaged": 0,
+            "erased": 118,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 17
+          }
+        }
+      },
+      "200": {
+        "frames": 300,
+        "total_reserved_qam": 1070160,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 227,
+            "damaged": 0,
+            "erased": 73,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 226,
+            "damaged": 0,
+            "erased": 74,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 1
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 221,
+            "damaged": 0,
+            "erased": 79,
+            "gained_exact_vs_packet": 4,
+            "lost_exact_vs_packet": 10
+          }
+        }
+      },
+      "250": {
+        "frames": 300,
+        "total_reserved_qam": 1336920,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 267,
+            "damaged": 0,
+            "erased": 33,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 267,
+            "damaged": 0,
+            "erased": 33,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 1
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 264,
+            "damaged": 0,
+            "erased": 36,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 4
+          }
+        }
+      },
+      "300": {
+        "frames": 300,
+        "total_reserved_qam": 1605240,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 292,
+            "damaged": 1,
+            "erased": 7,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 293,
+            "damaged": 0,
+            "erased": 7,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 295,
+            "damaged": 0,
+            "erased": 5,
+            "gained_exact_vs_packet": 4,
+            "lost_exact_vs_packet": 1
+          }
+        }
+      },
+      "350": {
+        "frames": 300,
+        "total_reserved_qam": 1872000,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 299,
+            "damaged": 1,
+            "erased": 0,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 299,
+            "damaged": 0,
+            "erased": 1,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 300,
+            "damaged": 0,
+            "erased": 0,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 0
+          }
+        }
+      },
+      "400": {
+        "frames": 300,
+        "total_reserved_qam": 2140320,
+        "policies": {
+          "packet": {
+            "reserved_metadata_qam_per_frame": 0,
+            "exact": 299,
+            "damaged": 1,
+            "erased": 0,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "crc32_early": {
+            "reserved_metadata_qam_per_frame": 52,
+            "exact": 299,
+            "damaged": 0,
+            "erased": 1,
+            "gained_exact_vs_packet": 0,
+            "lost_exact_vs_packet": 0
+          },
+          "ecc_early": {
+            "reserved_metadata_qam_per_frame": 260,
+            "exact": 300,
+            "damaged": 0,
+            "erased": 0,
+            "gained_exact_vs_packet": 1,
+            "lost_exact_vs_packet": 0
+          }
+        }
+      }
+    }
+  },
+  "paper_baseline_ready": false
+}

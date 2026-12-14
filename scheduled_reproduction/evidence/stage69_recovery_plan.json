@@ -1,0 +1,15 @@
+{
+  "started_utc": "2026-12-14T10:01:04.702067+00:00",
+  "source_grid_sha256": "e58285dd135b8170f7dc8ec9688a489d9e9fe8dcc8525dcf978e4ebbbed85f92",
+  "plan_sha256": "86d33f1fa2331aef9a5a14ecf207a345484ccba630e31613d1282e164787f845",
+  "original_worker_sha256": "60403df196a032869744f79fa5f0daa4820605a3f71216b374a030a08c9724f9",
+  "files_verified": 155,
+  "checkpoint_targets": {
+    "lambda_00015": "9d06fe8d363b12b18916997469a3076858cab1c73a5d9e7edf00e9107d90c2d7",
+    "lambda_00025": "d793af364b04a7acb5680ae186b3155d8c76cf72ccba88acb182a39e9211d5ca",
+    "lambda_00040": "8353e2f05d71f580ed30b30e8efab400fdc72ef18ba0bb5dcc2f29ce76a1ec4f"
+  },
+  "restore_rule": "Exact SHA-256, all 100 history rows, 10 containers and 10 decoded pixel hashes per arm. Never replace an existing file.",
+  "no_reselection": true,
+  "script_sha256": "d797939acc6e22dd8ab81615bf566724aeae3f3445555d9ab33c323c67bfe2d8"
+}

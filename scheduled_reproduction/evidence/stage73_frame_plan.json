@@ -1,0 +1,41 @@
+{
+  "stage": 73,
+  "study": "Post-hoc response to known stage70 case 19. Same ten development images, 5 trials, 6 SNRs.",
+  "inputs": {
+    "stage66_transport_plan.json": "ea772f966d429357627a759eff947c550a74b16962cbe5178462dde79a6267ec",
+    "stage70_header_manifest.json": "6404485ee0d2325630aa63058b9fbcd6a5cfd9b4b8c8270e16f531d8de2abff6",
+    "stage70_crc_admission_audit.json": "fda7c3e9ccbdd9f3b788fa2a5faf8d9b295dd175fd1aa2456b187abaad06d231",
+    "stage70_crc_admission_cases.json": "abd426156298e12e343df8060a6ceccf67a6189611afc7a3433e34489b099fef"
+  },
+  "code": {
+    "stage73_frame_check.py": "065c5f05e2041f1ee2ab7347cf12dc9bb723aa617d5770a1e9fcf725fd4e2f70",
+    "cheng_byte_transport.py": "a6942c03ba5de217a47a197dae92ace1142e0ca249f101485fc3caa418d06630",
+    "cheng_endpoint_policy.py": "407a39cbda9e1e542622592f21dd68aa303fb9bcf5fe6b3a4711c9318365029e",
+    "cheng_stream_container.py": "8a5ebdbe708e3c1d299d1affcb5cafe04b9c0904e5b09ce998ffec8491f2bfbe"
+  },
+  "mode_extra_metadata_bytes": {
+    "packet": 0,
+    "crc32": 4,
+    "crc32_early": 4,
+    "ecc": 24,
+    "ecc_early": 24
+  },
+  "maximum_attempts": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "transport": "Preserve the original length and checkpoint control path. Assume reliable, correctly bound metadata delivered there before round 1. No physical observations of this additional traffic.",
+  "frame_check": "CRC-32/ISO-HDLC over unpadded CH65, big-endian. ECC appends four 5-byte parity vectors on zero-padded 40-bit packets, GF(256) polynomial 0x11d. Row k=0..3 sums (packet_index+1)^k times each byte lane, field arithmetic. Limit 255 packets.",
+  "receiver": "At terminal round (or each round for early modes), check frame even with remaining packet-CRC failures. ECC first attempts unique correction of up to two packet positions, then checks parity, CRC32 and CH65 geometry. Packet control requires all packet CRCs and geometry.",
+  "stopping": "Retry only packets still failing CRC11. Early frame success ACKs all remaining packets through scheduled feedback. Otherwise stop on all packet ACKs or at cap, fail closed if no valid frame. No oracle-only attempts or frame retransmission.",
+  "cost": "Charge 26 forward QAM symbols and one logical receiver feedback per packet attempt, even on erased frames. Also report an optimistic equivalent adding 26 symbols per started 5 metadata bytes once, without metadata losses, control headers or feedback airtime. Not a measured joint channel cost.",
+  "limits": "No security/authentication or collision guarantee. No fresh channel draws, image decoding, test split or paper baseline. This cannot establish population error rates."
+}

@@ -48,3 +48,9 @@ jobs:
         python -c "from test_cheng_rate_selection import verify; result = verify(); assert result['passed'] == 9 and result['failed'] == 0; print(result)"
         python -c "from test_cheng_byte_transport import verify; result = verify(); assert result['passed'] == 8 and result['failed'] == 0; print(result)"
         python -c "from test_cheng_endpoint_policy import verify; result = verify(); assert result['passed'] == 11 and result['failed'] == 0; print(result)"
+        python -c "from test_stage70_replay import verify; result = verify(); assert result['passed'] == 9 and result['failed'] == 0; print(result)"
+        python -c "from test_stage71_receiver import verify; result = verify(); assert result['passed'] == 10 and result['failed'] == 0; print(result)"
+        python -m unittest test_stage72_policies test_stage73_frame_check test_stage74_perceptual test_stage75_statistics
+    - name: Recompute 20 holdout contrasts and uncertainty intervals from public evidence
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: python verify_stage75_published.py

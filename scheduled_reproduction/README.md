@@ -2,7 +2,19 @@
 
 This folder preserves the recurring reproduction work separately from the repository's earlier experiments. Stage numbering and results here belong to this folder's own sequence.
 
-## Current status
+## Checkpoint reconstruction, receiver diagnostics and paired uncertainty (stages 69–75)
+
+[Progress report in Chinese](reports/TokCom_复现实验进展_2026-12-14.md) · [Token definitions and SNR curves](reports/TokCom_stage69_token_metrics.md) · [Paired 8 dB intervals](reports/TokCom_stage75_holdout_intervals.md) · [Paper and author clarification](reports/TokCom_阶段69论文对齐核查_2026-12-14.md)
+
+All three local Cheng rate-grid checkpoints were regenerated from the pinned stock model in a separate directory. All 300 optimization records, 30 calibration containers, 30 reference pixel hashes and three checkpoint hashes match the archived grid. There was no reselection. The old stage68 startup failure and the original stage67 decoder instability are retained. Bounded decoding must pass the 110-image pixel-identity gate before either corrupt phase. The stage72 policy plan covers 900 coordinates and 596 distinct payloads. A plan alone provides no image-quality result.
+
+The [author clarification](https://github.com/liqiao19/TokenCom_Code/issues/1#issuecomment-7255616211) distinguishes masked correct positions divided by all positions from residual token error. Stage69 recounts 614,400 positions from 900 development receptions. Stage75 revisits all 500 stored holdout receptions, clustering trials within image and bootstrapping within each class. All three exploratory soft gates improve the three quality endpoints and reduce token identity on this sample. No gate was selected on the holdout. Run `python verify_stage75_published.py` inside `experiment/tokencom_inspect/tokencom_reproduction` with NumPy for an asset-free replay of all 20 intervals.
+
+Stage70 reconstructs 900 containers and independently checks 4,500 CRC decisions. Stage71 explains why equal success totals concealed 26 discordant corrupted inputs. Stage73 tests a post hoc frame-check extension, with 15,000 independently checked settings. The equal-budget analysis charges for control metadata but assumes its reliable delivery. The actual control link and feedback airtime remain unmeasured. These experiments do not establish the original paper's ImageNet100 data, complete resource protocol or published curves.
+
+Local execution requires the matching original research assets, raw channel records and native build. To reconstruct missing Cheng weights in an unstarted replica, use `rebuild_stage69_grid.py` then `verify_stage69_recovery.py`. The gated worker chain is `resume_stage69.py`, followed by `verify_stage71_progress.py --require-complete`. On the recorded stage70 inputs, run `run_stage72_policies.py --prepare` once, then `run_stage72_policies.py --run`, `audit_stage72_policies.py`, and `evaluate_stage74_perceptual.py` using the appropriate frozen environments. Existing runs must be preserved. Raw images, local paths, model weights and binary outputs stay outside this snapshot.
+
+## Earlier evaluation
 
 Author VQGAN/MaskGIT weights and demo PHY have been exercised on ten development images across five receptions. Exact token counts, original-image PSNR, LPIPS and CLIP are recorded with explicit input conventions. CRC recovery can reduce exact token accuracy; soft-channel selection gives small development-image quality changes that require new-data validation.
 
@@ -125,6 +137,6 @@ All 52 native inputs (50 corrupt eligible streams and two clean positive control
 
 A separate 12-case perfect-metadata diagnostic replaces only the header, leaves received entropy bytes untouched, and records its unaccounted metadata assumption. A new header-only CRC-ARQ policy is independently replayed on all 300 saved PHY traces with explicit forward-symbol and logical-feedback accounting, but no image-quality claim. Exact paper data identities, author recipe and complete resource protocol remain open. Eleven new pure policy checks bring CI protocol checks to 71. See stage67 source/audit/report receipts. Full paper reproduction remains incomplete.
 
-## Boundary diagnostic and missing checkpoint (stage 68)
+## Historical status at stage 68, before checkpoint reconstruction
 
 A separately named native diagnostic backend passes 8 local native checks and a 1000-case complete entropy compatibility corpus with 2000 truncated-input rejections. The incomplete first tiny-sequence corpus and both startup failures remain documented. Model compatibility is NOT established: the exact stage66 checkpoint is missing. Zero of 110 planned clean-image checks have completed; damaged-input replay is gated on all clean checks passing. The stage67 scientific reproducibility gate remains failed. No training, PHY simulation or holdout selection was performed. See stage68 session status and report. Full paper reproduction remains incomplete.
