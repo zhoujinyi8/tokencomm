@@ -2,6 +2,16 @@
 
 This folder preserves the recurring reproduction work separately from the repository's earlier experiments. Stage numbering and results here belong to this folder's own sequence.
 
+## Selective retransmission, coverage and image quality
+
+[Coverage, cost and conditional quality](reports/TokCom_重传与图像质量_2026-12-14.md) · [SNR breakdown](reports/TokCom_stage77_transport.svg)
+
+All 900 policy coordinates are accounted for. They contain 596 distinct received containers. On the same 300 channel records, header protection produced 81 finite images, header plus z produced 148, and the equal-packet front control produced 76. Respectively 11, 12 and 14 containers were byte-exact. All 169 distinct finite input and image pairs have PSNR, LPIPS and CLIP scores.
+
+Adding z protection retained all 81 original successes and added 67. The cost increased by 79.65 forward QAM symbols per frame on average, without a feedback airtime model. On the 81 shared successes only seven input payloads changed. The paired PSNR delta was +0.1452 dB. Separate conditional means are affected by the different coverage. This is a Cheng development diagnostic, not a paper curve.
+
+Run `python verify_stage77_transport.py` inside the snapshot experiment directory to reconstruct per-SNR counts, costs and paired quality from the public coordinates and scores. Use `python plot_stage77_transport.py --input ../../../evidence/stage72_policy_audit.json --output transport.svg` to rebuild the figure.
+
 ## Paired replays and reference intervention (stage 76)
 
 [Controlled TokCom and Cheng results](reports/TokCom_解码重放与参考答案对照_2026-12-14.md) · [256-position map](reports/TokCom_stage76_positions.svg)

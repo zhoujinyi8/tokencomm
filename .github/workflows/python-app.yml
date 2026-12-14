@@ -57,3 +57,6 @@ jobs:
     - name: Verify paired receiver outcomes and controlled MaskGIT probe counts
       working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
       run: python verify_stage76_public.py
+    - name: Recount 900 transport decisions and conditional image scores
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: python verify_stage77_transport.py
