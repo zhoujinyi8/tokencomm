@@ -17,3 +17,5 @@ Stages 69–75 extend the 71 checks above with 9 packet replay checks, 10 receiv
 Stage 79 adds 18 lightweight unit checks plus a paired replay of 60 development generations from published scores and position indicators. This requires no weights. The full panel includes the first 60 once. Repeated seeds are not independent images.
 
 Stage 80 adds 10 lightweight unit checks plus a paired replay of 300 development generations from published scores and position indicators. This requires no weights. The full panel includes the first 60 once. Repeated seeds are not independent images.
+
+Stage 81 adds 28 pure checks, a replay of all 300 archived receptions, and a byte comparison for the regenerated report and figure. This single-seed replay uses stage62 scores. It does not count as new generation or as evidence of a finished three-seed ablation.

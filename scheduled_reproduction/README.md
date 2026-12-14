@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## Stage 81 · Class information and packet masks at six SNRs
+
+[Chinese report](reports/TokCom_stage81_factorial.md) · [Figure](reports/TokCom_stage81_factorial.svg)
+
+Archival analysis of the single stage62 seed. All 300 stored receptions from ten development images are paired across class present/absent and receiver CRC/reference packet masks. At 6 dB, supplying the class improved CLIP by 0.07212 under CRC. The same difference at 8 dB was 0.01296. The class contrast is different from the gain over direct decoding. No new inference is included in these estimates.
+
+Run `python verify_stage81_factorial.py` in `experiment/tokencom_inspect/tokencom_reproduction` to replay 196 paired estimates from 1,500 stored method scores and position flags. `python report_stage81_factorial.py` rebuilds the figure and report.
+
+A separate matched three-seed run is defined in `evidence/stage81_plan.json`. It uses a dummy label with w=0, a hook checking every transformer call and two alternate-label probes. The 300 planned coordinates are matched to stage80 at 6 and 8 dB. Progress must be read from the audited outputs, never inferred from the plan.
+
 ## Paired 6 and 8 dB seed experiment (stage 80)
 
 [Chinese report](reports/TokCom_stage80_multiseed.md) · [Figure](reports/TokCom_stage80_multiseed.svg)
