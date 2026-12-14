@@ -60,3 +60,8 @@ jobs:
     - name: Recount 900 transport decisions and conditional image scores
       working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
       run: python verify_stage77_transport.py
+    - name: Verify multiseed panel 79 and its paired image statistics
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage79_inputs test_multiseed_public
+        python verify_multiseed.py 79

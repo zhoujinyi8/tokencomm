@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## Paired 6 and 8 dB seed experiment (stage 79)
+
+[Chinese report](reports/TokCom_stage79_multiseed.md) · [Figure](reports/TokCom_stage79_multiseed.svg)
+
+All 60 generation cells and 20 distinct saved receptions are complete on ten development images. Three fixed MaskGIT seeds per CRC mask with the supplied class. The original seed reproduced all 20 reference outputs at the ID level. No new channel simulation or tuning on the sealed holdout.
+
+At 6 and 8 dB, respectively, two different seeds changed an average of 125.27 and 37.80 of 256 IDs. The public replay uses MSB-first equality bitmaps and per-image scores, with 20,000 paired image bootstrap draws. Seeds and receive trials are repeated observations of the same images.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_multiseed.py 79` with NumPy. This verifies reported counts, paired differences and uncertainty against the published evidence. Running the model needs the matching local inputs, environment and original weights. The full paper dataset and feedback accounting remain unresolved.
+
 This folder preserves the recurring reproduction work separately from the repository's earlier experiments. Stage numbering and results here belong to this folder's own sequence.
 
 ## Selective retransmission, coverage and image quality

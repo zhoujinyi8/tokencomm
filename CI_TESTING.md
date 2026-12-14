@@ -13,3 +13,5 @@ The separate `Verify reproduction protocol contracts` step imports nine lightwei
 The native rANS/CDF checks, actual Cheng coding, fresh-process decoding and gradient/rate pilots require local source builds, checkpoints and image assets; their separately audited receipts do not turn the 11 deselected asset integration tests into passing tests.
 
 Stages 69–75 extend the 71 checks above with 9 packet replay checks, 10 receiver checks and 23 unittest cases (5 policy comparisons, 7 frame checks, 5 perceptual checks and 6 statistical or token-definition checks). All 113 checks are independent of root pytest. The subsequent evidence replay recomputes all 20 paired contrasts and uncertainty intervals from the published stage47 image means and stage75 class coordinates. It cannot verify the underlying withheld images or local neural inference.
+
+Stage 79 adds 18 lightweight unit checks plus a paired replay of 60 development generations from published scores and position indicators. This requires no weights. The full panel includes the first 60 once. Repeated seeds are not independent images.
