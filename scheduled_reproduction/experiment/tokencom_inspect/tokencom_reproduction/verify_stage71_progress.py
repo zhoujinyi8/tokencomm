@@ -62,8 +62,13 @@ def verify_phase(phase, plan, base, backend, runner, supervisor):
         check(read_json(path.with_suffix(".ready.json")) == identity and
               all(row[k] == val for k, val in identity.items()), path)
         verified(ROOT / normalized(case["path"]), case["sha256"])
+        # A Windows monotonic tick may span a whole early EOF rejection.
+        # Keep the measured zero and require a recorded boundary error in that case.
+        elapsed = row["elapsed_seconds"]
         check(row["model_state_unchanged"] is True and
-              0 < row["elapsed_seconds"] < plan["decode_timeout_seconds"], path)
+              0 <= elapsed < plan["decode_timeout_seconds"] and
+              (elapsed > 0 or (row["outcome"] == "boundary_eof"
+                               and row.get("error", "").startswith("boundary_eof:"))), path)
         if row["outcome"] == "decoded_finite":
             data = verified(path.with_suffix(".npz"), row["array_sha256"])
             with np.load(io.BytesIO(data), allow_pickle=False) as arr:
@@ -92,6 +97,7 @@ def verify_phase(phase, plan, base, backend, runner, supervisor):
         check(observed == expected_lines, f"Mismatch in new stdout for {phase}")
     return dict(verified=len(rows), required=len(ids), outcomes=counts, worker_pid=worker["pid"],
                 max_elapsed_seconds=max((v["elapsed_seconds"] for v in rows), default=None),
+                zero_tick_eof_rejections=sum(v["elapsed_seconds"] == 0 for v in rows),
                 progress_verified=final)
 
 

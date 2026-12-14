@@ -1,0 +1,153 @@
+{
+  "stage": 76,
+  "audit_sha256": "aa372137d110cf1d41b7dcf9350953f6732ced4c5aa76d4e4074a412c0f45eb8",
+  "plan_sha256": "e4f98a083325b49a73ee26dcce244fe6ac8fd86681e6401ba5d135ecfda612bd",
+  "source_checks": {
+    "generated_image_line": 579,
+    "orig_code_read_lines": [
+      580,
+      583
+    ],
+    "reference_read_only_after_generated_image": true,
+    "class_mapping_sha256": "c463d298c7c946c457966af37b5812aa35ea6fa3a7eff5e4c5f91a7b3d7e10d1",
+    "mapping_pinned_by_replay_plan": false
+  },
+  "trace": {
+    "crc_failed_packets": 34,
+    "oracle_failed_packets": 21,
+    "crc_mask_from_saved_first_attempt_flags": true,
+    "crc_recomputed_from_wire_bits": false
+  },
+  "expected_steps": 22,
+  "matching_encoder_ids": 2560,
+  "source_images_checked": 10,
+  "full_weight_hashes_rechecked": true,
+  "historical_psnr_raw": 18.778950721692794,
+  "reconstructed_call_inputs": {
+    "original": {
+      "initial_int64_sha256": "1a4f356d73f1d6c29cd12091e37e917e19ba29d291771143514bb972b7ace311",
+      "mask_bool_sha256": "eac25b495d62303a1573703a301bb6564512c000dcea0863a7f8e76bd50b066f",
+      "reference_int64_sha256": "93caf2d8eb253430473065153d6c67105b84671bc457928e10cee5bfc2e656d7",
+      "label": 0,
+      "w": 1,
+      "seed": 20261124,
+      "generation_parameters": {
+        "step": 32,
+        "sm_temp": 1.3,
+        "randomize": "linear",
+        "r_temp": 7,
+        "sched_mode": "arccos"
+      }
+    },
+    "shifted_reference": {
+      "initial_int64_sha256": "1a4f356d73f1d6c29cd12091e37e917e19ba29d291771143514bb972b7ace311",
+      "mask_bool_sha256": "eac25b495d62303a1573703a301bb6564512c000dcea0863a7f8e76bd50b066f",
+      "reference_int64_sha256": "54e07f6a4eb1bdc45f88ad9722344dd52f96829728d4aad4893c9be03f755d4d",
+      "label": 0,
+      "w": 1,
+      "seed": 20261124,
+      "generation_parameters": {
+        "step": 32,
+        "sm_temp": 1.3,
+        "randomize": "linear",
+        "r_temp": 7,
+        "sched_mode": "arccos"
+      }
+    },
+    "next_seed": {
+      "initial_int64_sha256": "1a4f356d73f1d6c29cd12091e37e917e19ba29d291771143514bb972b7ace311",
+      "mask_bool_sha256": "eac25b495d62303a1573703a301bb6564512c000dcea0863a7f8e76bd50b066f",
+      "reference_int64_sha256": "93caf2d8eb253430473065153d6c67105b84671bc457928e10cee5bfc2e656d7",
+      "label": 0,
+      "w": 1,
+      "seed": 20261125,
+      "generation_parameters": {
+        "step": 32,
+        "sm_temp": 1.3,
+        "randomize": "linear",
+        "r_temp": 7,
+        "sched_mode": "arccos"
+      }
+    }
+  },
+  "input_errors": 33,
+  "masked_positions": 136,
+  "input_unmasked_errors": 0,
+  "runtime_call_arguments_recorded": false,
+  "numeric_pixels_recorded": false,
+  "pixel_hashes_recomputed": false,
+  "raw_psnr_recomputed": false,
+  "no_independent_model_forward": true,
+  "single_development_case_only": true,
+  "full_paper_reproduction_complete": false,
+  "receipt_sha256": {
+    "stage76_replay_summary.json": "bd673e9a86285c8697c1d42ad7e7ef06f4db1fad1ad946afacfdd4445808f0dd",
+    "stage76_probe_ids.npz": "53851b79842e5b7f38d42c901a708ef45dbe992b24fad21b159866f901ed0c21",
+    "stage76_case_original.json": "9e35ea72f8ba8044a09e88c16aaed0911f433fc2a863fbcbd905f2a4eaf60a34",
+    "stage76_case_shifted_reference.json": "973052ab82794767104b812ffa07ae3a6f73e64ac83a9550c13fca4b5776f5d9",
+    "stage76_case_next_seed.json": "63047bc7fdcbb6e5b2ae763dfa29859ebf795e6fb9e9402228bfa597bdb797c5"
+  },
+  "integrity_passed": true,
+  "token_metrics_recomputed": true,
+  "pixel_digest_comparison_only": true,
+  "verified_rows": {
+    "original": {
+      "name": "original",
+      "offset": 0,
+      "seed": 20261124,
+      "generated_id_sha256": "502465173c333ab8fd20763ad7609d01fd33fbd3d913a97414fc4fa8e7cba299",
+      "masked_positions": 136,
+      "correct_masked_against_supplied_reference": 13,
+      "correct_masked_against_true_ids": 13,
+      "residual_wrong_against_true_ids": 123,
+      "changed_ids_vs_historical": 0,
+      "reference_ter_af": 0.05078125,
+      "residual_token_error_rate": 0.48046875,
+      "true_accuracy_within_mask": 0.09558823529411764,
+      "erroneous_unmasked_positions": 0,
+      "recorded_psnr_raw": 18.778950721692794,
+      "recorded_pixel_sha256": "9d70906fc9301de56d80b280c22df448457fabfa2582ce0afa49b64f65f34ab6"
+    },
+    "shifted_reference": {
+      "name": "shifted_reference",
+      "offset": 1,
+      "seed": 20261124,
+      "generated_id_sha256": "502465173c333ab8fd20763ad7609d01fd33fbd3d913a97414fc4fa8e7cba299",
+      "masked_positions": 136,
+      "correct_masked_against_supplied_reference": 0,
+      "correct_masked_against_true_ids": 13,
+      "residual_wrong_against_true_ids": 123,
+      "changed_ids_vs_historical": 0,
+      "reference_ter_af": 0.0,
+      "residual_token_error_rate": 0.48046875,
+      "true_accuracy_within_mask": 0.09558823529411764,
+      "erroneous_unmasked_positions": 0,
+      "recorded_psnr_raw": 18.778950721692794,
+      "recorded_pixel_sha256": "9d70906fc9301de56d80b280c22df448457fabfa2582ce0afa49b64f65f34ab6"
+    },
+    "next_seed": {
+      "name": "next_seed",
+      "offset": 0,
+      "seed": 20261125,
+      "generated_id_sha256": "8816a246e77026b54d0072522e9a28814d9fda14e384d86d35408e1e1b663eb5",
+      "masked_positions": 136,
+      "correct_masked_against_supplied_reference": 14,
+      "correct_masked_against_true_ids": 14,
+      "residual_wrong_against_true_ids": 122,
+      "changed_ids_vs_historical": 122,
+      "reference_ter_af": 0.0546875,
+      "residual_token_error_rate": 0.4765625,
+      "true_accuracy_within_mask": 0.10294117647058823,
+      "erroneous_unmasked_positions": 0,
+      "recorded_psnr_raw": 19.587614837307886,
+      "recorded_pixel_sha256": "96017355505e1104da1975a7822ce8724a771d6cbbecb1ca25adffba3eaa0806"
+    }
+  },
+  "historical_ids_exact": true,
+  "historical_psnr_delta": 0.0,
+  "shifted_reference_changed_ids": 0,
+  "shifted_reference_same_recorded_pixel_hash": true,
+  "seed_changed_ids": 122,
+  "seed_changed_recorded_pixel_hash": true,
+  "interpretation": "The returned TER_af is masked matches to the supplied reference divided by 256. Residual token error uses all 256 true transmitted IDs. Calls are reconstructed from pinned source and inputs. The run did not retain invocation tensors or raw images. Pixel digests and PSNR can only be cross-checked between receipts. No general seed or quality claim."
+}

@@ -54,3 +54,6 @@ jobs:
     - name: Recompute 20 holdout contrasts and uncertainty intervals from public evidence
       working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
       run: python verify_stage75_published.py
+    - name: Verify paired receiver outcomes and controlled MaskGIT probe counts
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: python verify_stage76_public.py

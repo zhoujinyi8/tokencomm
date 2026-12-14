@@ -1,0 +1,54 @@
+{
+  "stage": 76,
+  "scope": "Single development reception, 6 dB, CRC mask with supplied class label. No new channel transmission.",
+  "key": "snr0_image00_trial0",
+  "author_sha256": {
+    "Network/transformer.py": "6153ee9608422ad6c2a6cad54974046fde43a7b9dd3c7fe60d31b6f075056c00",
+    "Network/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Network/Taming/util.py": "189b26a34460c577f98a302abd338a10dff19bd55a8baba288559753f727bd9c",
+    "Network/Taming/models/vqgan.py": "fe0a4e1aebc109426fc4ff5323d482a68a4eba0bc8df07b69053cfa9aa0c42a9",
+    "Network/Taming/modules/util.py": "c6e2fd47e584206dc47da53294dcf1a80c8303cbbb5ac65392ed8e63d879a3a2",
+    "Network/Taming/modules/diffusionmodules/model.py": "a1e8b84ff52accadaf62e43f75ede4d9e8f8a74029ef7b36ae11813a0276794e",
+    "Network/Taming/modules/vqvae/quantize.py": "70b6369f23729f2ea8c11d174e410cf00295a8076e0d9bcb118eb35aa8d3cda4",
+    "Trainer/trainer.py": "2b0b2b44bfe5eccbe52acdc3d0a7d2c0953e90db2cd286344dafcf15e3b529c9",
+    "Trainer/vit.py": "65bb6293d0f812c1dfce22dc01b64ab212042d05e7568d4ab8b5228d688d2a0c",
+    "pretrained_maskgit/VQGAN/model.yaml": "d32cf4a300712b90eaf2bcf0d52ee7eb26ec0bdc199c667207b0094cbbb18760"
+  },
+  "weights": {
+    "pretrained/official_tokcom/last.ckpt": "e38a3aed8c86e8d47436f611325b3a23888cab70a0cc56c13cd84e8d4aab6e71",
+    "pretrained/official_tokcom/MaskGIT_ImageNet_256.pth": "74b38fa16c92da3db79f9aac3c9d0d2ef5cb6ea283c48908213f10d786304462"
+  },
+  "runner_sha256": "bc8f8b6bbabe369d35a9ca5fa87ceacf51404356abc5432a4845b1059a068f18",
+  "input_hashes": {
+    "stage26_official_demo_tokens.npz": "cf1e038f146e2778afa4c66f75cc35e2369bab134ada6034e8462464c0ef64ca",
+    "stage76_restored_vq_tokens.npz": "cf1e038f146e2778afa4c66f75cc35e2369bab134ada6034e8462464c0ef64ca",
+    "stage62_matched_recovery/snr0_image00_trial0.json": "cbe351103e1a7fa6b9650f061997ef3fe3444220821816e8e01a9432836623e0",
+    "stage62_matched_recovery/snr0_image00_trial0.npz": "dfcdb74e2fd983abfa0a7649f30b3c58b7700c9b9fff3bdb683adf4f60d1ff2c",
+    "stage61_matched_padded_inputs/snr0_image00_trial0.npz": "2daf97a3f28927c06b73d640789d5f174714367986917c66c0d01360f9d9d07b",
+    "stage61_matched_padded_recovery_plan.json": "b7bf8a3c94c9a7fd7f0fe341ed69a6c09fd2f5cd19bb780b0759dd9fdafa24e9"
+  },
+  "encoder_sha256": "0d4ec9a322329d6d718bf474d54b79a72ece296f9086a260ee2fec24256d1149",
+  "encoder_images": 10,
+  "matching_ids": 2560,
+  "token_array_sha256": "aecb0738cdb7f2d232575aee14bb0d8d6d48267a3e3bf6cf3c7b76234c6f1637",
+  "source_and_metadata_equal": true,
+  "conditions": [
+    {
+      "name": "original",
+      "offset": 0,
+      "seed": 20261124
+    },
+    {
+      "name": "shifted_reference",
+      "offset": 1,
+      "seed": 20261124
+    },
+    {
+      "name": "next_seed",
+      "offset": 0,
+      "seed": 20261125
+    }
+  ],
+  "intervention": "Add one modulo 1024 to all orig_code positions in the shifted arm. Keep receiver CRC mask, class, init_code and seed fixed. Score every arm against the actual transmitted IDs as well as its own supplied reference.",
+  "endpoints": "Check exact output IDs against the historical arm, compare generated pixel hashes and returned TER_af. Seed sensitivity is descriptive for one input only."
+}

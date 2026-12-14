@@ -2,6 +2,16 @@
 
 This folder preserves the recurring reproduction work separately from the repository's earlier experiments. Stage numbering and results here belong to this folder's own sequence.
 
+## Paired replays and reference intervention (stage 76)
+
+[Controlled TokCom and Cheng results](reports/TokCom_解码重放与参考答案对照_2026-12-14.md) · [256-position map](reports/TokCom_stage76_positions.svg)
+
+The recovered VQGAN exactly reproduced 2,560 IDs on ten development images. At the first 6 dB receiver-CRC coordinate, MaskGIT matched all historical IDs. Changing only the scoring reference left generated IDs and pixels unchanged while the returned statistic moved from 13/256 to zero. Changing only the seed changed 122 IDs. An independent VQ decoder reproduced all three pixel digests. This is one controlled example with supplied class information.
+
+Clean compatibility passed on 110/110 images. Two separate bounded processes replayed 50 corrupted inputs and two clean controls each. There were 0 corrupted status or pixel disagreements compared with the original decoder's 26. The bounded variant returned finite pixels on 18 corrupted frames plus 8 byte-exact frames in the 300-frame single-transmission cohort. Preserve erasures in the denominator. This diagnostic does not validate the original decoder, establish valid reconstruction of corrupted streams or reproduce the paper's baseline.
+
+Run `python verify_stage76_public.py` from the snapshot experiment directory for an asset-free recount. For local inference the original assets are required. Re-encode with `cache_stage26_official_tokens.py` to `runs/stage76_restored_vq_tokens.npz`, prepare and execute `stage76_tokcom_replay.py`, then run `audit_stage76_tokcom.py` and `verify_stage76_pixels.py`. Only equality indicators, aggregate results and hashes are published.
+
 ## Checkpoint reconstruction, receiver diagnostics and paired uncertainty (stages 69–75)
 
 [Progress report in Chinese](reports/TokCom_复现实验进展_2026-12-14.md) · [Token definitions and SNR curves](reports/TokCom_stage69_token_metrics.md) · [Paired 8 dB intervals](reports/TokCom_stage75_holdout_intervals.md) · [Paper and author clarification](reports/TokCom_阶段69论文对齐核查_2026-12-14.md)
