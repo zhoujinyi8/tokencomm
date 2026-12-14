@@ -65,3 +65,9 @@ jobs:
       run: |
         python -m unittest test_stage79_inputs test_multiseed_public
         python verify_multiseed.py 79
+    - name: Verify multiseed panel 80 and its paired image statistics
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage80_inputs test_plot_stage80_multiseed
+        python verify_multiseed.py 80
+        python stage80_sensitivity.py

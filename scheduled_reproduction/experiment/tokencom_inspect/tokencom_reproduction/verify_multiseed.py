@@ -184,7 +184,11 @@ def verify(stage,folder,write=False):
 if __name__=='__main__':
     cli=argparse.ArgumentParser()
     cli.add_argument('stage',type=int,choices=(79,80))
-    cli.add_argument('--evidence',type=Path,default=ROOT.parents[2]/'evidence')
+    # A standalone archive may be unpacked close to a drive root.
+    default_evidence=ROOT/'evidence'
+    if not default_evidence.is_dir() and len(ROOT.parents)>=3:
+        default_evidence=ROOT.parents[2]/'evidence'
+    cli.add_argument('--evidence',type=Path,default=default_evidence)
     cli.add_argument('--write',action='store_true')
     args=cli.parse_args()
     verify(args.stage,args.evidence,args.write)
