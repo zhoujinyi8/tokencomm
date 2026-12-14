@@ -12,6 +12,8 @@ Adding z protection retained all 81 original successes and added 67. The cost in
 
 Run `python verify_stage77_transport.py` inside the snapshot experiment directory to reconstruct per-SNR counts, costs and paired quality from the public coordinates and scores. Use `python plot_stage77_transport.py --input ../../../evidence/stage72_policy_audit.json --output transport.svg` to rebuild the figure.
 
+A fresh three-process replay compared each of the 596 payloads against the first run. Identical finite pixels on 169 inputs, matching erasure status and error on 427, and 0 differences. This is repeatability for the frozen payloads. It does not establish correctness of corrupted images. See `evidence/stage78_replay_audit.json`.
+
 ## Paired replays and reference intervention (stage 76)
 
 [Controlled TokCom and Cheng results](reports/TokCom_解码重放与参考答案对照_2026-12-14.md) · [256-position map](reports/TokCom_stage76_positions.svg)

@@ -1,0 +1,31 @@
+{
+  "stage": 78,
+  "plan_sha256": "82bba8c22ab2c72d512f3e0bb151dbb2a3b0ac48adf64405af5cadb1cda4994b",
+  "audit_code_sha256": "cbaa03ca6c6f707f46daa77ee4f1da05bea9b66dab0c7f2eb33c56480e3de4b7",
+  "first_details_sha256": "6fcd7ecd49c5ef9a053e34d104568af59346d0d9971fabe0e476ca93d370b29c",
+  "all_worker_pids_distinct": true,
+  "independent_processes": 6,
+  "distinct_inputs": 596,
+  "policy_coordinates": 900,
+  "repeated_receipt_map_sha256": "373220177e08505a13b673fb598cd732e516b7b52dd8e2bbb285803929a9c1ab",
+  "outcome_counts": [
+    {
+      "decoded_finite": 169,
+      "boundary_eof": 378,
+      "boundary_bypass_width": 49
+    },
+    {
+      "decoded_finite": 169,
+      "boundary_eof": 378,
+      "boundary_bypass_width": 49
+    }
+  ],
+  "matches": {
+    "finite_pixels_exact": 169,
+    "same_erasure_and_error": 427
+  },
+  "discrepancies": [],
+  "affected_policy_coordinates": 0,
+  "replay_exact": true,
+  "scope": "Pairwise outcome, error message and raw float pixel equality on the same 596 byte streams. No new channel or independent images. No intrinsic correctness or general stability claim."
+}

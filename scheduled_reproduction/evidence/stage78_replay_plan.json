@@ -1,0 +1,10 @@
+{
+  "stage": 78,
+  "worker_source_sha256": "b37d107a53ec8bdd56c47caeb0e8103d9c625d3e542187212c8075924d440780",
+  "wrapper_sha256": "cd3265493c88996488d4abef21e02f938441af2cbd6908df8965194ec42741a4",
+  "base_plan_sha256": "6c29948b0395aa0f095c5f93317b097ad5e7469b4c56df4ecb61643e7d24b24b",
+  "details_sha256": "6fcd7ecd49c5ef9a053e34d104568af59346d0d9971fabe0e476ca93d370b29c",
+  "workers": 3,
+  "inputs": 596,
+  "scope": "Same inputs, order, checkpoint, backend and thread settings, three independent fresh processes. Compare every outcome, error string, state receipt and finite raw pixel hash. Not independent data or new channel trials."
+}
