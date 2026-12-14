@@ -32,14 +32,17 @@ def bitmap(mask):
     return np.packbits(mask.reshape(256),bitorder='big').tobytes().hex()
 
 
-def export(stage,trial1=False):
+def export(stage,trial1=False,*,trial=None):
     base='stage'+str(stage)
     plan=RUN/(base+'_plan.json')
     p=read(plan)
-    tag=base+('_trial1' if trial1 else '')
     if trial1:
-        check(stage==81,'subset identity')
-        p.update(cases=[c for c in p['cases'] if c['trial']==1],trials=[1],expected_cases=60)
+        check(trial is None,'duplicate trial option')
+        trial=1
+    tag=base if trial is None else base+'_trial'+str(trial)
+    if trial is not None:
+        check(stage==81 and type(trial) is int and trial in p['trials'],'subset identity')
+        p.update(cases=[c for c in p['cases'] if c['trial']==trial],trials=[trial],expected_cases=60)
     a=read(RUN/(tag+'_token_audit.json'))
     q=read(RUN/(tag+'_score_summary.json'))
     check(a['all_checks_passed'] and q['complete'] and a['plan_sha256']==q['plan_sha256']==sha(plan),'incomplete')
@@ -109,6 +112,8 @@ def export(stage,trial1=False):
 if __name__=='__main__':
     cli=argparse.ArgumentParser()
     cli.add_argument('stage',type=int,choices=(79,80,81))
-    cli.add_argument('--trial1',action='store_true',help='Stage81 matched single-reception subset')
+    group=cli.add_mutually_exclusive_group()
+    group.add_argument('--trial1',action='store_true',help='Stage81 second saved reception')
+    group.add_argument('--trial',type=int,choices=range(5),help='Stage81 single reception index')
     opts=cli.parse_args()
-    export(opts.stage,opts.trial1)
+    export(opts.stage,opts.trial1,trial=opts.trial)

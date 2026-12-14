@@ -92,3 +92,15 @@ jobs:
       run: |
         python -m unittest test_stage81_window
         python verify_stage81_overlap.py
+    - name: Replay 120 class pairs across two stored trials and compare all three reports
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_block test_stage81_prefix test_stage81_pairs_csv test_plot_stage81_prefix
+        python verify_stage81_prefix.py
+        mkdir -p "$RUNNER_TEMP/class01"
+        python report_stage81_prefix.py --evidence ../../../evidence --out "$RUNNER_TEMP/class01"
+        python plot_stage81_prefix.py --evidence ../../../evidence --output "$RUNNER_TEMP/class01/TokCom_stage81_trials01.svg"
+        python export_stage81_pairs_csv.py --evidence ../../../evidence --output "$RUNNER_TEMP/class01/TokCom_stage81_trials01_120_pairs.csv"
+        for file in TokCom_stage81_trials01.md TokCom_stage81_trials01.svg TokCom_stage81_trials01_120_pairs.csv; do
+          cmp "$RUNNER_TEMP/class01/$file" "../../../reports/$file"
+        done

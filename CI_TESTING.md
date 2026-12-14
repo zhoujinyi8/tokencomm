@@ -23,3 +23,5 @@ Stage 81 adds 28 pure checks, a replay of all 300 archived receptions, and a byt
 The trial 1 subset adds ten checks for paired class changes, crossed seed consistency and image-level uncertainty. It replays 60 matched pairs, 20 historical controls and two placeholder records. Only the local run uses the weights. Total protocol tests across all stages: 179.
 
 Four additional planning tests cover partial, complete and malformed resume grids, bringing the protocol total to 183. The overlap replay excludes trial 1 from historical comparisons, while retaining the original ten image clusters.
+
+The two-trial stage81 replay adds 45 focused tests for the 228 total protocol checks. It rebuilds 120 matched pairs from 40 stored receptions, audits controls and token transitions and checks byte-identical report, SVG and CSV exports. The ten image clusters are retained during resampling.

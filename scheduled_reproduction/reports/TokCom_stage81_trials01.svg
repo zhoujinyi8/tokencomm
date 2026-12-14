@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">TokCom 第 81 阶段｜两次接收的类别信息配对比较</title>
+  <desc id="desc">同一张开发图用相同的接收结果和生成种子比较有类别与无类别的解码结果。6 dB 首次、第二次和两次合并的 CLIP 均值差依次为 +0.073161、+0.083794、+0.078478。8 dB 首次、第二次和两次合并的 CLIP 均值差依次为 +0.011684、+0.002234、+0.006959</desc>
+  <metadata>{"stage80_public_rows.json": "d54b089f86857eb9259b6b093e11fcac697f2480e2036fe1cdc0823be6656f7f", "stage81_trial0_public_rows.json": "db71156ce0d4e39acd52b43f5a7d0fb1cab0fac9ad8ee1cd0bf3c2753bf5d31c", "stage81_trial1_public_rows.json": "12543b0fe8550341a57569c2d65d0a9ce08e4d026b3d0654e994bb59a0c5e56c"}</metadata>
+  <rect x="0" y="0" width="1920" height="1080" fill="white" />
+  <text x="48" y="46" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" text-anchor="start" fill="#007862" font-weight="700">TOKCOM     /     81     ·     CRC + CMI</text>
+  <text x="1872" y="46" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" text-anchor="end" fill="#496276" font-weight="700">阶段性结果    /    每图每档已纳入 2 次接收，共计划 5 次</text>
+  <text x="46" y="103" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="41" text-anchor="start" fill="#142F46" font-weight="700">提供真实类别后，两次接收的重建质量如何变化？</text>
+  <text x="48" y="148" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="23" text-anchor="start" fill="#496276" font-weight="400">同一组 10 张开发图    /    6 dB 和 8 dB 共 40 次接收，每次配对 3 个生成种子    /    差值 = 有类别（w = 1）− 无类别（w = 0）</text>
+  <line x1="46" y1="174" x2="1874" y2="174" stroke="#D3DFE7" stroke-width="2" />
+  <line x1="965" y1="201" x2="965" y2="844" stroke="#D3DFE7" stroke-width="1" />
+  <text x="48" y="219" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="27" text-anchor="start" fill="#142F46" font-weight="700">A    每张图的 CLIP 差值</text>
+  <circle cx="443" cy="211" r="5" fill="#2469B1" />
+  <text x="460" y="219" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#2469B1" font-weight="700">首次</text>
+  <rect x="593.4" y="206.4" width="9.2" height="9.2" fill="#B46B09" />
+  <text x="615" y="219" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#B46B09" font-weight="700">第二次</text>
+  <polygon points="765,204 772,211 765,218 758,211" fill="#142F46" stroke="white" stroke-width="1" />
+  <text x="782" y="219" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="700">两次合并</text>
+  <text x="302" y="267" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="24" text-anchor="middle" fill="#142F46" font-weight="700">6 dB</text>
+  <text x="170" y="307" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" text-anchor="middle" fill="#2469B1" font-weight="700">+0.07316</text>
+  <text x="302" y="307" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" text-anchor="middle" fill="#B46B09" font-weight="700">+0.08379</text>
+  <text x="434" y="307" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" text-anchor="middle" fill="#142F46" font-weight="700">+0.07848</text>
+  <line x1="127.0" y1="339" x2="127.0" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="127.0" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">-0.1</text>
+  <line x1="214.5" y1="339" x2="214.5" y2="797" stroke="#496276" stroke-width="1.8" />
+  <text x="214.5" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#142F46" font-weight="700">0</text>
+  <line x1="302.0" y1="339" x2="302.0" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="302.0" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">0.1</text>
+  <line x1="389.5" y1="339" x2="389.5" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="389.5" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">0.2</text>
+  <line x1="477.0" y1="339" x2="477.0" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="477.0" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">0.3</text>
+  <line x1="329.625" y1="352" x2="406.507" y2="370" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="329.625" cy="352" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 0 · 首次 CLIP 差值 +0.1315719</title>
+  </circle>
+  <rect x="401.907" y="365.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 0 · 第二次 CLIP 差值 +0.2194369</title>
+  </rect>
+  <polygon points="368.066,354 375.066,361 368.066,368 361.066,361" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 0 · 合并 CLIP 差值 +0.1755044</title>
+  </polygon>
+  <line x1="308.494" y1="398" x2="331.518" y2="416" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="308.494" cy="398" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 1 · 首次 CLIP 差值 +0.1074221</title>
+  </circle>
+  <rect x="326.91799999999995" y="411.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 1 · 第二次 CLIP 差值 +0.1337348</title>
+  </rect>
+  <polygon points="320.006,400 327.006,407 320.006,414 313.006,407" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 1 · 合并 CLIP 差值 +0.1205784</title>
+  </polygon>
+  <line x1="213.215" y1="444" x2="323.244" y2="462" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="213.215" cy="444" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 2 · 首次 CLIP 差值 -0.0014690</title>
+  </circle>
+  <rect x="318.644" y="457.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 2 · 第二次 CLIP 差值 +0.1242794</title>
+  </rect>
+  <polygon points="268.23,446 275.23,453 268.23,460 261.23,453" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 2 · 合并 CLIP 差值 +0.0614052</title>
+  </polygon>
+  <line x1="297.296" y1="490" x2="221.661" y2="508" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="297.296" cy="490" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 3 · 首次 CLIP 差值 +0.0946245</title>
+  </circle>
+  <rect x="217.061" y="503.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 3 · 第二次 CLIP 差值 +0.0081840</title>
+  </rect>
+  <polygon points="259.479,492 266.479,499 259.479,506 252.47899999999998,499" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 3 · 合并 CLIP 差值 +0.0514042</title>
+  </polygon>
+  <line x1="310.12" y1="536" x2="370.469" y2="554" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="310.12" cy="536" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 4 · 首次 CLIP 差值 +0.1092798</title>
+  </circle>
+  <rect x="365.86899999999997" y="549.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 4 · 第二次 CLIP 差值 +0.1782507</title>
+  </rect>
+  <polygon points="340.295,538 347.295,545 340.295,552 333.295,545" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 4 · 合并 CLIP 差值 +0.1437652</title>
+  </polygon>
+  <line x1="252.169" y1="582" x2="208.259" y2="600" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="252.169" cy="582" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 5 · 首次 CLIP 差值 +0.0430502</title>
+  </circle>
+  <rect x="203.659" y="595.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 5 · 第二次 CLIP 差值 -0.0071326</title>
+  </rect>
+  <polygon points="230.214,584 237.214,591 230.214,598 223.214,591" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 5 · 合并 CLIP 差值 +0.0179588</title>
+  </polygon>
+  <line x1="285.348" y1="628" x2="333.777" y2="646" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="285.348" cy="628" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 6 · 首次 CLIP 差值 +0.0809690</title>
+  </circle>
+  <rect x="329.17699999999996" y="641.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 6 · 第二次 CLIP 差值 +0.1363162</title>
+  </rect>
+  <polygon points="309.562,630 316.562,637 309.562,644 302.562,637" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 6 · 合并 CLIP 差值 +0.1086426</title>
+  </polygon>
+  <line x1="343.165" y1="674" x2="273.118" y2="692" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="343.165" cy="674" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 7 · 首次 CLIP 差值 +0.1470461</title>
+  </circle>
+  <rect x="268.518" y="687.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 7 · 第二次 CLIP 差值 +0.0669916</title>
+  </rect>
+  <polygon points="308.141,676 315.141,683 308.141,690 301.141,683" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 7 · 合并 CLIP 差值 +0.1070188</title>
+  </polygon>
+  <line x1="195.101" y1="720" x2="193.174" y2="738" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="195.101" cy="720" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 8 · 首次 CLIP 差值 -0.0221704</title>
+  </circle>
+  <rect x="188.574" y="733.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 8 · 第二次 CLIP 差值 -0.0243729</title>
+  </rect>
+  <polygon points="194.137,722 201.137,729 194.137,736 187.137,729" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 8 · 合并 CLIP 差值 -0.0232717</title>
+  </polygon>
+  <line x1="250.629" y1="766" x2="216.47" y2="784" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="250.629" cy="766" r="5" fill="#2469B1" class="paired-clip">
+    <title>6 dB · 图像 9 · 首次 CLIP 差值 +0.0412901</title>
+  </circle>
+  <rect x="211.87" y="779.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>6 dB · 图像 9 · 第二次 CLIP 差值 +0.0022519</title>
+  </rect>
+  <polygon points="233.55,768 240.55,775 233.55,782 226.55,775" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>6 dB · 图像 9 · 合并 CLIP 差值 +0.0217710</title>
+  </polygon>
+  <text x="727" y="267" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="24" text-anchor="middle" fill="#142F46" font-weight="700">8 dB</text>
+  <text x="595" y="307" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" text-anchor="middle" fill="#2469B1" font-weight="700">+0.01168</text>
+  <text x="727" y="307" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" text-anchor="middle" fill="#B46B09" font-weight="700">+0.00223</text>
+  <text x="859" y="307" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" text-anchor="middle" fill="#142F46" font-weight="700">+0.00696</text>
+  <line x1="552.0" y1="339" x2="552.0" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="552.0" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">-0.1</text>
+  <line x1="639.5" y1="339" x2="639.5" y2="797" stroke="#496276" stroke-width="1.8" />
+  <text x="639.5" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#142F46" font-weight="700">0</text>
+  <line x1="727.0" y1="339" x2="727.0" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="727.0" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">0.1</text>
+  <line x1="814.5" y1="339" x2="814.5" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="814.5" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">0.2</text>
+  <line x1="902.0" y1="339" x2="902.0" y2="797" stroke="#D3DFE7" stroke-width="1" />
+  <text x="902.0" y="828" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" fill="#496276" font-weight="400">0.3</text>
+  <line x1="680.371" y1="352" x2="618.331" y2="370" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="680.371" cy="352" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 0 · 首次 CLIP 差值 +0.0467095</title>
+  </circle>
+  <rect x="613.731" y="365.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 0 · 第二次 CLIP 差值 -0.0241934</title>
+  </rect>
+  <polygon points="649.351,354 656.351,361 649.351,368 642.351,361" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 0 · 合并 CLIP 差值 +0.0112581</title>
+  </polygon>
+  <line x1="667.628" y1="398" x2="649.888" y2="416" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="667.628" cy="398" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 1 · 首次 CLIP 差值 +0.0321465</title>
+  </circle>
+  <rect x="645.288" y="411.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 1 · 第二次 CLIP 差值 +0.0118724</title>
+  </rect>
+  <polygon points="658.758,400 665.758,407 658.758,414 651.758,407" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 1 · 合并 CLIP 差值 +0.0220094</title>
+  </polygon>
+  <line x1="636.884" y1="444" x2="635.957" y2="462" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="636.884" cy="444" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 2 · 首次 CLIP 差值 -0.0029898</title>
+  </circle>
+  <rect x="631.357" y="457.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 2 · 第二次 CLIP 差值 -0.0040486</title>
+  </rect>
+  <polygon points="636.421,446 643.421,453 636.421,460 629.421,453" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 2 · 合并 CLIP 差值 -0.0035192</title>
+  </polygon>
+  <line x1="625.382" y1="490" x2="647.844" y2="508" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="625.382" cy="490" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 3 · 首次 CLIP 差值 -0.0161346</title>
+  </circle>
+  <rect x="643.244" y="503.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 3 · 第二次 CLIP 差值 +0.0095360</title>
+  </rect>
+  <polygon points="636.613,492 643.613,499 636.613,506 629.613,499" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 3 · 合并 CLIP 差值 -0.0032993</title>
+  </polygon>
+  <line x1="651.439" y1="536" x2="661.545" y2="554" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="651.439" cy="536" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 4 · 首次 CLIP 差值 +0.0136451</title>
+  </circle>
+  <rect x="656.9449999999999" y="549.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 4 · 第二次 CLIP 差值 +0.0251937</title>
+  </rect>
+  <polygon points="656.492,538 663.492,545 656.492,552 649.492,545" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 4 · 合并 CLIP 差值 +0.0194194</title>
+  </polygon>
+  <line x1="640.466" y1="582" x2="614.195" y2="600" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="640.466" cy="582" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 5 · 首次 CLIP 差值 +0.0011040</title>
+  </circle>
+  <rect x="609.595" y="595.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 5 · 第二次 CLIP 差值 -0.0289201</title>
+  </rect>
+  <polygon points="627.33,584 634.33,591 627.33,598 620.33,591" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 5 · 合并 CLIP 差值 -0.0139081</title>
+  </polygon>
+  <line x1="657.023" y1="628" x2="638.827" y2="646" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="657.023" cy="628" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 6 · 首次 CLIP 差值 +0.0200268</title>
+  </circle>
+  <rect x="634.227" y="641.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 6 · 第二次 CLIP 差值 -0.0007686</title>
+  </rect>
+  <polygon points="647.925,630 654.925,637 647.925,644 640.925,637" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 6 · 合并 CLIP 差值 +0.0096291</title>
+  </polygon>
+  <line x1="660.664" y1="674" x2="659.942" y2="692" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="660.664" cy="674" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 7 · 首次 CLIP 差值 +0.0241878</title>
+  </circle>
+  <rect x="655.342" y="687.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 7 · 第二次 CLIP 差值 +0.0233618</title>
+  </rect>
+  <polygon points="660.303,676 667.303,683 660.303,690 653.303,683" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 7 · 合并 CLIP 差值 +0.0237748</title>
+  </polygon>
+  <line x1="638.715" y1="720" x2="642.837" y2="738" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="638.715" cy="720" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 8 · 首次 CLIP 差值 -0.0008971</title>
+  </circle>
+  <rect x="638.237" y="733.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 8 · 第二次 CLIP 差值 +0.0038135</title>
+  </rect>
+  <polygon points="640.776,722 647.776,729 640.776,736 633.776,729" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 8 · 合并 CLIP 差值 +0.0014582</title>
+  </polygon>
+  <line x1="638.66" y1="766" x2="645.182" y2="784" stroke="#99ABB9" stroke-width="2" />
+  <circle cx="638.66" cy="766" r="5" fill="#2469B1" class="paired-clip">
+    <title>8 dB · 图像 9 · 首次 CLIP 差值 -0.0009604</title>
+  </circle>
+  <rect x="640.582" y="779.4" width="9.2" height="9.2" fill="#B46B09" class="paired-clip">
+    <title>8 dB · 图像 9 · 第二次 CLIP 差值 +0.0064941</title>
+  </rect>
+  <polygon points="641.921,768 648.921,775 641.921,782 634.921,775" fill="#142F46" stroke="white" stroke-width="1" class="paired-clip">
+    <title>8 dB · 图像 9 · 合并 CLIP 差值 +0.0027669</title>
+  </polygon>
+  <text x="48" y="307" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">均值</text>
+  <text x="48" y="368" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 0</text>
+  <text x="48" y="414" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 1</text>
+  <text x="48" y="460" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 2</text>
+  <text x="48" y="506" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 3</text>
+  <text x="48" y="552" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 4</text>
+  <text x="48" y="598" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 5</text>
+  <text x="48" y="644" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 6</text>
+  <text x="48" y="690" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 7</text>
+  <text x="48" y="736" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 8</text>
+  <text x="48" y="782" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="start" fill="#496276" font-weight="400">图 9</text>
+  <line x1="48" y1="324" x2="925" y2="324" stroke="#D3DFE7" stroke-width="1" />
+  <line x1="514" y1="245" x2="514" y2="798" stroke="#D3DFE7" stroke-width="1" />
+  <text x="1002" y="219" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="27" text-anchor="start" fill="#142F46" font-weight="700">B    合并两次接收后的四项指标</text>
+  <text x="1869" y="219" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="end" fill="#496276" font-weight="400">箭头表示改善方向</text>
+  <text x="1004" y="270" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="24" text-anchor="start" fill="#142F46" font-weight="700">6 dB</text>
+  <text x="1255" y="270" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">直接解码</text>
+  <text x="1393" y="270" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">无类别</text>
+  <text x="1533" y="270" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">有类别</text>
+  <text x="1673" y="270" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">差值</text>
+  <text x="1817" y="270" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">改善图数</text>
+  <line x1="1003" y1="286" x2="1873" y2="286" stroke="#D3DFE7" stroke-width="1" />
+  <text x="1005" y="327" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="400">TER（%） ↓</text>
+  <text x="1255" y="327" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">15.410</text>
+  <text x="1393" y="327" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">52.344</text>
+  <text x="1533" y="327" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">52.031</text>
+  <text x="1673" y="327" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">-0.312</text>
+  <text x="1817" y="327" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">7/10</text>
+  <text x="1005" y="389" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="400">PSNR（dB） ↑</text>
+  <text x="1255" y="389" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">15.7320</text>
+  <text x="1393" y="389" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">14.8164</text>
+  <text x="1533" y="389" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">15.2346</text>
+  <text x="1673" y="389" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">+0.4183</text>
+  <text x="1817" y="389" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">6/10</text>
+  <text x="1005" y="451" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="400">LPIPS ↓</text>
+  <text x="1255" y="451" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.30603</text>
+  <text x="1393" y="451" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.36330</text>
+  <text x="1533" y="451" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.32960</text>
+  <text x="1673" y="451" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">-0.03370</text>
+  <text x="1817" y="451" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">9/10</text>
+  <rect x="997" y="479" width="883" height="55" fill="#F0F5F7" />
+  <text x="1005" y="513" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="700">CLIP ↑</text>
+  <text x="1255" y="513" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.71746</text>
+  <text x="1393" y="513" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.68546</text>
+  <text x="1533" y="513" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.76394</text>
+  <text x="1673" y="513" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">+0.07848</text>
+  <text x="1817" y="513" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">9/10</text>
+  <text x="1004" y="579" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="24" text-anchor="start" fill="#142F46" font-weight="700">8 dB</text>
+  <text x="1255" y="579" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">直接解码</text>
+  <text x="1393" y="579" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">无类别</text>
+  <text x="1533" y="579" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">有类别</text>
+  <text x="1673" y="579" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">差值</text>
+  <text x="1817" y="579" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="19" text-anchor="middle" fill="#496276" font-weight="400">改善图数</text>
+  <line x1="1003" y1="595" x2="1873" y2="595" stroke="#D3DFE7" stroke-width="1" />
+  <text x="1005" y="636" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="400">TER（%） ↓</text>
+  <text x="1255" y="636" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">1.973</text>
+  <text x="1393" y="636" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">15.872</text>
+  <text x="1533" y="636" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">15.820</text>
+  <text x="1673" y="636" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">-0.052</text>
+  <text x="1817" y="636" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">5/10</text>
+  <text x="1005" y="698" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="400">PSNR（dB） ↑</text>
+  <text x="1255" y="698" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">18.8222</text>
+  <text x="1393" y="698" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">18.1791</text>
+  <text x="1533" y="698" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">18.2311</text>
+  <text x="1673" y="698" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">+0.0521</text>
+  <text x="1817" y="698" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">6/10</text>
+  <text x="1005" y="760" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="400">LPIPS ↓</text>
+  <text x="1255" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.20160</text>
+  <text x="1393" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.22268</text>
+  <text x="1533" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.21982</text>
+  <text x="1673" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">-0.00286</text>
+  <text x="1817" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">7/10</text>
+  <rect x="997" y="788" width="883" height="55" fill="#F0F5F7" />
+  <text x="1005" y="822" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" text-anchor="start" fill="#142F46" font-weight="700">CLIP ↑</text>
+  <text x="1255" y="822" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.81448</text>
+  <text x="1393" y="822" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.80692</text>
+  <text x="1533" y="822" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">0.81388</text>
+  <text x="1673" y="822" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#007862" font-weight="700">+0.00696</text>
+  <text x="1817" y="822" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="21" text-anchor="middle" fill="#142F46" font-weight="400">7/10</text>
+  <rect x="0" y="870" width="1920" height="210" fill="#EFF5F7" />
+  <text x="48" y="924" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" text-anchor="start" fill="#142F46" font-weight="700">读图</text>
+  <text x="142" y="924" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" text-anchor="start" fill="#142F46" font-weight="400">左图两档共用刻度，零线右侧表示 CLIP 提高。每行连接同一张图的首次与第二次差值，菱形表示两次均值。首次和第二次对应接收索引 0 和 1。</text>
+  <text x="48" y="979" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" text-anchor="start" fill="#142F46" font-weight="700">配对</text>
+  <text x="142" y="979" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" text-anchor="start" fill="#142F46" font-weight="400">每次共用接收端 CRC 掩码和生成种子。先对每图每次的 3 对结果取均值，再平均两次接收，最后对 10 张图等权平均。直接解码每图每档计 2 次。</text>
+  <text x="48" y="1034" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" text-anchor="start" fill="#142F46" font-weight="700">范围</text>
+  <text x="142" y="1034" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" text-anchor="start" fill="#142F46" font-weight="400">TER 统计全部位置的 ID 错误，差值单位为百分点。右表绿色为改善，橙色为退化。改善图数按未舍入的单图均值差统计，仅描述这 10 张图。</text>
+</svg>

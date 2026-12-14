@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## Stage 81 · Cumulative class comparison, trials 0 and 1
+
+[Chinese report](reports/TokCom_stage81_trials01.md) · [Paired figure](reports/TokCom_stage81_trials01.svg) · [120 matched rows](reports/TokCom_stage81_trials01_120_pairs.csv)
+
+We added 60 class-free outputs for trial 0 and retained the 60 from trial 1 exactly once. This brings coverage to **120 of 300 pairs** on 40 saved receptions. Trials 2–4 remain. Each trial holds ten development images at both SNRs with three fixed generation seeds. For each output the paired control uses the same CRC mask and seed with the true class supplied. The reference seed reproduces all 10,240 historical token IDs in the class-free arm.
+
+CLIP differences (class supplied minus absent) are **+0.07848 [+0.04183, +0.11446]** at 6 dB and **+0.00696 [-0.00024, +0.01412]** at 8 dB. Intervals are pointwise 95% paired bootstrap estimates over ten images, keeping trials, seeds and SNRs together. These are within-panel contrasts. Class transmission costs, independent test images and additional channel simulations are outside this comparison.
+
+Run `python verify_stage81_prefix.py` in `experiment/tokencom_inspect/tokencom_reproduction` to recompute the estimates. CI also regenerates the report, figure and CSV from the public evidence and compares their bytes.
+
 ## Stage 81 · Matched three-seed class ablation, trial 1
 
 [Sensitivity after excluding the shared reception](reports/TokCom_stage81_overlap.md) · The 80 other archived receptions still share the same ten development images. The historical seed gives a +0.01649 CLIP class effect at 8 dB on those four trials, compared with -0.00112 on trial 1. This is a post hoc check, not additional generation. Run `python verify_stage81_overlap.py` for the cross-check.

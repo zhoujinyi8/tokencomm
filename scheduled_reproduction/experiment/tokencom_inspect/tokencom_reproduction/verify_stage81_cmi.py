@@ -58,8 +58,11 @@ def paired_estimates(matrix,draws):
     return paired(matrix.mean(axis=(1,2)),draws)
 
 
-def analyze(raw,old,archived,trial1):
+def analyze(raw,old,archived,trial1,*,prefix=None):
     trials=[1] if trial1 else TRIALS[81]
+    if prefix is not None:
+        check(not trial1 and type(prefix) is int and 2<=prefix<=5,'invalid reception prefix')
+        trials=list(range(prefix))
     no=validate(raw,81,trials)
     yes=validate(old,80)
     check(raw['stage80_public_sha256']==PUBLIC,'paired provenance')
@@ -110,7 +113,7 @@ def analyze(raw,old,archived,trial1):
                      changed_fraction_in_mask=totals['changed']/totals['masked'])
         grouped[s]=effect
     check(count==2 and controls==len(no)//3,'probe or control count')
-    report.update(subset_only=trial1,placeholder_checks=count,historical_controls=controls,classes_dropped_steps=steps,
+    report.update(subset_only=len(trials)<len(TRIALS[81]),placeholder_checks=count,historical_controls=controls,classes_dropped_steps=steps,
                   historical_max_abs_drift=drift,matched_historical_ids=controls*256,
                   class_effect_8_minus_6=paired_estimates(grouped[8]-grouped[6],draws),
                   interpretation='generated is class-free. supplied_minus_absent means stage80 w=1 minus stage81 w=0, with the same exact CRC input and generation seed. A positive difference favors w=1 only for PSNR and CLIP. Class airtime is omitted. The two dummy-label probes are separate from the panel.')
