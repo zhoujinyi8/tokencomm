@@ -1,5 +1,13 @@
 # Scheduled TokCom reproduction
 
+## Stage 82 · Matched packet mask control
+
+[Packet-mask analysis](reports/TokCom_stage82_public.md) · [Paired figure](reports/TokCom_stage82_public.svg)
+
+The same 300 coordinates were generated again with class conditioning disabled. This control uses transmitter knowledge to flag an entire four-token packet when any ID in it differs. Real receivers do not have this information. It isolates the mask effect on the same ten development images. CLIP differences, sender-informed packet mask minus receiver CRC, were **+0.06727 [+0.05610, +0.07901]** at 6 dB and **+0.01650 [+0.01210, +0.02096]** at 8 dB. No new channel sample, class information or model training is included.
+
+Run `python verify_stage82_public.py` from `experiment/tokencom_inspect/tokencom_reproduction` to reconstruct the token comparisons and paired image intervals from the released evidence.
+
 ## Stage 81 · Complete matched class experiment at 6 and 8 dB
 
 [Full report](reports/TokCom_stage81_trials01234.md) · [Paired effects](reports/TokCom_stage81_trials01234.svg) · [300 pairs](reports/TokCom_stage81_trials01234_300_pairs.csv) · [Follow-up on unanimous replacement](reports/TokCom_stage81_followup_234.md)

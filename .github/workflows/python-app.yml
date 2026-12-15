@@ -125,3 +125,15 @@ jobs:
         for file in TokCom_stage81_trials01234.md TokCom_stage81_trials01234.svg TokCom_stage81_trials01234_300_pairs.csv TokCom_stage81_followup_234.md; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Recompute the 300-pair packet mask control
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage82_runner test_stage82_inputs test_stage82_public
+        R="$RUNNER_TEMP/full82"
+        mkdir -p "$R"
+        python verify_stage82_public.py
+        python report_stage82_public.py --out "$R"
+        python plot_stage82_public.py --evidence ../../../evidence --output "$R/TokCom_stage82_public.svg"
+        for file in TokCom_stage82_public.md TokCom_stage82_public.svg; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
