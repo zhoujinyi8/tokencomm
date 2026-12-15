@@ -1,0 +1,39 @@
+{
+  "stage": 86,
+  "created_utc": "2026-12-15 12:27:49 UTC",
+  "previous_commit": "353cd5e39fdefbea3635e24e696daaa41edcf43d",
+  "scope": "Follow-up on the fixed 40-image development sample. The first channel draw (stage84) was observed while this follow-up was designed. The aggregate channel errors and part of the direct controls were also seen. None of the additional generation outcomes were available. No test-split access or training.",
+  "image_count": 40,
+  "snr_db": [
+    6,
+    8
+  ],
+  "trials": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "trial0": "Frozen stage84 first draw. Keep it for reference. Do not regenerate. Report trials 1-4 separately before presenting the descriptive combined five-draw result.",
+  "stage84_plan_sha256": "b655e548d87c2d9c41dee7a1b0db29a8dde784c83b574ad88ca7b0f20f47b65a",
+  "stage85_phy_sha256": "4eec927b3e658a3cba80ecb09c9fadca1dc4d55e76263e8cd767fdd4f5a15f28",
+  "seeds": [
+    20261124,
+    20261125,
+    20261126
+  ],
+  "conditioning": [
+    0,
+    1
+  ],
+  "expected_generations": 1920,
+  "paired_coordinates": 960,
+  "receptions": 320,
+  "votes": 640,
+  "primary": "At each SNR, compare CLIP for supplied class vs dropped label under full CRC replacement. Compute the paired difference per seed, then equally average the three seeds and all four additional channel trials within each image. Equally weight 40 images. A completed trial may be reported as an interim result with denominator and planned total.",
+  "secondary": "Compare each full CRC recovery and its unanimous variant with direct decoding of the same frame. Also report supplied minus dropped for the unanimous rule, 8 minus 6 paired contrasts and all residual TER, raw PSNR, LPIPS Alex and CLIP scores. Keep within-image channel and seed variation distinct.",
+  "uncertainty": "Pointwise 95% percentile intervals using 20,000 PCG64(8406) paired image resamples with four draws in each of the ten fixed classes. Keep all trials, seeds, SNRs and methods of one image together. These do not correct for multiple comparisons. Supply per-trial, per-seed and leave-one-class-out estimates.",
+  "receiver": "Reuse the stage84 generator configuration and actual received IDs. No sender reference or oracle error map for inference. Only CRC-selected positions may change. Empty masks pass through. Preserve undetected errors in the denominators. Check dummy labels 0 and 999 on the first nonempty no-class frame of each trial and SNR with seed 20261124.",
+  "unanimous": "At CRC-selected positions retain the prediction only if all three seeds agree, else retain received ID. Apply separately with and without supplied labels. Derived outputs are not further model runs.",
+  "cost": "Same forward frame of 1664 symbols for each stored reception. No retransmission. True label delivery, headers and feedback excluded. Report actual iteration counts and number of model passes separately."
+}

@@ -1,5 +1,23 @@
 # Scheduled TokCom reproduction
 
+## Stage 84 · Complete paired class experiment and selective replacement
+
+[Full report](reports/TokCom_stage84_results.md) · [Figure](reports/TokCom_stage84_results.svg) · [240 paired coordinates](reports/TokCom_stage84_240_pairs.csv) · [80 image and SNR rows](reports/TokCom_stage84_images.csv)
+
+All 40 additional development images were tested at 6 and 8 dB on one reception each. The two CRC conditions share the same three generation seeds. This yields 480 model outputs in 240 pairs. A separate receiver intervention replaces an ID only when all three candidates agree inside the CRC mask. It contributes 160 derived outputs. Together with the 120 controls, the public replay reconciles 760 score records.
+
+Mean CLIP changes for a supplied class relative to a dropped label were **+0.06395 [+0.04460, +0.08404]** at 6 dB and **+0.01076 [+0.00349, +0.01907]** at 8 dB. The intervals are pointwise 95% bootstrap intervals, sampling four images within each of the ten fixed classes. The two SNRs, methods and all three seeds stay paired. These results use the same development split as earlier work, with different images and fewer channel draws per image. Class delivery cost remains excluded.
+
+Run `python verify_stage84_public.py` in `experiment/tokencom_inspect/tokencom_reproduction`, then `python report_stage84.py --out rebuilt` and `python plot_stage84.py --out rebuilt`. No image data or neural weights are needed to regenerate the four public artifacts.
+
+## Stage 85 · Five direct receptions per image and SNR
+
+[Direct report](reports/TokCom_stage85_direct.md) · [400 frame rows](reports/TokCom_stage85_400_frames.csv) · [Independent Sionna replay](evidence/stage85_sionna_check.json) · [Follow-up plan](evidence/stage86_analysis_plan.json)
+
+An additional 320 receptions use fresh noise with the same image permutations. All 400 direct frames together contain 25,600 packets. The direct token error rates were 7,664/51,200 (14.969%) at 6 dB and 1,127/51,200 (2.201%) at 8 dB. One packet at 6 dB passed the CRC despite two wrong IDs. All 102,400 received IDs and both packet masks matched across the two implementations. The sample still contains 40 distinct images.
+
+The added four draws per image and SNR have direct scores only. The three-seed generation comparison above uses the first reception. The [frozen follow-up grid](evidence/stage86_plan.json) specifies 1,920 additional model outputs on trials 1 through 4. They are excluded from these results. Run `python report_stage85.py --evidence ../../../evidence --out rebuilt` to reproduce the supplement.
+
 ## Stage 84 · Forty different development images and matched channel inputs
 
 [Channel and VQGAN report](reports/TokCom_stage84_baseline.md) · [Analysis plan](evidence/stage84_analysis_plan.json) · [Sionna comparison](evidence/stage84_sionna_check.json)

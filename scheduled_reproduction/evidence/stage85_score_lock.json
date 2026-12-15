@@ -1,0 +1,23 @@
+{
+  "convention": "CPU raw VQGAN PSNR, [0,1] LPIPS Alex normalize=True and PIL CLIP ViT-B/32 cosine",
+  "expected_records": 320,
+  "images_sha256": "fcf5193ef5bc81c6477d79bcfdc5bce7d5469846bc66b8a3a733ba1d70a8e01a",
+  "phy_manifest_sha256": "4eec927b3e658a3cba80ecb09c9fadca1dc4d55e76263e8cd767fdd4f5a15f28",
+  "role": "direct",
+  "scorer_sha256": "91420363362240c7e08f5b6390fb864922e96a5faa70ebf1bff430ca2024a371",
+  "snr_db": [
+    6,
+    8
+  ],
+  "stage": 85,
+  "stage79_scorer_sha256": "1353e3b558d0038bfeb3b15293cd04eee72bf0dee8a66e8be276be5ccef1feb1",
+  "stage84_score_lock_sha256": "67047db8fdb785b55a48d648c84171577f693e902d64ea5d26e14a6a86891cff",
+  "threads": 4,
+  "tokens_sha256": "065c21664401a92b976ffd1d86d4502b6f56c7c991fd8a8b37620a98a45a0f62",
+  "trials": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

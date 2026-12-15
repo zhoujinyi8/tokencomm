@@ -35,3 +35,5 @@ Stage82 checks the sender-informed packet mask independently from the receiver-C
 Stage83 checks 1,200 score receipts, the full paired factorial comparison, and the independent small-sample arithmetic. CI compares both regenerated stage83 reports byte for byte.
 
 Stage 84 adds a 40-image development panel. CPU inference and the independent Sionna and NumPy channel comparison ran locally. CI checks the image identities, channel accounting, replay records, 120 control score hashes, stratified image resampling and a byte-identical report.
+
+Stage 84 full replay checks all planned generation and scoring records. It reconstructs per-position equality across the four candidate paths, verifies unanimous selection, and rebuilds both CSVs, the SVG and the report. All intervals resample images within the ten fixed classes. Stage 85 checks 320 more direct receptions and scores. CI reconstructs the five-trial panel with 400 rows and byte-compares two more artifacts. CI replays evidence without model weights or image data. The Stage 86 runner and scorer have separate synthetic tests. The follow-up grid declares future work and contributes no measurements here.
