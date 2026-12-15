@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1430" viewBox="0 0 1920 1430" role="img" aria-labelledby="title desc">
+  <title id="title">掩码与类别信息的配对比较</title>
+  <desc id="desc">上方按信噪比分列，显示五条路径的平均 CLIP 与残余令牌错误率。下方按指标分列，显示给定类别减去无类别的差值，以及真值类别效应减去 CRC 类别效应的差中差。真值掩码需要发送端参考，仅用于分析。</desc>
+  <metadata>3e01b05524b66d5de3515db79140aa576c288d0d59879e5b4e6f20c837cccfe6</metadata>
+  <rect width="1920" height="1430" fill="#FFFFFF" />
+  <rect width="1920" height="154" fill="#102F40" />
+  <text x="57" y="64" font-size="42" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">掩码的选择会改变类别信息的作用吗？</text>
+  <text x="58" y="117" font-size="24" fill="#D1E9EE" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">2 × 2 配对实验，比较接收端 CRC 和发送端整包真值掩码在有无类别信息时的表现。</text>
+  <text x="1862" y="62" font-size="27" fill="#9DE2D6" font-weight="700" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">TokCom　 / 　第 83 阶段</text>
+  <text x="1862" y="116" font-size="21" fill="#FFFFFF" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">100 条接收记录　·　300 组配对　·　1,200 个生成结果</text>
+  <text x="58" y="208" font-size="28" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">五条路径的平均表现</text>
+  <text x="381" y="207" font-size="21" fill="#496474" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">同一指标在两档信噪比下使用相同的横轴。虚线标出该档直接解码的均值。</text>
+  <rect x="56" y="237" width="888" height="388" fill="#FFFFFF" stroke="#C4D4DA" rx="10" />
+  <rect x="57" y="238" width="886" height="88" fill="#F1F6F7" rx="9" />
+  <text x="77" y="281" font-size="30" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6 dB</text>
+  <text x="78" y="311" font-size="17" fill="#496474" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">每条生成路径 150 组</text>
+  <text x="78" y="370" font-size="21" fill="#496474" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">直接解码</text>
+  <text x="78" y="426" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 无类别</text>
+  <text x="78" y="482" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 给定类别</text>
+  <text x="78" y="538" font-size="21" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值 无类别</text>
+  <text x="78" y="594" font-size="21" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值 给定类别</text>
+  <line x1="77" y1="389" x2="921" y2="389" stroke="#C4D4DA" stroke-width="1" />
+  <line x1="77" y1="501" x2="921" y2="501" stroke="#C4D4DA" stroke-width="1" />
+  <text x="368.5" y="273" font-size="22" fill="#102F40" font-weight="700" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CLIP ↑</text>
+  <text x="272.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.67</text>
+  <text x="465.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.83</text>
+  <line x1="309.77169704437244" y1="331" x2="309.77169704437244" y2="608" stroke="#496474" stroke-width="1.6" stroke-dasharray="5 5" />
+  <line x1="272" y1="362" x2="465" y2="362" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="309.77169704437244" cy="362" r="7" stroke="#496474" stroke-width="3" fill="#496474">
+    <title>6 dB · 直接解码 · CLIP ↑ 0.70131</title>
+  </circle>
+  <text x="586" y="370" font-size="21" fill="#496474" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.70131</text>
+  <line x1="272" y1="418" x2="465" y2="418" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="291.449760440737" cy="418" r="7" stroke="#1B63A2" stroke-width="3" fill="#FFFFFF">
+    <title>6 dB · CRC 无类别 · CLIP ↑ 0.68612</title>
+  </circle>
+  <text x="586" y="426" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.68612</text>
+  <line x1="272" y1="474" x2="465" y2="474" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="387.3139667163291" cy="474" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>6 dB · CRC 给定类别 · CLIP ↑ 0.76560</title>
+  </circle>
+  <text x="586" y="482" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.76560</text>
+  <line x1="272" y1="530" x2="465" y2="530" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="372.5987574557463" cy="530" r="7" stroke="#007363" stroke-width="3" fill="#FFFFFF">
+    <title>6 dB · 真值 无类别 · CLIP ↑ 0.75340</title>
+  </circle>
+  <text x="586" y="538" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.75340</text>
+  <line x1="272" y1="586" x2="465" y2="586" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="427.76658679544926" cy="586" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>6 dB · 真值 给定类别 · CLIP ↑ 0.79913</title>
+  </circle>
+  <text x="586" y="594" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.79913</text>
+  <text x="701.5" y="273" font-size="22" fill="#102F40" font-weight="700" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">残余 TER ↓</text>
+  <text x="605.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0%</text>
+  <text x="798.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">58%</text>
+  <line x1="657.2535021551724" y1="331" x2="657.2535021551724" y2="608" stroke="#496474" stroke-width="1.6" stroke-dasharray="5 5" />
+  <line x1="605" y1="362" x2="798" y2="362" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="657.2535021551724" cy="362" r="7" stroke="#496474" stroke-width="3" fill="#496474">
+    <title>6 dB · 直接解码 · 残余 TER ↓ 15.703%</title>
+  </circle>
+  <text x="919" y="370" font-size="21" fill="#496474" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">15.703%</text>
+  <line x1="605" y1="418" x2="798" y2="418" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="782.2199622844828" cy="418" r="7" stroke="#1B63A2" stroke-width="3" fill="#FFFFFF">
+    <title>6 dB · CRC 无类别 · 残余 TER ↓ 53.258%</title>
+  </circle>
+  <text x="919" y="426" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">53.258%</text>
+  <line x1="605" y1="474" x2="798" y2="474" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="781.1714260057472" cy="474" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>6 dB · CRC 给定类别 · 残余 TER ↓ 52.943%</title>
+  </circle>
+  <text x="919" y="482" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">52.943%</text>
+  <line x1="605" y1="530" x2="798" y2="530" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="728.8226023706897" cy="530" r="7" stroke="#007363" stroke-width="3" fill="#FFFFFF">
+    <title>6 dB · 真值 无类别 · 残余 TER ↓ 37.211%</title>
+  </circle>
+  <text x="919" y="538" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">37.211%</text>
+  <line x1="605" y1="586" x2="798" y2="586" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="727.9560434626437" cy="586" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>6 dB · 真值 给定类别 · 残余 TER ↓ 36.951%</title>
+  </circle>
+  <text x="919" y="594" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">36.951%</text>
+  <rect x="976" y="237" width="888" height="388" fill="#FFFFFF" stroke="#C4D4DA" rx="10" />
+  <rect x="977" y="238" width="886" height="88" fill="#F1F6F7" rx="9" />
+  <text x="997" y="281" font-size="30" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">8 dB</text>
+  <text x="998" y="311" font-size="17" fill="#496474" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">每条生成路径 150 组</text>
+  <text x="998" y="370" font-size="21" fill="#496474" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">直接解码</text>
+  <text x="998" y="426" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 无类别</text>
+  <text x="998" y="482" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 给定类别</text>
+  <text x="998" y="538" font-size="21" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值 无类别</text>
+  <text x="998" y="594" font-size="21" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值 给定类别</text>
+  <line x1="997" y1="389" x2="1841" y2="389" stroke="#C4D4DA" stroke-width="1" />
+  <line x1="997" y1="501" x2="1841" y2="501" stroke="#C4D4DA" stroke-width="1" />
+  <text x="1288.5" y="273" font-size="22" fill="#102F40" font-weight="700" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CLIP ↑</text>
+  <text x="1192.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.67</text>
+  <text x="1385.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.83</text>
+  <line x1="1357.8095050379634" y1="331" x2="1357.8095050379634" y2="608" stroke="#496474" stroke-width="1.6" stroke-dasharray="5 5" />
+  <line x1="1192" y1="362" x2="1385" y2="362" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1357.8095050379634" cy="362" r="7" stroke="#496474" stroke-width="3" fill="#496474">
+    <title>8 dB · 直接解码 · CLIP ↑ 0.80746</title>
+  </circle>
+  <text x="1506" y="370" font-size="21" fill="#496474" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.80746</text>
+  <line x1="1192" y1="418" x2="1385" y2="418" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1346.7344593331218" cy="418" r="7" stroke="#1B63A2" stroke-width="3" fill="#FFFFFF">
+    <title>8 dB · CRC 无类别 · CLIP ↑ 0.79828</title>
+  </circle>
+  <text x="1506" y="426" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.79828</text>
+  <line x1="1192" y1="474" x2="1385" y2="474" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1359.9797895327208" cy="474" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>8 dB · CRC 给定类别 · CLIP ↑ 0.80926</title>
+  </circle>
+  <text x="1506" y="482" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.80926</text>
+  <line x1="1192" y1="530" x2="1385" y2="530" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1366.6343601346016" cy="530" r="7" stroke="#007363" stroke-width="3" fill="#FFFFFF">
+    <title>8 dB · 真值 无类别 · CLIP ↑ 0.81477</title>
+  </circle>
+  <text x="1506" y="538" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.81477</text>
+  <line x1="1192" y1="586" x2="1385" y2="586" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1371.9679305975635" cy="586" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>8 dB · 真值 给定类别 · CLIP ↑ 0.81920</title>
+  </circle>
+  <text x="1506" y="594" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.81920</text>
+  <text x="1621.5" y="273" font-size="22" fill="#102F40" font-weight="700" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">残余 TER ↓</text>
+  <text x="1525.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0%</text>
+  <text x="1718.0" y="310" font-size="17" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">58%</text>
+  <line x1="1531.9411368534484" y1="331" x2="1531.9411368534484" y2="608" stroke="#496474" stroke-width="1.6" stroke-dasharray="5 5" />
+  <line x1="1525" y1="362" x2="1718" y2="362" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1531.9411368534484" cy="362" r="7" stroke="#496474" stroke-width="3" fill="#496474">
+    <title>8 dB · 直接解码 · 残余 TER ↓ 2.086%</title>
+  </circle>
+  <text x="1839" y="370" font-size="21" fill="#496474" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">2.086%</text>
+  <line x1="1525" y1="418" x2="1718" y2="418" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1580.468435704023" cy="418" r="7" stroke="#1B63A2" stroke-width="3" fill="#FFFFFF">
+    <title>8 dB · CRC 无类别 · 残余 TER ↓ 16.669%</title>
+  </circle>
+  <text x="1839" y="426" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">16.669%</text>
+  <line x1="1525" y1="474" x2="1718" y2="474" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1580.485766882184" cy="474" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>8 dB · CRC 给定类别 · 残余 TER ↓ 16.674%</title>
+  </circle>
+  <text x="1839" y="482" font-size="21" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">16.674%</text>
+  <line x1="1525" y1="530" x2="1718" y2="530" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1546.1180405890805" cy="530" r="7" stroke="#007363" stroke-width="3" fill="#FFFFFF">
+    <title>8 dB · 真值 无类别 · 残余 TER ↓ 6.346%</title>
+  </circle>
+  <text x="1839" y="538" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6.346%</text>
+  <line x1="1525" y1="586" x2="1718" y2="586" stroke="#C4D4DA" stroke-width="2" />
+  <circle cx="1545.91873204023" cy="586" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>8 dB · 真值 给定类别 · 残余 TER ↓ 6.286%</title>
+  </circle>
+  <text x="1839" y="594" font-size="21" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6.286%</text>
+  <text x="58" y="694" font-size="28" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">类别效应与差中差</text>
+  <text x="339" y="693" font-size="21" fill="#496474" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">类别效应取给定类别减无类别。差中差取真值掩码下的类别效应减 CRC 掩码下的类别效应。</text>
+  <rect x="56" y="724" width="888" height="491" fill="#FFFFFF" stroke="#C4D4DA" rx="10" />
+  <text x="78" y="770" font-size="24" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CLIP 差值</text>
+  <text x="921" y="769" font-size="20" fill="#496474" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">均值和逐项 95% 区间</text>
+  <rect x="62" y="929" width="876" height="54" fill="#FCF2F2" rx="6" />
+  <rect x="62" y="1118" width="876" height="54" fill="#FCF2F2" rx="6" />
+  <text x="294.0" y="812" font-size="18" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.114</text>
+  <line x1="294.0" y1="827" x2="294.0" y2="1186" stroke="#C4D4DA" stroke-width="1" />
+  <text x="443.5" y="812" font-size="18" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0</text>
+  <line x1="443.5" y1="827" x2="443.5" y2="1186" stroke="#496474" stroke-width="1.6" />
+  <text x="593.0" y="812" font-size="18" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.114</text>
+  <line x1="593.0" y1="827" x2="593.0" y2="1186" stroke="#C4D4DA" stroke-width="1" />
+  <line x1="76" y1="997" x2="920" y2="997" stroke="#C4D4DA" stroke-width="1" />
+  <text x="75" y="853" font-size="20" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6 dB</text>
+  <text x="139" y="853" font-size="20" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 类别效应</text>
+  <line x1="509.83377577390587" y1="846" x2="585.4503468482901" y2="846" stroke="#1B63A2" stroke-width="3" />
+  <line x1="509.83377577390587" y1="838" x2="509.83377577390587" y2="854" stroke="#1B63A2" stroke-width="2.5" />
+  <line x1="585.4503468482901" y1="838" x2="585.4503468482901" y2="854" stroke="#1B63A2" stroke-width="2.5" />
+  <circle cx="547.7210623630655" cy="846" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>6 dB · CRC 类别效应 · CLIP ↑ +0.07947  [+0.05058, +0.10824]</title>
+  </circle>
+  <text x="924" y="853" font-size="18" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.07947  [+0.05058, +0.10824]</text>
+  <text x="139" y="908" font-size="20" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值类别效应</text>
+  <line x1="471.7879520493467" y1="901" x2="540.1366442427561" y2="901" stroke="#007363" stroke-width="3" />
+  <line x1="471.7879520493467" y1="893" x2="471.7879520493467" y2="909" stroke="#007363" stroke-width="2.5" />
+  <line x1="540.1366442427561" y1="893" x2="540.1366442427561" y2="909" stroke="#007363" stroke-width="2.5" />
+  <circle cx="503.47702380718545" cy="901" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>6 dB · 真值类别效应 · CLIP ↑ +0.04573  [+0.02157, +0.07369]</title>
+  </circle>
+  <text x="924" y="908" font-size="18" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.04573  [+0.02157, +0.07369]</text>
+  <text x="139" y="963" font-size="20" fill="#983F46" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">差中差</text>
+  <line x1="380.6661382390742" y1="956" x2="417.1191017063912" y2="956" stroke="#983F46" stroke-width="3" />
+  <line x1="380.6661382390742" y1="948" x2="380.6661382390742" y2="964" stroke="#983F46" stroke-width="2.5" />
+  <line x1="417.1191017063912" y1="948" x2="417.1191017063912" y2="964" stroke="#983F46" stroke-width="2.5" />
+  <circle cx="399.25596144412" cy="956" r="7" stroke="#983F46" stroke-width="3" fill="#983F46">
+    <title>6 dB · 差中差 · CLIP ↑ −0.03374  [−0.04791, −0.02012]</title>
+  </circle>
+  <text x="924" y="963" font-size="18" fill="#983F46" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.03374  [−0.04791, −0.02012]</text>
+  <text x="75" y="1042" font-size="20" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">8 dB</text>
+  <text x="139" y="1042" font-size="20" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 类别效应</text>
+  <line x1="447.93744638257203" y1="1035" x2="468.41993408580447" y2="1035" stroke="#1B63A2" stroke-width="3" />
+  <line x1="447.93744638257203" y1="1027" x2="447.93744638257203" y2="1043" stroke="#1B63A2" stroke-width="2.5" />
+  <line x1="468.41993408580447" y1="1027" x2="468.41993408580447" y2="1043" stroke="#1B63A2" stroke-width="2.5" />
+  <circle cx="457.8999772009097" cy="1035" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>8 dB · CRC 类别效应 · CLIP ↑ +0.01098  [+0.00338, +0.01900]</title>
+  </circle>
+  <text x="924" y="1042" font-size="18" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.01098  [+0.00338, +0.01900]</text>
+  <text x="139" y="1097" font-size="20" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值类别效应</text>
+  <line x1="443.85424462069716" y1="1090" x2="455.7836946286479" y2="1090" stroke="#007363" stroke-width="3" />
+  <line x1="443.85424462069716" y1="1082" x2="443.85424462069716" y2="1098" stroke="#007363" stroke-width="2.5" />
+  <line x1="455.7836946286479" y1="1082" x2="455.7836946286479" y2="1098" stroke="#007363" stroke-width="2.5" />
+  <circle cx="449.29851856531457" cy="1090" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>8 dB · 真值类别效应 · CLIP ↑ +0.00442  [+0.00027, +0.00937]</title>
+  </circle>
+  <text x="924" y="1097" font-size="18" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.00442  [+0.00027, +0.00937]</text>
+  <text x="139" y="1152" font-size="20" fill="#983F46" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">差中差</text>
+  <line x1="429.75132601093827" y1="1145" x2="440.8206505696153" y2="1145" stroke="#983F46" stroke-width="3" />
+  <line x1="429.75132601093827" y1="1137" x2="429.75132601093827" y2="1153" stroke="#983F46" stroke-width="2.5" />
+  <line x1="440.8206505696153" y1="1137" x2="440.8206505696153" y2="1153" stroke="#983F46" stroke-width="2.5" />
+  <circle cx="434.8985413644049" cy="1145" r="7" stroke="#983F46" stroke-width="3" fill="#983F46">
+    <title>8 dB · 差中差 · CLIP ↑ −0.00656  [−0.01048, −0.00204]</title>
+  </circle>
+  <text x="924" y="1152" font-size="18" fill="#983F46" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.00656  [−0.01048, −0.00204]</text>
+  <rect x="976" y="724" width="888" height="491" fill="#FFFFFF" stroke="#C4D4DA" rx="10" />
+  <text x="998" y="770" font-size="24" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">残余 TER 差值（百分点）</text>
+  <text x="1841" y="769" font-size="20" fill="#496474" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">均值和逐项 95% 区间</text>
+  <rect x="982" y="929" width="876" height="54" fill="#FCF2F2" rx="6" />
+  <rect x="982" y="1118" width="876" height="54" fill="#FCF2F2" rx="6" />
+  <text x="1214.0" y="812" font-size="18" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.6</text>
+  <line x1="1214.0" y1="827" x2="1214.0" y2="1186" stroke="#C4D4DA" stroke-width="1" />
+  <text x="1363.5" y="812" font-size="18" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0</text>
+  <line x1="1363.5" y1="827" x2="1363.5" y2="1186" stroke="#496474" stroke-width="1.6" />
+  <text x="1513.0" y="812" font-size="18" fill="#496474" font-weight="500" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.6</text>
+  <line x1="1513.0" y1="827" x2="1513.0" y2="1186" stroke="#C4D4DA" stroke-width="1" />
+  <line x1="996" y1="997" x2="1840" y2="997" stroke="#C4D4DA" stroke-width="1" />
+  <text x="995" y="853" font-size="20" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6 dB</text>
+  <text x="1059" y="853" font-size="20" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 类别效应</text>
+  <line x1="1222.0460069444443" y1="846" x2="1347.9270833333333" y2="846" stroke="#1B63A2" stroke-width="3" />
+  <line x1="1222.0460069444443" y1="838" x2="1222.0460069444443" y2="854" stroke="#1B63A2" stroke-width="2.5" />
+  <line x1="1347.9270833333333" y1="838" x2="1347.9270833333333" y2="854" stroke="#1B63A2" stroke-width="2.5" />
+  <circle cx="1284.986545138889" cy="846" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>6 dB · CRC 类别效应 · 残余 TER ↓ −0.315  [−0.568, −0.063]</title>
+  </circle>
+  <text x="1844" y="853" font-size="18" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.315  [−0.568, −0.063]</text>
+  <text x="1059" y="908" font-size="20" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值类别效应</text>
+  <line x1="1266.1692708333333" y1="901" x2="1329.1098090277778" y2="901" stroke="#007363" stroke-width="3" />
+  <line x1="1266.1692708333333" y1="893" x2="1266.1692708333333" y2="909" stroke="#007363" stroke-width="2.5" />
+  <line x1="1329.1098090277778" y1="893" x2="1329.1098090277778" y2="909" stroke="#007363" stroke-width="2.5" />
+  <circle cx="1298.6128472222222" cy="901" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>6 dB · 真值类别效应 · 残余 TER ↓ −0.260  [−0.391, −0.138]</title>
+  </circle>
+  <text x="1844" y="908" font-size="18" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.260  [−0.391, −0.138]</text>
+  <text x="1059" y="963" font-size="20" fill="#983F46" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">差中差</text>
+  <line x1="1322.62109375" y1="956" x2="1433.578125" y2="956" stroke="#983F46" stroke-width="3" />
+  <line x1="1322.62109375" y1="948" x2="1322.62109375" y2="964" stroke="#983F46" stroke-width="2.5" />
+  <line x1="1433.578125" y1="948" x2="1433.578125" y2="964" stroke="#983F46" stroke-width="2.5" />
+  <circle cx="1377.1263020833333" cy="956" r="7" stroke="#983F46" stroke-width="3" fill="#983F46">
+    <title>6 dB · 差中差 · 残余 TER ↓ +0.055  [−0.164, +0.281]</title>
+  </circle>
+  <text x="1844" y="963" font-size="18" fill="#983F46" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.055  [−0.164, +0.281]</text>
+  <text x="995" y="1042" font-size="20" fill="#102F40" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">8 dB</text>
+  <text x="1059" y="1042" font-size="20" fill="#1B63A2" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CRC 类别效应</text>
+  <line x1="1347.9270833333333" y1="1035" x2="1379.7217881944443" y2="1035" stroke="#1B63A2" stroke-width="3" />
+  <line x1="1347.9270833333333" y1="1027" x2="1347.9270833333333" y2="1043" stroke="#1B63A2" stroke-width="2.5" />
+  <line x1="1379.7217881944443" y1="1027" x2="1379.7217881944443" y2="1043" stroke="#1B63A2" stroke-width="2.5" />
+  <circle cx="1364.7977430555557" cy="1035" r="7" stroke="#1B63A2" stroke-width="3" fill="#1B63A2">
+    <title>8 dB · CRC 类别效应 · 残余 TER ↓ +0.005  [−0.062, +0.065]</title>
+  </circle>
+  <text x="1844" y="1042" font-size="18" fill="#1B63A2" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.005  [−0.062, +0.065]</text>
+  <text x="1059" y="1097" font-size="20" fill="#007363" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值类别效应</text>
+  <line x1="1337.545138888889" y1="1090" x2="1361.5533854166667" y2="1090" stroke="#007363" stroke-width="3" />
+  <line x1="1337.545138888889" y1="1082" x2="1337.545138888889" y2="1098" stroke="#007363" stroke-width="2.5" />
+  <line x1="1361.5533854166667" y1="1082" x2="1361.5533854166667" y2="1098" stroke="#007363" stroke-width="2.5" />
+  <circle cx="1348.575954861111" cy="1090" r="7" stroke="#007363" stroke-width="3" fill="#007363">
+    <title>8 dB · 真值类别效应 · 残余 TER ↓ −0.060  [−0.104, −0.008]</title>
+  </circle>
+  <text x="1844" y="1097" font-size="18" fill="#007363" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.060  [−0.104, −0.008]</text>
+  <text x="1059" y="1152" font-size="20" fill="#983F46" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">差中差</text>
+  <line x1="1331.056423611111" y1="1145" x2="1362.2022569444443" y2="1145" stroke="#983F46" stroke-width="3" />
+  <line x1="1331.056423611111" y1="1137" x2="1331.056423611111" y2="1153" stroke="#983F46" stroke-width="2.5" />
+  <line x1="1362.2022569444443" y1="1137" x2="1362.2022569444443" y2="1153" stroke="#983F46" stroke-width="2.5" />
+  <circle cx="1347.2782118055557" cy="1145" r="7" stroke="#983F46" stroke-width="3" fill="#983F46">
+    <title>8 dB · 差中差 · 残余 TER ↓ −0.065  [−0.130, −0.005]</title>
+  </circle>
+  <text x="1844" y="1152" font-size="18" fill="#983F46" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">−0.065  [−0.130, −0.005]</text>
+  <rect y="1251" width="1920" height="179" fill="#EAF1F3" />
+  <text x="58" y="1298" font-size="21" fill="#007363" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">指标</text>
+  <text x="148" y="1298" font-size="21" fill="#496474" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">CLIP 越高越好。残余 TER 是剩余错误令牌所占的比例，越低越好。差中差描述类别效应随掩码的变化，不能单独表示恢复质量。</text>
+  <text x="58" y="1345" font-size="21" fill="#007363" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">配对</text>
+  <text x="148" y="1345" font-size="21" fill="#496474" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">10 张开发图，每图每档 5 次接收，每次 3 个生成种子。直接解码每档仅 50 条记录。按图配对重采样 20,000 次，区间未做多重比较校正。</text>
+  <text x="58" y="1392" font-size="21" fill="#007363" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">边界</text>
+  <text x="148" y="1392" font-size="21" fill="#496474" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">真值掩码依据发送端参考标记含错误的整个四令牌数据包，接收端无法单独获得。本实验未计入类别传输成本。</text>
+</svg>

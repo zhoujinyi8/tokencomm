@@ -137,3 +137,15 @@ jobs:
         for file in TokCom_stage82_public.md TokCom_stage82_public.svg; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Reconcile all four MaskGIT conditions across 300 matched coordinates
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage83_inputs test_stage83_runner test_stage83_public test_report_stage83
+        R="$RUNNER_TEMP/full83"
+        mkdir -p "$R"
+        python verify_stage83_public.py
+        python report_stage83_public.py --out "$R"
+        python plot_stage83_public.py --evidence ../../../evidence --output "$R/TokCom_stage83_public.svg"
+        for file in TokCom_stage83_public.md TokCom_stage83_public.svg; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

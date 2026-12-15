@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## Stage 83 · Joint effects of class information and packet masking at 6 and 8 dB
+
+[Four-condition report](reports/TokCom_stage83_public.md) · [Paired figure](reports/TokCom_stage83_public.svg)
+
+Stages 80–83 cover the same 300 coordinates across 10 development images, 5 stored reception trials, 2 SNRs and 3 generation seeds. The four conditions use either the receiver CRC or a sender-informed packet mask and either supply or withhold the class. Direct decoding provides one baseline per reception. The 1,200 scored generations share only 100 receptions.
+
+The CLIP interaction is the class effect with the sender-informed mask minus the class effect with CRC. Its mean and image-paired 95% interval are **-0.03374 [-0.04791, -0.02012]** at 6 dB and **-0.00656 [-0.01048, -0.00204]** at 8 dB. The report checks each seed separately, omits each image in turn, and enumerates all 1,024 image sign flips as a sensitivity analysis with Holm adjustment across 14 CLIP comparisons. The reference mask needs the original transmitted IDs, flags whole packets of four IDs and can replace correct positions. Class transmission cost is omitted. Generalization to new images remains untested.
+
+Inside `experiment/tokencom_inspect/tokencom_reproduction`, run `python verify_stage83_public.py` to rebuild all four conditions from the evidence, then `python report_stage83_public.py --out rebuilt` and `python plot_stage83_public.py --output rebuilt/TokCom_stage83_public.svg`. The public replay verifies scores and contrasts without redistributing raw images, weights or token arrays.
+
 ## Stage 82 · Matched packet mask control
 
 [Packet-mask analysis](reports/TokCom_stage82_public.md) · [Paired figure](reports/TokCom_stage82_public.svg)

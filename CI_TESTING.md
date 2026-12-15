@@ -31,3 +31,5 @@ The unanimous receiver supplement adds 15 tests for a total of 243 protocol chec
 The completed stage81 replay adds 45 tests to the 243 earlier protocol checks. It recomputes the complete paired panel and the separate later-reception vote study, including four byte-comparisons. All previous partial releases remain reproducible.
 
 Stage82 checks the sender-informed packet mask independently from the receiver-CRC run. It reconstructs both methods and the paired estimates for every coordinate. Neural decoding itself still requires the original models and data.
+
+Stage83 checks 1,200 score receipts, the full paired factorial comparison, and the independent small-sample arithmetic. CI compares both regenerated stage83 reports byte for byte.
