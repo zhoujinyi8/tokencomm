@@ -176,3 +176,8 @@ jobs:
         for file in TokCom_stage84_results.md TokCom_stage84_results.svg TokCom_stage84_240_pairs.csv TokCom_stage84_images.csv TokCom_stage85_direct.md TokCom_stage85_400_frames.csv; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Check the first 20 images and matched seeds of TokCom follow-up trial 1
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage86_receipts test_stage86_analysis test_stage86_report test_stage86_panel
+        python verify_stage86_prefix.py --evidence ../../../evidence --trial 1 --images 20

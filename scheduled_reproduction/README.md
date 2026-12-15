@@ -1,5 +1,13 @@
 # Scheduled TokCom reproduction
 
+## Stage 86 · Reproducible progress checkpoint for the first additional draw
+
+[Predeclared follow-up](evidence/stage86_analysis_plan.json) · [Verified checkpoint](evidence/stage86_t1_i20_prefix.json) · [Replay code](experiment/tokencom_inspect/tokencom_reproduction/verify_stage86_prefix.py)
+
+This checkpoint covers the first two images of each of the ten classes in the fixed development panel. At 6 and 8 dB there are 40 receptions, 3 generation seeds per reception and two class conditions. This yields 120 matched pairs, 240 individual generations and 80 derived unanimous decisions. The 320 new score receipts use the same direct controls as Stage 85. Trial 0 is excluded.
+
+The fixed subset is an audit checkpoint only. Trial-level effect estimates require all 40 images. The scripts for the full analysis are included for reproducibility. To check just these saved records, run `python verify_stage86_prefix.py --trial 1 --images 20` from `experiment/tokencom_inspect/tokencom_reproduction`. No neural model, images or raw token IDs are required to verify these checks.
+
 ## Stage 84 · Complete paired class experiment and selective replacement
 
 [Full report](reports/TokCom_stage84_results.md) · [Figure](reports/TokCom_stage84_results.svg) · [240 paired coordinates](reports/TokCom_stage84_240_pairs.csv) · [80 image and SNR rows](reports/TokCom_stage84_images.csv)
