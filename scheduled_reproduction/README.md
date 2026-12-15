@@ -1,5 +1,13 @@
 # Scheduled TokCom reproduction
 
+## Stage 84 · Forty different development images and matched channel inputs
+
+[Channel and VQGAN report](reports/TokCom_stage84_baseline.md) · [Analysis plan](evidence/stage84_analysis_plan.json) · [Sionna comparison](evidence/stage84_sionna_check.json)
+
+The development extension takes four other images per class from the same validation split, excluding the ten original images. A fixed permutation and one AWGN transmission per image at 6 and 8 dB give 80 stored receptions. The 40 source-only VQGAN controls and 80 direct decodes are available for paired comparison. Each transmission uses 1,664 forward 16-QAM symbols before any overhead for class, headers or feedback.
+
+Two local implementations agreed on all 20,480 received IDs and both packet masks. The public replay checks the receipts, raw metric summaries and packet layout. It does not redistribute the images, original IDs or model weights. Run `python verify_stage84_phy.py --evidence ../../../evidence --require-sionna` and `python verify_stage84_controls.py --out rebuilt` in `experiment/tokencom_inspect/tokencom_reproduction`. The analysis plan fixes the seeds and unanimous rule before model generation. Independent testing on unseen data remains open.
+
 ## Stage 83 · Joint effects of class information and packet masking at 6 and 8 dB
 
 [Four-condition report](reports/TokCom_stage83_public.md) · [Paired figure](reports/TokCom_stage83_public.svg)

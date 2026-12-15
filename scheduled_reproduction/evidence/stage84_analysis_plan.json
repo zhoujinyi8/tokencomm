@@ -1,0 +1,32 @@
+{
+  "stage": 84,
+  "created_utc": "2026-12-15 11:56:53 UTC",
+  "previous_commit": "eb4fc6c96bce3807f0389828dc9e7b2c81fb28ba",
+  "scope": "Prospective extension on different images in the same development split. No held-out evaluation. One new first transmission per SNR and image, no retransmission.",
+  "image_count": 40,
+  "selection": "Stage5 validation. Exclude the 10 images in stage26/80-83 by file and decoded pixels. Take ranks 2 through 5 within each class, ordered by rank then local class.",
+  "snr_db": [
+    6,
+    8
+  ],
+  "trials_per_snr": 1,
+  "seeds": [
+    20261124,
+    20261125,
+    20261126
+  ],
+  "conditioning": [
+    0,
+    1
+  ],
+  "expected_generations": 480,
+  "baseline_receptions": 80,
+  "source_controls": 40,
+  "votes": 160,
+  "primary": "CLIP cosine difference for CRC with supplied class minus CRC without class, at each SNR. Compute three matched seed differences for each image, then equally weight 40 images.",
+  "secondary": "Compare each full CRC recovery and each unanimous rule with direct decode. Report supplied class minus absent at each SNR, the 8 minus 6 interaction, and all residual TER, raw PSNR, LPIPS Alex and CLIP scores. Compare with earlier estimates descriptively. No trial pooling with older images.",
+  "unanimous": "Replace the received ID only when the CRC mask selects it and all three generated IDs agree. Apply separately with and without supplied class. Other positions keep the received ID. No transmitter reference in this decision.",
+  "uncertainty": "Within each of 10 fixed classes independently sample four of its four images with replacement. Use 20000 paired draws with NumPy default_rng(8406). Retain both SNRs and all arms and seeds per selected image. Percentile 95% intervals are pointwise. Also report per-class estimates and leave out one class at a time.",
+  "interpretation": "Estimate sensitivity within this balanced development panel. One channel realization per image per SNR. Upstream image overlap unknown. Supplied labels have no delivery cost here. Report all observed arms regardless of direction.",
+  "publication": "Only complete balanced groups of ten images qualify for an explicitly marked interim analysis. Full panel requires all 40 images and all 480 generation receipts. No source images, token arrays, checkpoints or private paths in public evidence."
+}

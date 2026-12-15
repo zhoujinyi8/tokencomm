@@ -1,0 +1,1166 @@
+{
+  "stage": 84,
+  "comparison": "numpy_reference vs sionna",
+  "complete": true,
+  "all_checks_passed": true,
+  "versions": {
+    "tensorflow": "2.15.1",
+    "sionna": "0.19.2",
+    "numpy": "1.26.4"
+  },
+  "cpu_only": true,
+  "threads": 1,
+  "source_phy_sha256": "dc03f27003a768d93d7ee8f0b623c52f9d91f5396357653d5660a0484f1398c8",
+  "controls": [
+    {
+      "snr_db": 6,
+      "stage61_phy_sha256": "2daf97a3f28927c06b73d640789d5f174714367986917c66c0d01360f9d9d07b",
+      "noiseless_id_matches": 256,
+      "replay_id_matches": 256,
+      "crc_matches": 256,
+      "oracle_matches": 256,
+      "before": 33
+    },
+    {
+      "snr_db": 8,
+      "stage61_phy_sha256": "c15e479dd20d61d683ce64ba9584a9ff24e615b8237a3d35daadb2188ceb7e6b",
+      "noiseless_id_matches": 256,
+      "replay_id_matches": 256,
+      "crc_matches": 256,
+      "oracle_matches": 256,
+      "before": 6
+    }
+  ],
+  "replay_sha256": "65a9314109a8eb6707b2636076fd7d57d55a1e48ea433c195f8293855a0437cd",
+  "tf_internal_sha256": "9c6972819b0fab64fbb7526292e9420b13cc9b6a9b82a61f08015992f4aa429d",
+  "frames": 80,
+  "positions_per_array": 20480,
+  "mismatches": {
+    "transmitted": 0,
+    "received": 0,
+    "crc_token_mask": 0,
+    "oracle_token_mask": 0
+  },
+  "rows": [
+    {
+      "stem": "im00_db6",
+      "phy_sha256": "959dacbe787cc500d8224c58d998c013b6139423dfcb7f7e5320d7cacf7af8cc",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "27e2a0a1ba23fa612baf75575de52a22beee865014224bd009f8342e60d7193d",
+      "crc_bits": "e29d3237b2d64f5f7eff5a6f58f96595ec7e3b7ef4fdfdea23ffff43dad7c5fe",
+      "oracle_bits": "421d3017b2964b5d7ed71a6f40f96195e47e395e74e5d9a223edff01c843c5ca",
+      "before_bits": "0200301420100108501212450098600100240840240159800141800100034088"
+    },
+    {
+      "stem": "im00_db8",
+      "phy_sha256": "7241cc0f9b368c6187bc47a30468635a4247b063332526a1d7c8f4dab56148ac",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "a05f761a5dd543a65afc133f743a98c27335e2d914a7a8be90283efdd422ff21",
+      "crc_bits": "a1200004110101000020000000000840088000a8004446014004800500104110",
+      "oracle_bits": "21200000110100000000000000000840088000a0000006014000800500004000",
+      "before_bits": "0000000010010000000000000000000008800000000000004000000000000000"
+    },
+    {
+      "stem": "im01_db6",
+      "phy_sha256": "a0703d08ba9f82758283471c8b7d24f3cabb95b69d3b4815686e8bd674e1b459",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "1c0cfa1fef2909ea3a0cc7160ddd8217784d2d79c6b3ff2d715495e2b8c5608d",
+      "crc_bits": "6abf103f1ba3cb41da41ecff8303f0838e47f63ff247cd754d03ee1c55d0fa74",
+      "oracle_bits": "4abd103a0b23cb41d041e49d8203e0820a07761fd007c9650d0246145440fa50",
+      "before_bits": "0825100009220000000024008201200200023019100580010400420054009810"
+    },
+    {
+      "stem": "im01_db8",
+      "phy_sha256": "d03339103f7770770d64352d9980eb244e24817ec5c7a0e46718ced7bc241b49",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "efe5de3e821f8f40519aa980cafd2b87c7a1e434f456d8804c5b86f00f18dc1b",
+      "crc_bits": "304040048404245400120002010112220040088042c004108040000001040004",
+      "oracle_bits": "2000000484040444000000000101122200400000420004008000000001000000",
+      "before_bits": "0000000000040000000000000001120000000000000004008000000000000000"
+    },
+    {
+      "stem": "im02_db6",
+      "phy_sha256": "219e2aa8428465ff8f1439403d0263fcf93396817f1d74c32958512efe06630c",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "18e7f49113f7c16d1ad843915f483c42579529c4ee774b4ca958af41e28f4898",
+      "crc_bits": "bdb0c55b16129c0f1b49f2556da34d14d4bd2fff1214e975d8a8a9ad04db9e97",
+      "oracle_bits": "bd90851800129c0a1349f24169224d0450bd0d2702148835d8a8212900d01e87",
+      "before_bits": "9d00000800021802000902400920440040b00c010000881408a0000100000001"
+    },
+    {
+      "stem": "im02_db8",
+      "phy_sha256": "082ded5b95d3d619bdf2079e9e0b8f54884aa1954b25afbcfaa9ca7bd31362d4",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "73a6100b00e57037ca23e8252c338f1a2b60c2ba505b7c0b2b2ced36fa4a6799",
+      "crc_bits": "6020580120040240080000b0400900a080408e808060004801008004012b0138",
+      "oracle_bits": "0000000000040040000000000000002000408000006000000000000000000100",
+      "before_bits": "0000000000040000000000000000000000000000004000000000000000000000"
+    },
+    {
+      "stem": "im03_db6",
+      "phy_sha256": "22f697ac610849970d7a3a1b438b594888ff51fb84fe3eb01c5785d29217ed4b",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "8826c6372f0a04a4af405a20b68b26a902612d3f0861e8f3b832ae507e27f5d6",
+      "crc_bits": "d7e31f957f0b7f1e9fefb3ffb3f3d99b37fef7ff4dd6ff7776559f63dffefe5f",
+      "oracle_bits": "83e11595670b660219ebb27693d3d89b3354b0f74996ae3636559762486a2217",
+      "before_bits": "802004002503420008a920621153c019014000d4008220100054024000220210"
+    },
+    {
+      "stem": "im03_db8",
+      "phy_sha256": "31e2cb81c4aeec0ffafc3a501307f814badc911a48682af31765ae1d16ebc423",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "6dda07936f7b38019c60c19a3cb8a2c7db6158219c73e57b7a5bb67226bfa458",
+      "crc_bits": "0200470001148000142200090000188014088000000041450000000180202004",
+      "oracle_bits": "0200400000148000102200010000108000080000000041000000000000202000",
+      "before_bits": "0000000000100000102200000000000000000000000001000000000000000000"
+    },
+    {
+      "stem": "im04_db6",
+      "phy_sha256": "7b03bdde8d4e85e429794ab4630f9b84a0867d908438a827db5c5e8ca6a3735b",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "d4071539907a24901c43c919808a24b3c37e65b7ded0d3f704da8b54d2e8f2fa",
+      "crc_bits": "adf54b94331ec3a517be75b886c36797edfbf6dcff8e3f7e749770bf5dde773f",
+      "oracle_bits": "ada04b90331a432511a2653086c10784ade2e6945e842f6e5497603f598c4707",
+      "before_bits": "a1200000110002000100453004800000890042005404040e1491600851880103"
+    },
+    {
+      "stem": "im04_db8",
+      "phy_sha256": "e4ae20510c2286017f516e7ee1cb593265bbdfea75dcc01591006d85b568e5dc",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "4f0f659babb2c12678f34411f6d7777863ba161ec808b8e7f2e976b2a67037b4",
+      "crc_bits": "0440000009100020000200104890000200c00301100080001400000004600602",
+      "oracle_bits": "0400000000100020000200100000000000c00200000000001400000000000402",
+      "before_bits": "0000000000100000000000000000000000000000000000000400000000000002"
+    },
+    {
+      "stem": "im05_db6",
+      "phy_sha256": "e3f6d82dcaac74b6254a8841521451aaa2a5a6a7917495bd1392dc95081157fd",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "9518fa543c60081b0c6a68ba00e876e492b5bbb47d3bec5fc3ed31b09ccb8826",
+      "crc_bits": "229a77a504cccc0c713216f66244a3169c2790fdd98eb50ef8a12eb6f4f9fe1d",
+      "oracle_bits": "229867a404c4cc08611212f26244a314842790add98e140ef8a12e82f4b8fe0c",
+      "before_bits": "2200020004c40808000210026044010080028020c102140010a0240040308208"
+    },
+    {
+      "stem": "im05_db8",
+      "phy_sha256": "c4ccb5e2442d38c35954b4a4db6cdbaa7355d405a3ea723c4ef3854ca0e0b7f6",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "a03bba2cad6a999fae1560d38d661163872d74900c2276333a1899d0562cb059",
+      "crc_bits": "48900918000002000190004142003160024000084c34040400d0008140000028",
+      "oracle_bits": "08800008000000000180000102002100020000080c2404040090000000000008",
+      "before_bits": "0080000000000000008000000000000000000008082000000010000000000008"
+    },
+    {
+      "stem": "im06_db6",
+      "phy_sha256": "d507de8c250f487263a323fc299a9c26d4d0d12e2ccfab344f090594fde2e5df",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "f34ef298efa51b6e81c267f138aa50e5aba849cc674ac15584688c793e58156e",
+      "crc_bits": "0f3c98417125349b6907264d3ce66e029169527c6c57ab8fb6eb1f14b6049daa",
+      "oracle_bits": "01389841512510880800260d1ce02002002912684417ab8e9409170412041da2",
+      "before_bits": "01201000000010800800020d1020000000000008400021028400110402040100"
+    },
+    {
+      "stem": "im06_db8",
+      "phy_sha256": "c1de098757e2a1eb1e66cc3aff998e77993131ba44eac919dbe4a6cc290147fd",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "b436a0b0fd13314efa8ac1dcfa42affa0ae436fe904e9dabd913e0528eb9b7b0",
+      "crc_bits": "414108a190500a04188058000020000b0a84140204112044000144a408200044",
+      "oracle_bits": "4100080080500000000040000000000102000000000000400001442008200000",
+      "before_bits": "4000000000100000000000000000000102000000000000000001000000000000"
+    },
+    {
+      "stem": "im07_db6",
+      "phy_sha256": "e3f396d3fc37670b89f8f9a2d7aeebc194e3cf0855ecaf1dd11b39b3e7338dad",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "0e3e10a01c9b03c24fe450f76a69d899cbdbb5afbd703f08c9e21a3dedaa11e3",
+      "crc_bits": "6144f1d35aad934fa5e7673712fb695ceaaeed999ffbf78f945f55f4deee7710",
+      "oracle_bits": "0144e1d35204824e05e5622710f8015ca8a2c90104f06404944555148ace7300",
+      "before_bits": "010420411000000c012520041088000c28a000010050000090044004804c7000"
+    },
+    {
+      "stem": "im07_db8",
+      "phy_sha256": "12e4a15072aa56020cff2a6935a1e5b3084d64d28205908e4a61cde07448a809",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "02cbcf625bd778ff145575cbd76aa12902f9e3c395b4334eeea0ec52a698b414",
+      "crc_bits": "1c0820209018040020800110a804202000800000488220c00001010000000001",
+      "oracle_bits": "0400000000100000208000000800200000800000080020c00000010000000000",
+      "before_bits": "0000000000100000200000000000000000800000000000000000000000000000"
+    },
+    {
+      "stem": "im08_db6",
+      "phy_sha256": "7ad93ceed0cecfb369c8e0e0e4c6a0d5d5cb80b5ed5db4917443baecc1dbdbd6",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "808f5fd4ec85fdfc08d084ef85178c7230711a73078edb0969a55181ebccbd00",
+      "crc_bits": "28657fff2d72f3b76ad9e1c81d1c6fe6df43d1c65106ef70e3b1f431617b3ece",
+      "oracle_bits": "204570bf0c40f0b70819800808100da0d70090c440026c6081a0702101202ec0",
+      "before_bits": "0000603c040030950010000008000000c0008004000204008080202001200400"
+    },
+    {
+      "stem": "im08_db8",
+      "phy_sha256": "6fbfd7bc7033f41b893c0d8f90cb4cdc10030a8f0fd8a15580b4250f5222c093",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "4a733cdf230ddff3e64dbf298c946fe0be3e9a346a4da59a840ba2503bf7e863",
+      "crc_bits": "220610000c4000000021000040000011600128440e86880ca21c012c2e20f130",
+      "oracle_bits": "02040000084000000020000000000010600008440000000c000401200c200100",
+      "before_bits": "0200000000000000000000000000000000000804000000000004002000000100"
+    },
+    {
+      "stem": "im09_db6",
+      "phy_sha256": "3639d30d6810844d9623a7557bc1c10f20288ae5385844747c5bcd129860e575",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "bc328a41e61ae8f658e017ffcaa3e6c1f43724ea8c9bb8da86bc9c816bc2db98",
+      "crc_bits": "2adbebfbfa378a792ff6634f7d9fdb6de67dab5e445f347dd108f54f72ef9df5",
+      "oracle_bits": "2ad9aa69b8218a792fd64308358a9b69e4742b46045c145dd108a04d622b9df5",
+      "before_bits": "229020403000802022c4030000081101e4000144001004190000200020080481"
+    },
+    {
+      "stem": "im09_db8",
+      "phy_sha256": "e9cc13e8cdb366d4ab802e100c85b1f0e89689eaabb2c8ca365534aae5af4e2b",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "3d2b253059efff099a21b508da9fc0bc515079855fbb5ad05ed7f78c9c2277a1",
+      "crc_bits": "a80014002500248110108034202080100a8100000b100d128085a30008002501",
+      "oracle_bits": "a80014000500248110108030002080100800000001000c108001a20008000500",
+      "before_bits": "8000000000000000001000200000001008000000010000000001800000000400"
+    },
+    {
+      "stem": "im10_db6",
+      "phy_sha256": "a2e3a595c751dd76d0fb542363f67eddf31df311edbd64bf60e34f8b13331634",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "defe9ef04632c8301e37f1f563fa1e2ac1eb680fabd805ec3639d48ef10424bd",
+      "crc_bits": "edc5f9ffcf712e1b36bc75dde717f6ef55ab7eb7cf8edc69647964fffbf1cffc",
+      "oracle_bits": "adc1f16f87002e13041c41854315b2ee14ab2e36cc0458294069448f6be14fbc",
+      "before_bits": "2001300900000a10001040840110200814090414c00408004020048d0a004010"
+    },
+    {
+      "stem": "im10_db8",
+      "phy_sha256": "be25537a326ec79f78c30b61f076a70ce6346120c504c200c58acce8eadfda73",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "a9764907b2ddeb8f336c850b3e1516397d60014b2c828ed9a9680e6a07cb36a2",
+      "crc_bits": "0008320210601008a00120108004051082000028000500801000020001201000",
+      "oracle_bits": "0000000000600000000020008000000000000000000000000000000000000000",
+      "before_bits": "0000000000200000000000008000000000000000000000000000000000000000"
+    },
+    {
+      "stem": "im11_db6",
+      "phy_sha256": "2c60a7e81daf1497e10b1e15b13ea7a50d873a9874324036f77ee581c4e6d7c3",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "1de4b0d01fe97a822d0f77be7d45d36321b39c551bbec628f952481bdea006d0",
+      "crc_bits": "3ebae03cd865a142ff10797dde85ec873d8abf66bfdd1c30561eef4763dd118e",
+      "oracle_bits": "2c10603458412102fa10785d9e052c03158a9b40b58d1030420c870762d9008e",
+      "before_bits": "0800000400010100d81028041c040c0205001100300400200200070202400002"
+    },
+    {
+      "stem": "im11_db8",
+      "phy_sha256": "18cf4919b6aaaa1a1ee549a94c7283fb77d6d43dec74c05e4e450a1272c86a4e",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "4e017efd94094b07772467f8ab158230e217a9a3f533be72eb92767d5cff6e62",
+      "crc_bits": "020411800000a00014008a800c9c80021004004005001064a882004188900940",
+      "oracle_bits": "020000800000a000140000000c88800000000040040000200802004180000100",
+      "before_bits": "0200000000000000100000000080000000000040040000000000000080000000"
+    },
+    {
+      "stem": "im12_db6",
+      "phy_sha256": "cf59dcdd5c70b03426e9120fe6eb24a98ad168bd289683c900d5c0dc4629517c",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "7a73ad37d49e0894bbee99cdd0ddd4b42cbd8feb8a287caef94eb898feb6f935",
+      "crc_bits": "3e27d1d5efe6dd6ed345e300c7da52896dfe4f78c5e11c8354573cbf7c35df2d",
+      "oracle_bits": "2a0651d1ef60d56e9301610047da10812dbe4c0804c11c82541304bc7c35cf0d",
+      "before_bits": "080011c16400802211000000070200012c00000000400c00000200005024c408"
+    },
+    {
+      "stem": "im12_db8",
+      "phy_sha256": "20fae31fdb3878db55500ad15d573dc3f13416535bf9eaf851441925e3fcd543",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "0999cba3c3a63f171d3287ad8f7ae4722219ea692472df2bdeafade806c33698",
+      "crc_bits": "10200001006000808c1880000000820c00010340b13602010202580900140020",
+      "oracle_bits": "0000000000400080000000000000020000010040000400010202080800040000",
+      "before_bits": "0000000000000080000000000000000000000000000000010000080800000000"
+    },
+    {
+      "stem": "im13_db6",
+      "phy_sha256": "bbac93a4170b90746777a23e0c5eda9ecef65d2225456c927484dbcd161ff131",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "282a94bc3cbd0759f9c74e863d1661c6b653248584e9b8baa34ae51a7c7a2380",
+      "crc_bits": "7b5d53dedf3925ffea1f27b57b8ff7e7ed636fbb8fb0f288f4cfada69fb7fd3f",
+      "oracle_bits": "4a44038217312555801b2111698035054921082a8c806208b087aca212a73c07",
+      "before_bits": "0a4003001010240480102010400005010001000004804200000080a200802000"
+    },
+    {
+      "stem": "im13_db8",
+      "phy_sha256": "986ea1d767b4de93d06f4be67270ac9409b8efa70dbff54bbf3e79a34e5422a7",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "a53d6123d149074f1c16ffe8b6c00db7ecbcde70243f31ef353c8767aeda2bae",
+      "crc_bits": "9501420180882010c002000003d0c50a2100202013400108e00104a0004a0400",
+      "oracle_bits": "9500020100800000c000000001d0040a20002020134001080000002000480000",
+      "before_bits": "0000020000000000400000000050040800000000020000000000000000400000"
+    },
+    {
+      "stem": "im14_db6",
+      "phy_sha256": "9acd821030a47f0ec32ee6e2a765909362e13fceedfdfb2d36c53b7de99d52db",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "8c372ab9dc322df8b1824f890b010bc0c134b1663daeabb02ab332f566612414",
+      "crc_bits": "c82a9fabdeed9ace4e77ccd583f2c8523af3ed1fa5c351d759a979287e7d934d",
+      "oracle_bits": "002091ab9ee098c84643c85502b2c0521af3e10da5c341c34829702816599349",
+      "before_bits": "0020810a16008080060108110202400012016109208001004000402002509108"
+    },
+    {
+      "stem": "im14_db8",
+      "phy_sha256": "6a1bc20511f663fe3c7cb72ac8c747524bc515a48bec0eeaec5265d96cf60b45",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "eaeb8657d0c888b6cd8ff7063109cbb464cd13751cee8f5b9ade3f6ec30f9106",
+      "crc_bits": "901116683d00c440001821012000500400082288400000c20002603183028000",
+      "oracle_bits": "100010682c000400000021012000400000002088000000020002401083000000",
+      "before_bits": "1000000000000400000000010000000000002088000000000000400001000000"
+    },
+    {
+      "stem": "im15_db6",
+      "phy_sha256": "4c9ece5de1994a1e9d60e881b78283792a17df53c744e32339dac101fa76269b",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "d4a349c901237ba16b1e36f4f0ab8cd8ed24170f5db94c0a51ab1499b12098bc",
+      "crc_bits": "3b9ff5ba28a64ba3efbb29f7f5faff99e6fbe9ed79aeb895fe45bae2f8fb734d",
+      "oracle_bits": "3b9f55ba28a44b81e59321f3e4fabb19e4ebe9ad79aea8053e458ae0d0e22344",
+      "before_bits": "1a82002208204380401101f0e40200084020400d3082880018458000c0000104"
+    },
+    {
+      "stem": "im15_db8",
+      "phy_sha256": "1e32beadb2c91c666593eda80857f9bb34402b8474a88846b1635e51e43c0fbf",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "41feba169fadd317beff7907a730d07ade86abc2560c2017d1fb345edf496938",
+      "crc_bits": "404014a0201042000040010414c010119504a080182204851100801112a24100",
+      "oracle_bits": "0000102020000200000000000000001100008080000200000000800000020100",
+      "before_bits": "0000000000000200000000000000000000000080000000000000800000000000"
+    },
+    {
+      "stem": "im16_db6",
+      "phy_sha256": "5585e896f613f456d47f9b35627a97f178320059ea0b1250b01e17b68415b496",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "5ed828c713502eb33b80d35902f53d8d6dab417a11aa874a38ab4ff463b50f8a",
+      "crc_bits": "e10f8930ebb6e32f7532a685bf1315643daf37e7605b17bda3a99bdfe3f33d17",
+      "oracle_bits": "e10781302a3243297532a484a7121564292a27c7604a17ad83819a1de3612d02",
+      "before_bits": "c0030100221041205500200427100404082a2006004a04a801008010c2410100"
+    },
+    {
+      "stem": "im16_db8",
+      "phy_sha256": "d90df1614eab096ce371182acbdf5a1bb3587eca5cb7b132e8d803abeb5d823c",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "26271449f0d49f47eb2320bfec1f5d59d25ee2a701aa2edb97263324a5018e76",
+      "crc_bits": "168002431008009000851c402080006a0800e0c6084026a29215e009354080a0",
+      "oracle_bits": "0600024200000000008404000000004000006082000004008014000104000080",
+      "before_bits": "0000000000000000000404000000000000004002000000000004000000000000"
+    },
+    {
+      "stem": "im17_db6",
+      "phy_sha256": "1da08e8f224be8e3bcbc1446f3b045efe971e7f06ed5e461ac0a33cb7e7464bf",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "b97ce07f201bc90e9bb6ff9366610065409e9c8125470fd6f4398d21e1ad57a0",
+      "crc_bits": "7fd0cafd76b393e7dbebad9e7d2ff5bd19e0ffe40ffadcf60fb13ecab375837c",
+      "oracle_bits": "7fd0ca5932b093a6db21a19e712fb4310960fe640ebadcf609a11ccab271817c",
+      "before_bits": "40900a58200001068200009800020401006088440e88108208a0088210610104"
+    },
+    {
+      "stem": "im17_db8",
+      "phy_sha256": "c875123df6b94d01bbf92cc9160a27cf8cdcd613135b864d7a7b5469823d53ff",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "b49719b2e6f2e671fa6596d91adc5bc44bc5ef3597ad00a9a399f647720a5068",
+      "crc_bits": "10021508020044001400000101e48802091010000c01410608800500481201e8",
+      "oracle_bits": "0002000800000000000000010020800000101000080040020000000040000020",
+      "before_bits": "0002000000000000000000000020000000001000000000000000000000000000"
+    },
+    {
+      "stem": "im18_db6",
+      "phy_sha256": "ca6b3aa2d3470189614f554a5b56120ffe39f56b35fe3a25ae335003855378f5",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "0af38e0d34a6a64178619665b695f00f89f78000703f1c424c4479b6be470a30",
+      "crc_bits": "a36640db776fd327b637ecfbdd936ec11a93ceed196fe384ebe6bbfcdefb7ff7",
+      "oracle_bits": "8362405b642f4127a625ec7350132e811013cea9094ec38469c03bf80e696ae7",
+      "before_bits": "0040400a0005000582008852401200000001c408084442842100214000000843"
+    },
+    {
+      "stem": "im18_db8",
+      "phy_sha256": "9c0fda50844fec1edf8763a9eb9fe4fe77f8d63d489f5990948b7a5d1c54c296",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "15daa9c9529b47b30e4ebfbed48eb536f71b4b3a9daadd2febe4d851639d1b64",
+      "crc_bits": "203004341000008413002008020280a0202200008204010060011080080c8000",
+      "oracle_bits": "2010040010000000100000080200000000000000800000000000000000000000",
+      "before_bits": "2010040000000000100000000000000000000000800000000000000000000000"
+    },
+    {
+      "stem": "im19_db6",
+      "phy_sha256": "b51a25742d8bb62b09670498105c43f51561e264e82ab1a5964704469e9f9517",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "ac3397f2b73af134ac4b29a22f9b5339dce97054bbbae372efb8d583555fd78c",
+      "crc_bits": "f7c7fdff55afc5fff3bf77ffdb964fef577ffb9a53fc43ecb9fdaffffbd7f3ff",
+      "oracle_bits": "e786bd69058dc5d4f1ab737f8a064f83473ffa1853f44260b0dd27ce7ad4a3cf",
+      "before_bits": "008020010400c40471280248020245014536c2081010022020142400500083cc"
+    },
+    {
+      "stem": "im19_db8",
+      "phy_sha256": "7b19fa85d40e51c3a20b7e9052201a33e78c90d05f3ec48e626d099e04ec5c81",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "b3493ccd10e1f7aee1a3c536a26f539c6a50551f0fc3e896c1cff8c924cf1ca8",
+      "crc_bits": "1100008514a0040b1008141040140a290400080240000160000802b500501020",
+      "oracle_bits": "00000000042000080008100000040a080400000040000040000800a000400000",
+      "before_bits": "0000000004200000000010000004000000000000400000000000000000000000"
+    },
+    {
+      "stem": "im20_db6",
+      "phy_sha256": "9731f21757475764657d99facb877d4bee2dc604c2e87b67134529b845c56302",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "e3c19dcc32320a8cc70fdc38a600e9748ee5facecc11e7fbed841738605897a1",
+      "crc_bits": "6ffd0dd9a7e0e9331959b577558f663b526fffceffdd638cbb478f0ff66fe269",
+      "oracle_bits": "65ed05c981a0c03300599135058a603a126f3b80fedd208cab430c0df60ee268",
+      "before_bits": "0049054100804022000000000482201810001a80e00020008040000142048000"
+    },
+    {
+      "stem": "im20_db8",
+      "phy_sha256": "9e33237e817f6c7508b49a3b18533b4aaa3b68f4cf7940bcd484fd826e920063",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "59b4886a8b6b7149a523e70885baa9d2fe70e9a9f0351adf0a9b20d0eec17e52",
+      "crc_bits": "04040a010212324009000008000310868000242000000402c000500048801001",
+      "oracle_bits": "0000000000101000000000080000000000000000000000000000400000000000",
+      "before_bits": "0000000000100000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "stem": "im21_db6",
+      "phy_sha256": "85659426ee327e08207efff616a55bc5f4a3a4c9a5ce0b30744d95e0d3594af2",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "36f1e421380c222d38d0e5f7b6e21abdaefb4936a63375b326a852fda206383b",
+      "crc_bits": "99686f68bd9ac23de31ece766fddefbc60da5efaf3a6e5ab439da8fad4cd66fd",
+      "oracle_bits": "99286d68349ac03c631e06726fc8cd2c60d85eb2e3a4e48a419da0b2d0cc6275",
+      "before_bits": "01000c4800808038200004520c000d0800d81c0020000088000020a000c00040"
+    },
+    {
+      "stem": "im21_db8",
+      "phy_sha256": "3824ab604a07c15ad94fdaeedfce8e0e94409bcb8a417be1a75b69f591f52e2a",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "37e68a4e60c65c4b64604f0f0e87b91423576abcf9644cb1e934e687d44c2312",
+      "crc_bits": "2820013008000c0a0440444841040088620204488002101105840308038020a8",
+      "oracle_bits": "002000100000000a000000484000000842000000000000000500020003002000",
+      "before_bits": "0000001000000000000000400000000800000000000000000000020002000000"
+    },
+    {
+      "stem": "im22_db6",
+      "phy_sha256": "9f2dd7cd190b0fdc3e8f6fb8f66d29120a2bff875eeb078e60367138ae331580",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "4254d82fc0f49231661c59d9c8908dd07bbe59658e9112642acdc85bbf14842a",
+      "crc_bits": "ebf5a9effae848feffd5c71a556ff27eaf5db7dff9b56f717feeefe6da4de3ff",
+      "oracle_bits": "a354286fa26848ecbbd0c018554ff0562e51b1df78b102404f4ccfe41a48e2bf",
+      "before_bits": "23400006000048208b008018504e005028412110009002000d0849e0000020b5"
+    },
+    {
+      "stem": "im22_db8",
+      "phy_sha256": "3aeba53c619a194b3f01182730cd94183dbb3b338710048d1fa2aa01c479ef50",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "ca46278cc1baa4adb810ef2d2d41a9eb6555d4821ba1d589b1ac7e39999757ae",
+      "crc_bits": "2050000004181201401050844210049200b820110808008c4608015281006005",
+      "oracle_bits": "2010000004001001000010040010048000800000000800080008001000000004",
+      "before_bits": "2000000004000000000000000010040000000000000000000000000000000000"
+    },
+    {
+      "stem": "im23_db6",
+      "phy_sha256": "196a5a36088eb0ef2b0910b7272d54ed7c1e3337f7cea5be9074002321ec23fe",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "32e75a59c463c7531996e40d5b0b18cc23e82ce310579acfdcd4e87eefcac103",
+      "crc_bits": "f13e7571996f5a6f7cc29f104c77ef4961ff097db5732b1de192b9b74faf3ff7",
+      "oracle_bits": "b11e7571806b5a675c82971000776f4961f30154a153291de192b9b64daf3eb7",
+      "before_bits": "80006000000808001c80100000202808408100102040211c2100b83601ab38b1"
+    },
+    {
+      "stem": "im23_db8",
+      "phy_sha256": "37121bffc0088fa9dc4fb18a50f73dc5d1916ecc0b3379cdaff3c69e1ee557a5",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "fee000f5e7d8eceae40b9ee3e911463bc5bf98bd22696a1a78b0a2f0c44c5147",
+      "crc_bits": "1440000400200402102000000000022888808080a00810802420000000024800",
+      "oracle_bits": "0000000000000002100000000000020800000000800000002000000000020800",
+      "before_bits": "0000000000000000100000000000020000000000000000000000000000000000"
+    },
+    {
+      "stem": "im24_db6",
+      "phy_sha256": "8d4378acf6cf9f90d4b228c94037e16f3aec2b53527d196797d466799852cec1",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "7db0f0b505361db43d80406f32db7fa75b28b89be213866f6ebe2e7fdbc6522c",
+      "crc_bits": "36de91739fdc87a7ece9e1f9bf7259e63df9bebad5baeff287927bed093f2d13",
+      "oracle_bits": "30dc9173825c0726eca8e1b9af4251e61d31069a5522e43287905acd092d2c11",
+      "before_bits": "2080800200080422c828a0a82400108205010080410264308100008109282400"
+    },
+    {
+      "stem": "im24_db8",
+      "phy_sha256": "33b65b80325cc4124695276fdf62fad851a8f2fec17d693865fbaec9aca6803e",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "00b40d65efe63391af5d433e353f6497634398e877ca653ff8e99e383ce84ecc",
+      "crc_bits": "6206088047830081234d08101030801000a83001080c088108002000a0048000",
+      "oracle_bits": "2000000003000000204000001010800000202000000800810800200020000000",
+      "before_bits": "0000000000000000004000001000800000200000000000000000000000000000"
+    },
+    {
+      "stem": "im25_db6",
+      "phy_sha256": "22176abb3486f66a525a8a55190cffdc456f2c8638ae2059c792a76b190b5b32",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "9bc7f799854e936bc3ebc9cded69637b970f68b327c17386df1d080adcaa2317",
+      "crc_bits": "f0fba1ba5a5b9336ca7c81afae2abdb62964df9bc9d95a3d5eeb7a65e01cddff",
+      "oracle_bits": "70fa808a4a598232ca7480afaa2a05962964df1bc998523d1ea32a61e014cdfe",
+      "before_bits": "404a0082080082304030808308080404012498020000021c04a228200010857a"
+    },
+    {
+      "stem": "im25_db8",
+      "phy_sha256": "410504e3cf1e95d00270bf44b5a44e67f11ba317f99c8129527a3ae8120bc3de",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "a0e21d0d4f8f3250bcde9985e41a43bd5550be1283b98fb0dda940f73686379f",
+      "crc_bits": "cce4c00a120202100084822248081804642480023108565800814005909c6c06",
+      "oracle_bits": "8820000012020200008480224800080064048002000816400081000010144c06",
+      "before_bits": "0020000000020000000000024000080020000000000002000000000010100402"
+    },
+    {
+      "stem": "im26_db6",
+      "phy_sha256": "af61f23bba364ee50495e7e6c76984baae2768d544f7f486857b4bed6538e27d",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "cabbc4d3564aff83c1bd4790dbffc5bb00697a7c3516f37600585afcb8fff902",
+      "crc_bits": "001db6c385dcfe41fddc1385fa1e401ed97b4572fb912af4d1db515def188a43",
+      "oracle_bits": "001d32438148fe41f4440185d01a4014017b4472638102e0911b511d6b180a43",
+      "before_bits": "0000104080403001544400010008001401100020428002200008011d01000000"
+    },
+    {
+      "stem": "im26_db8",
+      "phy_sha256": "7c52641f16e00e3b0554834bba09bbfdd41d38f8ad818c20cbf9f417e1c1808f",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "2e4b29a0791f039104b91a0d7f18a40cf9e9f1fd82877dad54c7d80469b6998b",
+      "crc_bits": "008000003490008108a318461206001ac2002b400018000900a0004002800880",
+      "oracle_bits": "0000000004000081088218060000000200002b40001800080020004000800880",
+      "before_bits": "0000000004000000080208000000000000000140000000080000000000000800"
+    },
+    {
+      "stem": "im27_db6",
+      "phy_sha256": "99832b6d698a575b3266708512f56dd235a0ecc536d1e08b054f4bfa54a1f5bf",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "bfe362ec09f00b0ba05b6579a99dad3f9d29687efaef13016b991b4cd75b8f3c",
+      "crc_bits": "dd2bddc91e9fc93697f6cf7e7bb5aadffda3de4cdee97792c2d4e3ffea50b676",
+      "oracle_bits": "5929d5011c9f413011e6c97e3881aa569d2258449c693512425461776210b646",
+      "before_bits": "58208000001800001182082a1800801488024040900920004000402402001204"
+    },
+    {
+      "stem": "im27_db8",
+      "phy_sha256": "480d8541e8746155e32b4a6d15498b1345b4391d79f764ea4886a128863850c7",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "6214e2e93a45428a2c7209023e645c4910291675e1eb8a5f41ef9c9dd364db86",
+      "crc_bits": "304a4500c80860261100a05051006d912580844c020b88052091c44084008081",
+      "oracle_bits": "30000000c0080000000000001100450001800000000080050081800004000080",
+      "before_bits": "0000000080000000000000000000040001800000000000040000000000000080"
+    },
+    {
+      "stem": "im28_db6",
+      "phy_sha256": "2b939561ff1757d906f5fd7369c639dac9f51b095730f3d955a4ca268b486b8e",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "1d58d0669d5f06f86faa6e1892428d34844abf03851d5f8f90856d322672a407",
+      "crc_bits": "58037f4542bff92acd9dafe220cf60db3da6e4d28501ff78eb7659a49938434c",
+      "oracle_bits": "58025e454225492281912fc2200760ca3d8464c00501fd482a62190408380040",
+      "before_bits": "0800080400000802810129820000004034042400000188402242010000100040"
+    },
+    {
+      "stem": "im28_db8",
+      "phy_sha256": "78332a6db3395dba2180f9f535d3bcfba077c2439db0667569ffbd704ae18b02",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "40c3b5a1fddbc1bf7c79a907ba99e751029acbe59c85a2e433a672bbc879ebcc",
+      "crc_bits": "24118000141004a400217006d0200e408a00a00806c000860100224800000481",
+      "oracle_bits": "00110000141000840020000490200c008000800002c000800100200000000480",
+      "before_bits": "0011000004000000000000041020000000000000000000000000000000000400"
+    },
+    {
+      "stem": "im29_db6",
+      "phy_sha256": "bc4d1153117c4f9b9641957a843af609e4d51072c45540bc3b960d62f4ae9f5e",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "92853dba0df1c515caade99441ea656f700e66ea3e8aa6800064f7d1a1d6e437",
+      "crc_bits": "5aa43a9ef7569f9c63a220e45308a3befb4d7b1131157b99f7ff8dc6f58beef3",
+      "oracle_bits": "5a041a0cf6168c9c03a220e44200a09ed14c7a1131144b18f7de0c84718beec1",
+      "before_bits": "0200180036100084010020c00200a002804400101004480002c0008041086481"
+    },
+    {
+      "stem": "im29_db8",
+      "phy_sha256": "bc3e3ce4bf55123e6f8ee8f49e2ad7177cb11c19ffd42e3f2449c13176085b35",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "8afa5a166b31eea6bb2fefa88e4f3723214f3436b9986544d78a58a9f52b18d6",
+      "crc_bits": "21000009a03008110204c9a00640242009000010b31e021554950000202f0801",
+      "oracle_bits": "0000000880000000000408000040242009000000801802050005000000280000",
+      "before_bits": "0000000080000000000000000000042000000000000000000004000000280000"
+    },
+    {
+      "stem": "im30_db6",
+      "phy_sha256": "1502b38c6f8a6b0643cc8a0601eef3d2ce47620686a92af12d5c2ccbfe015860",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "a9f4e37c89e668a7149704c93f1e89a6c48dc0a0baf1465d232678d94ed29928",
+      "crc_bits": "5ee37f84a5b1f06d7d95d27d265a130c0067f7f5892e96fe9fbc57d47a165f5f",
+      "oracle_bits": "50237f80853140055d15d265021a1104006725b1092a14f61db4174062065f5f",
+      "before_bits": "50004400000140040105c000000a100400252001012a00301900000020061044"
+    },
+    {
+      "stem": "im30_db8",
+      "phy_sha256": "e21395e3073ea6386ba513f700564ff9e9193c7a1bef1f318dd9855540233dbe",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "c0c955184153fea04d0cd04d6a45532ad24584d325bb84efc1d095f4d285ffff",
+      "crc_bits": "101d1315c631200001020082000050412c90140188a010640040252060250051",
+      "oracle_bits": "100c11054411200001000082000040412400140080a010440040212040240040",
+      "before_bits": "100011010000000000000000000040400000000080a000000040000000200000"
+    },
+    {
+      "stem": "im31_db6",
+      "phy_sha256": "6fed602909f2becef7acdd37dfae8e175126e95c4b278e3e9604b8151f5720b4",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "75173cf8d8ce9c1a5b4886ac6d680d60283ba8bdd346bf40988ac9f439c02808",
+      "crc_bits": "1ee91f2e8ae8de25bb278ff038758882cdff4f973f161fddea726ff6540a941a",
+      "oracle_bits": "1a691f0e02e0de051b0387a038358800cdbf45823d021e198a526fc054029012",
+      "before_bits": "020102000080040003008580203100000c884082350214100040220010009000"
+    },
+    {
+      "stem": "im31_db8",
+      "phy_sha256": "78cf6210cb50443da7c4d7faf03cbb0d692b8123381ec2a53bc60cdb87b768b7",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "7e3ce9670bf398090660f0daa24718adc1b1961d3e7c760efaaca09a931d5ebe",
+      "crc_bits": "01400810090080186408c2603061c08c0094048039000014184290841b08b800",
+      "oracle_bits": "0100081009008010400800400000000c00840000310000101042100418081800",
+      "before_bits": "0000001008000000000800000000000000000000210000101002000000080800"
+    },
+    {
+      "stem": "im32_db6",
+      "phy_sha256": "e417a9f75f507058d4444e5ec4b2522175d65381d8e1b44e214b9c43e0bc9bd9",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "6dfb6af1b2f13af5eb2125bd21ca908d7c99412fc29a4d302f86afe87410fe74",
+      "crc_bits": "74d3cc773f7de3f8fef780bc0ebc5abdefeea7971f776efeddf7efe2769f6efe",
+      "oracle_bits": "24d34c67105402584ec7001c02bc42a9e8aca59706336eee0d93ecc2748b0ef8",
+      "before_bits": "04004c65000000000400000002a80020a000258006026824010248c0300b0080"
+    },
+    {
+      "stem": "im32_db8",
+      "phy_sha256": "9df3a28582f03b92e041f9dac244aa60419d126a0344a069cefa241f7cb0862f",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "9484b536b4b44edf64a381ccb479f0733c141860030a82123d88d8edc788b56a",
+      "crc_bits": "0c0080010880809d80621030660506009d1008008000a8120048122440e1520a",
+      "oracle_bits": "040000000880000d000210106605040098000800800008120048100400411200",
+      "before_bits": "000000000880000c000000006204000000000000000008000040000000000000"
+    },
+    {
+      "stem": "im33_db6",
+      "phy_sha256": "83ebf4244e231f99eeb7aac5d3ebad0aefa142fe965add9cdc9ec91890244a5c",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "5003275182f7eff00c341c154aa003e23ccd140808a6e633e19a6f6e069fdb5b",
+      "crc_bits": "78b13c467f2f3fbee67235f9629a3adfeadd8ae870dff5beff4cbdaf3dbacdfa",
+      "oracle_bits": "50313044780b12b0e67025e96298185beacd8ae870c7f41ef6081d0108ba4472",
+      "before_bits": "4030000460000030c420240142101848e8840a480046200ac408000100b00042"
+    },
+    {
+      "stem": "im33_db8",
+      "phy_sha256": "f4c00095ce45c32a48340bb8eaba37f68cbb0d0486966afd557e6fd332f80494",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "7a64e2669040ac8fe0b2ad9f3a5ca85f3c5f0b291d6603b0c4615d5666787d02",
+      "crc_bits": "5491240618020820c6080020408201108848808000c41038824400a010002080",
+      "oracle_bits": "540020040000000086080000408001000008808000c410000000000000002000",
+      "before_bits": "0000000000000000840000004080010000000000000000000000000000000000"
+    },
+    {
+      "stem": "im34_db6",
+      "phy_sha256": "66f9ab065a07bfc9ccb89e4f3edf0210f09ea2203bd7bf9ce602da8d1655e90a",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "28cdc1cace66df248ee0903ae1839793ecb85f98b6b7c2638dfd6a1feada4956",
+      "crc_bits": "03ab8c2f11372ba5b68448c62f2efbc2c4b598ef64775fefbebd3dd864bc70f3",
+      "oracle_bits": "0382082f00260301920400002b029a82c02490634054552f94193058442c6072",
+      "before_bits": "00800824002402000000000029000a0080241000001000209011301000082062"
+    },
+    {
+      "stem": "im34_db8",
+      "phy_sha256": "74d35c8e1388275e6d8d141932696f5e81d036f6289098c2f1af7804f3d78ce1",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "5091df66420f42c7929b7621d0d90d347737778dc4cb9ea01ca207f93f292e9c",
+      "crc_bits": "0023c0100c1a8000008100014018109115548001a1033142c1008a04a190010e",
+      "oracle_bits": "002080000c10000000000001001000801104800101000000000002042000010c",
+      "before_bits": "0000000008000000000000000000000010040001000000000000000020000104"
+    },
+    {
+      "stem": "im35_db6",
+      "phy_sha256": "8e65d75982455a5c3176cc5785e902471d85d1e959dac80cdc0c5f29b8d8e6a0",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "a7a51eb4d46744fc1ebf6a2e95c51af867e0c2edde1136d51ab581e9bb1b106b",
+      "crc_bits": "d59efb3b8777b9ee9fd74a9efdbfddddbcaac3dbfef65fdbc507bf77ded5b67f",
+      "oracle_bits": "c59ef93b867699ec93d7428e69bbcd9938a8c18bf4e65fd34507ab745cd5b27e",
+      "before_bits": "8182700984421060100600046801811120000108a020005140028a740484000a"
+    },
+    {
+      "stem": "im35_db8",
+      "phy_sha256": "8c9266897cdda396db865350b6ca4a6e69eb3dd9761a5d7780afeaf3c3a478f9",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "fe6a780c97845a8ec97e94dbdebeb40ac0ced898d5f5fa9b12e11fba17a9b0d4",
+      "crc_bits": "10c148c160b2a2228080a22012401ae24110071272004c8410000212008044a3",
+      "oracle_bits": "1000008020a0000000002200124008e200100500300048040000021000804400",
+      "before_bits": "000000000020000000000000020000c000100000000000000000020000804000"
+    },
+    {
+      "stem": "im36_db6",
+      "phy_sha256": "a2f9bec5d2acafd2cf335fab861db4dedf6ff35a196786dd21b81273fc222066",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "dbde5b7cdbcc4378a43e057638df70bc8ec47901df5465fa885e3bf010d5563e",
+      "crc_bits": "435b7787bca66df742298eef7d5d9d7efbc8fb2bbb3edbd74bf15fe6d45687f7",
+      "oracle_bits": "03036583b48665d142098acb715d197eeb0843293a36d9954bd1506694520665",
+      "before_bits": "0200410020044500000902c82018193e2a080301000208800081104210500200"
+    },
+    {
+      "stem": "im36_db8",
+      "phy_sha256": "bd3bb0129afc8aac6d003b5f00b365564b76203c92f7660f6352e00762939b5e",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "7b035ce4e65d6dfdcc65d96a38fcb033b3e708c786c1cc3b544dcebf1ec4fd91",
+      "crc_bits": "00e000a4d8901a3040a802204005810100c2f10283110a0002c14284e40083b1",
+      "oracle_bits": "0020000080800a2040a800200000000000029000000002000200008480000200",
+      "before_bits": "0020000000000800000800200000000000000000000000000000008080000000"
+    },
+    {
+      "stem": "im37_db6",
+      "phy_sha256": "8ab4af17eaa602030863e4e8f0cf3a2e9668869fd9063d90af7700f9fe971861",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "e7896b2df93e2e79c1ce0fd877624a76588714861fc918be142a75c494ba3418",
+      "crc_bits": "35dfde7bfe04e2db7fadf5fddd4fedd9e9def7e1fb47fff901ae6eb2bededcb3",
+      "oracle_bits": "31ce1e73de04e09b5fa595fdcd4fedd8690ed7e1f947a5e100a64e82b4dad8b3",
+      "before_bits": "204a08614000209059841081800009080004c080384020600004068000420033"
+    },
+    {
+      "stem": "im37_db8",
+      "phy_sha256": "1e4b036d30a7ea66eb12543072f65dd86b731bd2fe1d3c515f7b348a0cbf357e",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "bca48480a0dd9c7ee9d95391f72abc0831f7e792686306ad84fd68b1929edc0e",
+      "crc_bits": "0050a108220043001302708418850200004000021200d23802082c3008cac800",
+      "oracle_bits": "00408108220042000002600018810000000000021000d0000000283000000000",
+      "before_bits": "0000000022000200000220001001000000000002000000000000282000000000"
+    },
+    {
+      "stem": "im38_db6",
+      "phy_sha256": "3174dfc7b0911326c350bb038095ef48f1813cc988a0a79c504db8aa505ec6e6",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "c50e5b1ef520f3da1707f6ad59c791c447ca008d3d9ac85affe2ee72ae73bbc8",
+      "crc_bits": "41b67d1fb8a717cac3335f25bc7db93bb1547e19f7d795cf39f51ae72e7535ff",
+      "oracle_bits": "4134250bb02612c0c22355012475a12181543808a294158f31b01a622c25342d",
+      "before_bits": "0114050120001200802005000421200001400808009010081030184008040009"
+    },
+    {
+      "stem": "im38_db8",
+      "phy_sha256": "16b547a3feac0ec3ded82a182ed9fc56b70a51406b4afc11ed7dec299571ace4",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "e3550bc416b76957acb2baeccf6195874d1c70f0dfa7baf8202be8680c64c6d9",
+      "crc_bits": "09000008101000c0a8201d002168210c0800802080404285d000200211202001",
+      "oracle_bits": "0100000810100000280000000100000408008000800040819000200011002000",
+      "before_bits": "0100000000000000080000000000000400000000000000001000000001000000"
+    },
+    {
+      "stem": "im39_db6",
+      "phy_sha256": "28d5d61eff48894bef06a345dcfea6e81ad8bfc2ce0e6b99de63dd117a17855c",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "b1e5f655a325f35dc163117b3b57468fbbf9d15af308e1405205fa3d4749b0c6",
+      "crc_bits": "f7d79bb7b55cf8537f921f77ddda07d83afb1ee7d57cd77ff4eb5bdd653fbf2d",
+      "oracle_bits": "d3931bb79450c0033b82155615d804983a430ee74578d33ba0eb5a946437ad28",
+      "before_bits": "100212010040c0033880015405800088004204470010811920ea180424010400"
+    },
+    {
+      "stem": "im39_db8",
+      "phy_sha256": "93a33324fcdd40f5fe86e195f702ad8d419a11e7dc2dd36c98d1d8a5d8cd3751",
+      "mismatches": {
+        "transmitted": 0,
+        "received": 0,
+        "crc_token_mask": 0,
+        "oracle_token_mask": 0
+      },
+      "rx_sha256": "35531a40af7727e6a223264859a98f108885a9071bd5e2916d749f5ffe3b55db",
+      "crc_bits": "2000030a100020401008002204008845a104200008444000008004288800000e",
+      "oracle_bits": "000001000000000010000020000088448100000000044000000004000800000e",
+      "before_bits": "0000000000000000100000000000800400000000000440000000000000000000"
+    }
+  ]
+}

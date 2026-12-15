@@ -149,3 +149,15 @@ jobs:
         for file in TokCom_stage83_public.md TokCom_stage83_public.svg; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Rebuild the 40-image development controls and compare all 80 packet replays
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage84_images test_stage84_phy test_stage84_controls test_stage84_runner test_stage84_generation
+        R="$RUNNER_TEMP/stage84controls"
+        mkdir -p "$R"
+        python prepare_stage84_images.py --verify-public ../../../evidence/stage84_images.json
+        python verify_stage84_phy.py --evidence ../../../evidence --require-sionna
+        python verify_stage84_controls.py --evidence ../../../evidence --out "$R"
+        for file in TokCom_stage84_baseline.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

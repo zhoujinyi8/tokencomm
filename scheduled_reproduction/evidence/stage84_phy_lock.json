@@ -1,0 +1,76 @@
+{
+  "stage": 84,
+  "images_sha256": "fcf5193ef5bc81c6477d79bcfdc5bce7d5469846bc66b8a3a733ba1d70a8e01a",
+  "tokens_sha256": "065c21664401a92b976ffd1d86d4502b6f56c7c991fd8a8b37620a98a45a0f62",
+  "protocol": {
+    "images": 40,
+    "snr_db": [
+      6,
+      8
+    ],
+    "trials": [
+      0
+    ],
+    "single_pass": true,
+    "snr_indices": [
+      0,
+      4
+    ],
+    "packets": 64,
+    "tokens_per_packet": 4,
+    "payload_bits": 40,
+    "crc": "CRC11",
+    "convolution": [
+      "101",
+      "111"
+    ],
+    "termination": false,
+    "coded_bits": 102,
+    "padding_bits": 2,
+    "modulation": "16-QAM",
+    "demapping": "APP",
+    "noise": "complex AWGN, component variance = 10**(-snr_db/10)/2",
+    "channel_symbols_per_packet": 26,
+    "forward_symbols_per_frame": 1664,
+    "permutation": "PCG64(perm_base + image_index), tx[p].reshape(4, 64).T",
+    "perm_base": 84100000000,
+    "noise_base": 84000000000,
+    "packet_seed": "base + 10**6*image + 10**4*snr_index + 100*packet + 1",
+    "bitmap": "MSB first, 256 positions in source order",
+    "label_airtime_included": false,
+    "feedback_included": false,
+    "header_included": false
+  },
+  "backend": "numpy_reference",
+  "versions": {
+    "numpy": "1.26.4"
+  },
+  "source_sha256": {
+    "smoke_stage25_sionna_link.py": "82b6cb1ae92020aea6ebbccdb59f487890ec4fa87808dc1aeaf92f4ff2592167",
+    "packet_arq_accounting.py": "c271898601e187ca8d249caf4bdf359514fd9a46939c59815d0a1be8e53af391",
+    "randomized_packetization.py": "1c64f425c6325f7b9c4a24cf4af839f694cdda163e3f7a532883834618312f5f",
+    "reference_stage84_phy.py": "bbcc3de7bc90db1f16a96a1148c909ef28fbc97fc23ecfebbce0db614bea6d6d"
+  },
+  "runner_sha256": "a3816adcb118b36e46a349e1fe05afbc8dcb29ddb0584ac6331216dc271cbfa6",
+  "stage61_audit_sha256": "26cb75b9e3bb79a56ec3148a5184bdc4a884f039a77e85dcec31d3bb8583c76b",
+  "controls": [
+    {
+      "snr_db": 6,
+      "stage61_phy_sha256": "2daf97a3f28927c06b73d640789d5f174714367986917c66c0d01360f9d9d07b",
+      "noiseless_id_matches": 256,
+      "replay_id_matches": 256,
+      "crc_matches": 256,
+      "oracle_matches": 256,
+      "before": 33
+    },
+    {
+      "snr_db": 8,
+      "stage61_phy_sha256": "c15e479dd20d61d683ce64ba9584a9ff24e615b8237a3d35daadb2188ceb7e6b",
+      "noiseless_id_matches": 256,
+      "replay_id_matches": 256,
+      "crc_matches": 256,
+      "oracle_matches": 256,
+      "before": 6
+    }
+  ]
+}
