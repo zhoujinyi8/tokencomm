@@ -27,3 +27,5 @@ Four additional planning tests cover partial, complete and malformed resume grid
 The two-trial stage81 replay adds 45 focused tests for the 228 total protocol checks. It rebuilds 120 matched pairs from 40 stored receptions, audits controls and token transitions and checks byte-identical report, SVG and CSV exports. The ten image clusters are retained during resampling.
 
 The unanimous receiver supplement adds 15 tests for a total of 243 protocol checks. CI audits its 80 saved score rows and reruns the paired statistics using the same 10 images. It byte-compares the reconstructed supplement. Neural image scoring itself requires the local weights and raw inputs.
+
+The completed stage81 replay adds 45 tests to the 243 earlier protocol checks. It recomputes the complete paired panel and the separate later-reception vote study, including four byte-comparisons. All previous partial releases remain reproducible.

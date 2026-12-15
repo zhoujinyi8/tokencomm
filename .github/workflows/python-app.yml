@@ -111,3 +111,17 @@ jobs:
         mkdir -p "$RUNNER_TEMP/unanimous"
         python verify_stage81_unanimous.py --out "$RUNNER_TEMP/unanimous"
         cmp "$RUNNER_TEMP/unanimous/TokCom_stage81_unanimous.md" "../../../reports/TokCom_stage81_unanimous.md"
+    - name: Reconcile the 300-pair class comparison and 120 later consensus outputs
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_complete test_stage81_vote_block test_plot_stage81_trials012 test_report_stage81_trials012
+        R="$RUNNER_TEMP/full81"
+        mkdir -p "$R"
+        python verify_stage81_complete.py
+        python report_stage81_trials012.py --trials 5 --out "$R"
+        python plot_stage81_trials012.py --trials 5 --output "$R/TokCom_stage81_trials01234.svg"
+        python export_stage81_pairs_csv.py --trials 5 --evidence ../../../evidence --output "$R/TokCom_stage81_trials01234_300_pairs.csv"
+        python verify_stage81_followup.py --trials 5 --out "$R"
+        for file in TokCom_stage81_trials01234.md TokCom_stage81_trials01234.svg TokCom_stage81_trials01234_300_pairs.csv TokCom_stage81_followup_234.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

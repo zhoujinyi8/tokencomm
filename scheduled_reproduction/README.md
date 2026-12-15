@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## Stage 81 · Complete matched class experiment at 6 and 8 dB
+
+[Full report](reports/TokCom_stage81_trials01234.md) · [Paired effects](reports/TokCom_stage81_trials01234.svg) · [300 pairs](reports/TokCom_stage81_trials01234_300_pairs.csv) · [Follow-up on unanimous replacement](reports/TokCom_stage81_followup_234.md)
+
+Both conditions now cover 10 development images × 2 SNRs × 5 saved reception trials × 3 fixed seeds. The 300 matched pairs use 100 distinct receptions. Earlier subsets are included once. All 25,600 reference-seed token IDs were reproduced in the class-free arm. The observed class effect on CLIP, supplied minus absent, was **+0.07947 [+0.05058, +0.10824]** at 6 dB and **+0.01098 [+0.00338, +0.01900]** at 8 dB. The intervals are pointwise 95% paired bootstrap estimates using ten images as the sampling units.
+
+A separate exploratory check scores 120 outputs formed from the three later receptions in each class condition. It keeps the received ID when three generated candidates do not all agree. The previous two receptions informed that rule and are excluded from these estimates. All trials use the same ten images. The control assumes known classes at no airtime cost. Neither a held-out test nor training is included.
+
+In `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_stage81_complete.py` to compare the raw-score summaries, the five disjoint blocks and the earlier 120 pairs. Run `python verify_stage81_followup.py --out rebuilt` to replay the later-trial vote check.
+
 ## Stage 81 · Cumulative class comparison, trials 0 and 1
 
 [Supplementary image scores for unanimous replacement](reports/TokCom_stage81_unanimous.md) · In each class condition, replace a CRC-masked position only if all three candidate IDs agree. The 80 scored outputs use the same 40 stored receptions. This is an exploratory receiver rule chosen after inspecting token errors. It adds no new independent images or primary generation pairs. Run `python verify_stage81_unanimous.py --out .` in the experiment directory to rebuild the supplement from the public metrics.

@@ -1,9 +1,9 @@
-"""Verify and export the 120 matched stage81 versus stage80 rows, standard library only.
+"""Verify and export matched stage81 versus stage80 rows, standard library only.
 
 python export_stage81_pairs_csv.py --evidence evidence --output trials01.csv
 
-The CSV contains three generation seeds per received frame. The two trials,
-ten images and two SNRs give 40 distinct receptions, not 120 independent images.
+The CSV contains three generation seeds per received frame. Each trial covers ten images and two SNRs, or 20 distinct stored receptions.
+Use --trials 5 for the full experiment. The default preserves the two-trial export.
 Only equality flags and reported image metrics are public. These checks cannot
 reconstruct token values or recompute image metrics from the original pixels.
 """
@@ -207,8 +207,10 @@ def reception(coord, panels, signals, archived):
 
 
 def build_pairs(absent_by_trial, supplied, archived):
-    """Allow an in-memory check of trial 1 alone while waiting for trial 0."""
-    check(set(absent_by_trial) in ({0, 1}, {1}), "expected trials 0 and 1, or trial 1 for testing")
+    """The legacy single-block fixture uses trial 1. Exports require a full prefix."""
+    order = sorted(absent_by_trial)
+    check(order == [1] or (2 <= len(order) <= 5 and order == list(range(len(order)))),
+          "expected trials starting at 0 with no gaps")
     old = index_panel(supplied, 80, range(5))
     history = index_archive(archived)
     rows = []
@@ -234,10 +236,11 @@ def encode_csv(rows):
     return output.getvalue().encode("utf-8-sig")
 
 
-def export(evidence, output):
-    panels = {i: load(evidence, f"stage81_trial{i}_public_rows.json") for i in (0, 1)}
+def export(evidence, output, trials=2):
+    check(type(trials) is int and 2 <= trials <= 5, "invalid trial count")
+    panels = {i: load(evidence, f"stage81_trial{i}_public_rows.json") for i in range(trials)}
     rows = build_pairs(panels, load(evidence, STAGE80_FILE), load(evidence, ARCHIVE_FILE))
-    check(len(rows) == 120, "refusing partial CSV")
+    check(len(rows) == trials * 60, "refusing partial CSV")
     payload = encode_csv(rows)
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=output.parent, delete=False) as tmp:
@@ -246,13 +249,16 @@ def export(evidence, output):
         os.replace(tmp.name, output)
     finally:
         Path(tmp.name).unlink(missing_ok=True)
-    print(f"Verified {len(rows)} pairs, 40 receptions, 40 historical seed comparisons.")
+    print(f"Verified {len(rows)} pairs, {trials*20} receptions, {trials*20} historical seed comparisons.")
     print(f"CSV SHA-256 {hashlib.sha256(payload).hexdigest()}  {output}")
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--evidence", type=Path, default=evidence_dir())
-    cli.add_argument("--output", type=Path, default=WORKSPACE / "outputs" / CSV_NAME)
+    cli.add_argument("--output", type=Path)
+    cli.add_argument("--trials", type=int, choices=range(2, 6), default=2)
     args = cli.parse_args()
-    export(args.evidence, args.output)
+    tag = "".join(map(str, range(args.trials)))
+    csv_name = f"TokCom_stage81_trials{tag}_{60*args.trials}_pairs.csv"
+    export(args.evidence, args.output or WORKSPACE / "outputs" / csv_name, args.trials)

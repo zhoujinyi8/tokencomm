@@ -1,0 +1,56 @@
+{
+  "stage": 81,
+  "scope": "Exploratory replication on the three remaining stored reception indices. Ten development images are shared with the earlier analysis. This local specification was written after the trial 0 and trial 1 comparison, with trial 2 generation under way. It is not an independent test set or a formal preregistration.",
+  "created_utc": "2026-12-14 20:16:32 UTC",
+  "reference_commit": "2e769f240ef0d78821bfa07c91211231ef58a32a",
+  "development_trials": [
+    0,
+    1
+  ],
+  "follow_up_trials": [
+    2,
+    3,
+    4
+  ],
+  "images": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "snr_db": [
+    6,
+    8
+  ],
+  "seeds": [
+    20261124,
+    20261125,
+    20261126
+  ],
+  "arms": [
+    "absent",
+    "supplied"
+  ],
+  "rule": "For each masked position only, replace the received ID if the three same-arm candidates agree exactly. Retain received IDs elsewhere. Do not use TX IDs for any selection.",
+  "expected_receptions": 60,
+  "expected_outputs": 120,
+  "primary_description": "Report the paired 6 dB difference in CLIP, no-class unanimity minus direct decoding. Display both the estimate and pointwise image-level 95% interval. Do not pool with the earlier two trials in this comparison.",
+  "secondary_description": "Report all four metrics, both class conditions, both SNRs. Include unanimous minus ordinary generation (mean of three scores) and minus direct. Report token errors, repairs and newly incorrect tokens regardless of perceived image gains. Include negative or uncertain results.",
+  "bootstrap": {
+    "unit": "image",
+    "seed": 7906,
+    "resamples": 20000,
+    "interval": [
+      0.025,
+      0.975
+    ],
+    "paired": true
+  },
+  "implementation": "Reuse the select function and metric conventions in score_stage81_unanimous.py at the referenced commit. Preserve the published output files. Keep any follow-up results separate from the 300 primary cases."
+}
