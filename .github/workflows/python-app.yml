@@ -181,3 +181,8 @@ jobs:
       run: |
         python -m unittest test_stage86_receipts test_stage86_analysis test_stage86_report test_stage86_panel
         python verify_stage86_prefix.py --evidence ../../../evidence --trial 1 --images 20
+    - name: Reconstruct both TokCom trial 1 checkpoints from the 30-image receipts
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python verify_stage86_prefix.py --evidence ../../../evidence --trial 1 --images 30
+        python verify_stage86_continuity.py --evidence ../../../evidence --images 30

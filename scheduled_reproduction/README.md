@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## Stage 86 · Verified 30-image checkpoint at 6 and 8 dB
+
+[30-image receipts](evidence/stage86_t1_i30_prefix.json) · [Continuity check](experiment/tokencom_inspect/tokencom_reproduction/verify_stage86_continuity.py) · [Analysis plan](evidence/stage86_analysis_plan.json)
+
+The first follow-up channel draw now covers images 00–29, three from each of ten fixed development classes. The two SNRs give 60 receptions. Using the same three generation seeds under both class conditions gives 180 matched pairs and 360 generations. A further 120 unanimous decisions reuse those predictions, giving 480 scores in total.
+
+This checkpoint includes the earlier 20 images. Rebuilding that subset from the 30-image file reproduces the earlier bytes, including generation provenance, decoded equality patterns, vote scores and score hashes. The 30-image SHA-256 is `f899b228e7fdce88960edbf7a4dd3eac3ebebaa9eb562f1bc2c9d62ef5fda25e`.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_stage86_continuity.py --images 30`. The public records support checking the paired outputs, votes and score provenance. Estimation for this channel draw waits for all 40 images.
+
 ## Stage 86 · Reproducible progress checkpoint for the first additional draw
 
 [Predeclared follow-up](evidence/stage86_analysis_plan.json) · [Verified checkpoint](evidence/stage86_t1_i20_prefix.json) · [Replay code](experiment/tokencom_inspect/tokencom_reproduction/verify_stage86_prefix.py)
