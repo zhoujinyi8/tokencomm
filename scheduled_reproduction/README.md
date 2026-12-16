@@ -1,5 +1,24 @@
 # Scheduled TokCom reproduction
 
+## Stage 86 · Paired recovery at 6 and 8 dB, all follow-up draws
+
+[Report](reports/TokCom_stage86_t4_results.md) · [Vector figure](reports/TokCom_stage86_t4_results.svg) · [Seed pairs](reports/TokCom_stage86_t4_pairs.csv) · [Offline interactive explorer](reports/TokCom_stage86_t4_explorer.html) · [Analysis plan](evidence/stage86_analysis_plan.json) · [CRC edits](reports/TokCom_stage86_t4_edits.md) · [Full audit](evidence/stage86_token_audit.json) · [CRC and actual packet damage](reports/TokCom_mask_gap.md)
+
+**Complete five-draw panel.** Across the original draw and four follow-ups, 40 development images at two SNRs give 400 received frames. Each frame has three paired seeds and two label conditions. This gives 1,200 comparisons and 2,400 generations. The 800 unanimous decisions reuse those same predictions. The image count stays at 40.
+
+The additional results cover 320 of the 320 follow-up receptions from Stage 85. Each frame is shared by three paired seeds and two class conditions, producing 1920 generations in 960 matched comparisons. All 640 unanimous decisions reuse those predictions. The panel still contains 40 images, four per class. True label delivery is excluded from the transmission budget.
+
+CLIP changes below use follow-up trials 1 through 4 only. Pointwise 95% intervals resample images within each of ten fixed classes 20,000 times. Positive values favor the first method in each comparison.
+
+| SNR | Full CRC, supplied minus dropped class | Full CRC with class minus direct | Unanimous with class minus direct |
+|---|---|---|---|
+| 6 dB | +0.06341 [+0.05096, +0.07634] | +0.00686 [-0.00914, +0.02337] | +0.00698 [+0.00373, +0.01029] |
+| 8 dB | +0.01271 [+0.00897, +0.01659] | -0.01404 [-0.02004, -0.00793] | +0.00193 [+0.00072, +0.00322] |
+
+Trial 0 is the previously observed draw. It remains separate from the new estimates and is included only in the descriptive pooled comparison. The CSV marks follow-up rows with `is_followup=1`. Direct and unanimous outputs repeat across seed rows. The experiment uses the development partition. The first two follow-up draws reproduce the earlier checkpoint records. The second contains two undetected token errors in one frame at 6 dB. All six generations and both votes retain these received IDs and count them in residual TER. See the CRC edits table for within-mask rates. The full audit can be replayed with `python verify_stage86_complete.py --evidence ../../../evidence`.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_stage86_panel.py --through-trial 4 --out rebuilt` and `python explore_stage86.py --through-trial 4 --out rebuilt`. Run `python verify_stage86_csv.py --evidence ../../../evidence --through-trial 4 --reports rebuilt` to recompute the primary contrasts and intervals directly from CSV without importing the analysis code. The public evidence supports verification of recorded outputs and score aggregation. Rerunning the models requires the source images and checkpoints.
+
 ## Stage 86 · CRC flags and actual packet damage at 6 and 8 dB
 
 [Mask comparison](reports/TokCom_mask_gap.md) · [400 frames](reports/TokCom_mask_gap.csv) · [Latest complete generation results](reports/TokCom_stage86_t3_results.md) · [Verification code](experiment/tokencom_inspect/tokencom_reproduction/verify_tokcom_mask_gap.py)

@@ -239,3 +239,17 @@ jobs:
         python verify_tokcom_mask_gap.py --evidence ../../../evidence --out "$R"
         cmp "$R/TokCom_mask_gap.md" "../../../reports/TokCom_mask_gap.md"
         cmp "$R/TokCom_mask_gap.csv" "../../../reports/TokCom_mask_gap.csv"
+    - name: Rebuild TokCom follow-up results on 40 images (4 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t4"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 4
+        python verify_stage86_complete.py --evidence ../../../evidence
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 4 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 4 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 4 --reports "$R"
+        python report_stage86_edits.py --evidence ../../../evidence --through-trial 4 --out "$R"
+        for file in TokCom_stage86_t4_results.md TokCom_stage86_t4_results.svg TokCom_stage86_t4_pairs.csv TokCom_stage86_t4_explorer.html TokCom_stage86_t4_edits.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

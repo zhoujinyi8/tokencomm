@@ -101,6 +101,7 @@ class Reports(unittest.TestCase):
     def test_complete_report(self):
         body = self.doc(4,"results.md").decode()
         self.assertIn("完整结果",body)
+        self.assertIn("| 合计 | 400 | 1,200 | 2,400 | 800 |",body)
         self.assertIn("960/960",body)
         self.assertIn("1,920/1,920",body)
         self.assertIn("532,480",body)

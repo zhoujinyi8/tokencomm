@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1020" viewBox="0 0 1540 1020" role="img" aria-labelledby="title desc">
+<title id="title">TokCom 新增信道试次的完整结果，6 dB 与 8 dB 配对差值</title>
+<desc id="desc">圆点代表 6 dB，菱形代表 8 dB。左侧为 CLIP 差值，右侧为令牌错误率差值。横线是逐项 95% 区间。下方按试次、生成种子分别列出整包恢复的 CLIP 类别效应。</desc>
+<g font-family="Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0.00" y="0.00" width="1540.00" height="1020.00" fill="#f0f5f3" rx="0"/>
+<rect x="0.00" y="0.00" width="1540.00" height="144.00" fill="#103638" rx="0"/>
+<text x="50.00" y="40.00" font-size="18" fill="#b4e6d6" font-weight="600" text-anchor="start">TokCom   /   阶段 86    ·    完整结果    ·    新增试次 4 / 4    ·    40 张开发图    ·    320 帧    ·    960 对</text>
+<text x="48.00" y="102.00" font-size="35" fill="white" font-weight="700" text-anchor="start">类别信息与全票替换如何改变图像语义和令牌错误率？</text>
+<rect x="1210.00" y="50.00" width="118.00" height="46.00" fill="#f5faf5" rx="22"/>
+<circle cx="1233.00" cy="73.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="1251.00" y="80.00" font-size="21" fill="#006f63" font-weight="700" text-anchor="start">6 dB</text>
+<rect x="1349.00" y="50.00" width="118.00" height="46.00" fill="#f5faf5" rx="22"/>
+<path d="M1372.00,65.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="1390.00" y="80.00" font-size="21" fill="#ac4122" font-weight="700" text-anchor="start">8 dB</text>
+<rect x="36.00" y="165.00" width="1468.00" height="552.00" fill="white" rx="17"/>
+<text x="64.00" y="218.00" font-size="24" fill="#173337" font-weight="700" text-anchor="start">比较条件</text>
+<text x="64.00" y="251.00" font-size="16" fill="#516971" font-weight="400" text-anchor="start">前两行均为有类别减无类别。</text>
+<text x="344.00" y="218.00" font-size="24" fill="#173337" font-weight="700" text-anchor="start">CLIP 差值</text>
+<text x="836.00" y="217.00" font-size="17" fill="#516971" font-weight="400" text-anchor="end">正值表示语义相似度更高</text>
+<text x="926.00" y="218.00" font-size="24" fill="#173337" font-weight="700" text-anchor="start">TER 差值（百分点）</text>
+<text x="1472.00" y="217.00" font-size="17" fill="#516971" font-weight="400" text-anchor="end">负值表示错误更少</text>
+<rect x="49.00" y="275.00" width="1442.00" height="62.00" fill="#f4f8f6" rx="9"/>
+<text x="64.00" y="313.00" font-size="19" fill="#173337" font-weight="600" text-anchor="start">整包恢复中加入类别</text>
+<text x="64.00" y="377.00" font-size="19" fill="#173337" font-weight="400" text-anchor="start">全票替换中加入类别</text>
+<rect x="49.00" y="403.00" width="1442.00" height="62.00" fill="#f4f8f6" rx="9"/>
+<text x="64.00" y="441.00" font-size="19" fill="#173337" font-weight="400" text-anchor="start">整包无类别 − 直接</text>
+<text x="64.00" y="505.00" font-size="19" fill="#173337" font-weight="400" text-anchor="start">整包有类别 − 直接</text>
+<rect x="49.00" y="531.00" width="1442.00" height="62.00" fill="#f4f8f6" rx="9"/>
+<text x="64.00" y="569.00" font-size="19" fill="#173337" font-weight="400" text-anchor="start">全票无类别 − 直接</text>
+<text x="64.00" y="633.00" font-size="19" fill="#173337" font-weight="400" text-anchor="start">全票有类别 − 直接</text>
+<path d="M345.00,275.00 L345.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="345.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">-0.08</text>
+<path d="M437.00,275.00 L437.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="437.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">-0.04</text>
+<path d="M529.00,275.00 L529.00,656.00" fill="none" stroke="#789995" stroke-width="2" stroke-linecap="round"/>
+<text x="529.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">0</text>
+<path d="M621.00,275.00 L621.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="621.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">+0.04</text>
+<path d="M713.00,275.00 L713.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="713.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">+0.08</text>
+<path d="M646.21,293.00 L704.58,293.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="674.83" cy="293.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="299.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.06341</text>
+<path d="M523.35,357.00 L536.28,357.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="529.77" cy="357.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="363.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.00033</text>
+<path d="M357.14,421.00 L441.81,421.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="398.95" cy="421.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="427.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">-0.05654</text>
+<path d="M507.99,485.00 L582.74,485.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="544.78" cy="485.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="491.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.00686</text>
+<path d="M537.02,549.00 L551.60,549.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="544.28" cy="549.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="555.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.00664</text>
+<path d="M537.57,613.00 L552.67,613.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="545.05" cy="613.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="619.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.00698</text>
+<path d="M549.63,319.00 L567.17,319.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M558.24,311.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="325.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">+0.01271</text>
+<path d="M526.44,383.00 L531.71,383.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M528.96,375.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="389.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">-0.00002</text>
+<path d="M451.17,447.00 L483.88,447.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M467.47,439.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="453.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">-0.02675</text>
+<path d="M482.91,511.00 L510.75,511.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M496.71,503.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="517.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">-0.01404</text>
+<path d="M530.61,575.00 L536.45,575.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M533.49,567.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="581.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">+0.00195</text>
+<path d="M530.66,639.00 L536.41,639.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M533.45,631.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="836.00" y="645.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">+0.00193</text>
+<path d="M969.00,275.00 L969.00,656.00" fill="none" stroke="#789995" stroke-width="2" stroke-linecap="round"/>
+<text x="969.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">0</text>
+<path d="M1049.00,275.00 L1049.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="1049.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">+10</text>
+<path d="M1129.00,275.00 L1129.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="1129.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">+20</text>
+<path d="M1209.00,275.00 L1209.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="1209.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">+30</text>
+<path d="M1289.00,275.00 L1289.00,656.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<text x="1289.00" y="252.00" font-size="16" fill="#516971" font-weight="400" text-anchor="middle">+40</text>
+<path d="M967.33,293.00 L968.63,293.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="967.97" cy="293.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="299.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">-0.129</text>
+<path d="M969.35,357.00 L970.37,357.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="969.84" cy="357.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="363.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.105</text>
+<path d="M1274.55,421.00 L1291.36,421.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1283.19" cy="421.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="427.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+39.273</text>
+<path d="M1273.58,485.00 L1290.28,485.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1282.16" cy="485.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="491.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+39.145</text>
+<path d="M972.69,549.00 L975.45,549.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="974.00" cy="549.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="555.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.625</text>
+<path d="M973.51,613.00 L976.29,613.00" fill="none" stroke="#006f63" stroke-width="4" stroke-linecap="round"/>
+<circle cx="974.84" cy="613.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="619.00" font-size="18" fill="#006f63" font-weight="600" text-anchor="end">+0.730</text>
+<path d="M968.06,319.00 L968.75,319.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M968.40,311.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="325.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">-0.075</text>
+<path d="M968.51,383.00 L969.29,383.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M968.90,375.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="389.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">-0.012</text>
+<path d="M1082.31,447.00 L1089.96,447.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M1086.03,439.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="453.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">+14.629</text>
+<path d="M1081.64,511.00 L1089.43,511.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M1085.43,503.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="517.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">+14.554</text>
+<path d="M972.46,575.00 L974.20,575.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M973.30,567.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="581.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">+0.537</text>
+<path d="M972.36,639.00 L974.12,639.00" fill="none" stroke="#ac4122" stroke-width="4" stroke-linecap="round"/>
+<path d="M973.20,631.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="1472.00" y="645.00" font-size="18" fill="#ac4122" font-weight="600" text-anchor="end">+0.525</text>
+<text x="64.00" y="691.00" font-size="17" fill="#516971" font-weight="400" text-anchor="start">点为 40 张图的平均配对差，横线为分层抽样的逐项 95% 区间。直接解码与恢复路径共用接收数据。</text>
+<rect x="36.00" y="738.00" width="1468.00" height="222.00" fill="white" rx="17"/>
+<text x="64.00" y="781.00" font-size="23" fill="#173337" font-weight="700" text-anchor="start">整包恢复的 CLIP 类别效应</text>
+<text x="420.00" y="781.00" font-size="17" fill="#516971" font-weight="400" text-anchor="start">左侧按信道试次，右侧按生成种子。每格均为提供真实类别减去关闭类别。</text>
+<path d="M798.00,804.00 L798.00,938.00" fill="none" stroke="#d3e0df" stroke-width="1" stroke-linecap="round"/>
+<circle cx="73.00" cy="866.00" r="6.5" fill="#006f63" stroke="white" stroke-width="1.6"/>
+<text x="95.00" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="start">6 dB</text>
+<path d="M73.00,909.00 l8,8 -8,8 -8,-8 Z" fill="#ac4122" stroke="white" stroke-width="1.6"/>
+<text x="95.00" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="start">8 dB</text>
+<text x="250.88" y="824.00" font-size="17" fill="#516971" font-weight="500" text-anchor="middle">试次 1</text>
+<rect x="180.00" y="845.00" width="141.75" height="42.00" fill="#e5f4f0" rx="7"/>
+<text x="250.88" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="middle">+0.06568</text>
+<rect x="180.00" y="896.00" width="141.75" height="42.00" fill="#fdf0e9" rx="7"/>
+<text x="250.88" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="middle">+0.00859</text>
+<text x="400.62" y="824.00" font-size="17" fill="#516971" font-weight="500" text-anchor="middle">试次 2</text>
+<rect x="329.75" y="845.00" width="141.75" height="42.00" fill="#e5f4f0" rx="7"/>
+<text x="400.62" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="middle">+0.06019</text>
+<rect x="329.75" y="896.00" width="141.75" height="42.00" fill="#fdf0e9" rx="7"/>
+<text x="400.62" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="middle">+0.01372</text>
+<text x="550.38" y="824.00" font-size="17" fill="#516971" font-weight="500" text-anchor="middle">试次 3</text>
+<rect x="479.50" y="845.00" width="141.75" height="42.00" fill="#e5f4f0" rx="7"/>
+<text x="550.38" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="middle">+0.06213</text>
+<rect x="479.50" y="896.00" width="141.75" height="42.00" fill="#fdf0e9" rx="7"/>
+<text x="550.38" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="middle">+0.01176</text>
+<text x="700.12" y="824.00" font-size="17" fill="#516971" font-weight="500" text-anchor="middle">试次 4</text>
+<rect x="629.25" y="845.00" width="141.75" height="42.00" fill="#e5f4f0" rx="7"/>
+<text x="700.12" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="middle">+0.06561</text>
+<rect x="629.25" y="896.00" width="141.75" height="42.00" fill="#fdf0e9" rx="7"/>
+<text x="700.12" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="middle">+0.01677</text>
+<text x="929.50" y="824.00" font-size="17" fill="#516971" font-weight="500" text-anchor="middle">种子 20261124</text>
+<rect x="825.00" y="845.00" width="209.00" height="42.00" fill="#e5f4f0" rx="7"/>
+<text x="929.50" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="middle">+0.06182</text>
+<rect x="825.00" y="896.00" width="209.00" height="42.00" fill="#fdf0e9" rx="7"/>
+<text x="929.50" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="middle">+0.01264</text>
+<text x="1146.50" y="824.00" font-size="17" fill="#516971" font-weight="500" text-anchor="middle">种子 20261125</text>
+<rect x="1042.00" y="845.00" width="209.00" height="42.00" fill="#e5f4f0" rx="7"/>
+<text x="1146.50" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="middle">+0.06651</text>
+<rect x="1042.00" y="896.00" width="209.00" height="42.00" fill="#fdf0e9" rx="7"/>
+<text x="1146.50" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="middle">+0.01313</text>
+<text x="1363.50" y="824.00" font-size="17" fill="#516971" font-weight="500" text-anchor="middle">种子 20261126</text>
+<rect x="1259.00" y="845.00" width="209.00" height="42.00" fill="#e5f4f0" rx="7"/>
+<text x="1363.50" y="873.00" font-size="19" fill="#006f63" font-weight="600" text-anchor="middle">+0.06189</text>
+<rect x="1259.00" y="896.00" width="209.00" height="42.00" fill="#fdf0e9" rx="7"/>
+<text x="1363.50" y="924.00" font-size="19" fill="#ac4122" font-weight="600" text-anchor="middle">+0.01236</text>
+<text x="48.00" y="997.00" font-size="17" fill="#173337" font-weight="400" text-anchor="start">图中不含首次接收（试次 0）。真实类别传输开销未计入。三个生成种子共用一帧，全票仅在三份预测一致时替换。</text>
+</g></svg>
