@@ -218,3 +218,16 @@ jobs:
         for file in TokCom_stage86_t2_results.md TokCom_stage86_t2_results.svg TokCom_stage86_t2_pairs.csv TokCom_stage86_t2_explorer.html TokCom_stage86_t2_edits.md; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Rebuild TokCom follow-up results on 40 images (3 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t3"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 3
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 3 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 3 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 3 --reports "$R"
+        python report_stage86_edits.py --evidence ../../../evidence --through-trial 3 --out "$R"
+        for file in TokCom_stage86_t3_results.md TokCom_stage86_t3_results.svg TokCom_stage86_t3_pairs.csv TokCom_stage86_t3_explorer.html TokCom_stage86_t3_edits.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
