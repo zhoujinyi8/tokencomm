@@ -231,3 +231,11 @@ jobs:
         for file in TokCom_stage86_t3_results.md TokCom_stage86_t3_results.svg TokCom_stage86_t3_pairs.csv TokCom_stage86_t3_explorer.html TokCom_stage86_t3_edits.md; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Compare CRC flags and actual token packet damage on all 400 TokCom frames
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_tokcom_mask_gap test_stage86_complete
+        R="$RUNNER_TEMP/mask-comparison"
+        python verify_tokcom_mask_gap.py --evidence ../../../evidence --out "$R"
+        cmp "$R/TokCom_mask_gap.md" "../../../reports/TokCom_mask_gap.md"
+        cmp "$R/TokCom_mask_gap.csv" "../../../reports/TokCom_mask_gap.csv"

@@ -1,5 +1,20 @@
 # Scheduled TokCom reproduction
 
+## Stage 86 · CRC flags and actual packet damage at 6 and 8 dB
+
+[Mask comparison](reports/TokCom_mask_gap.md) · [400 frames](reports/TokCom_mask_gap.csv) · [Latest complete generation results](reports/TokCom_stage86_t3_results.md) · [Verification code](experiment/tokencom_inspect/tokencom_reproduction/verify_tokcom_mask_gap.py)
+
+The 40 development images already have five stored receptions at each SNR. The 400 frames below are counted once each. They cover all channel draws, including those with generation still pending.
+
+| SNR | Packets | Both masks | CRC only | True damage only | Neither | Additional correct IDs selected by CRC, net |
+|---|---:|---:|---:|---:|---:|---:|
+| 6 dB | 12,800 | 5,157 | 2,264 | 1 | 5,378 | 9,054 |
+| 8 dB | 12,800 | 952 | 1,428 | 0 | 10,420 | 5,712 |
+
+The local demonstration notebook uses packet errors computed from transmitted and received IDs to select positions for recovery. That comparison needs the sender reference. Stage 86 only uses CRC at the receiver. The selected positions differ in all 400 frames. The counts measure mask selection before recovery and cannot establish how image quality would change under a different mask.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_tokcom_mask_gap.py --evidence ../../../evidence --out rebuilt`. The optional `--demo` argument checks the original local notebook separately. The notebook and neural model files are excluded. Tests for the complete generation audit use synthetic inputs until the fifth draw is available.
+
 ## Stage 86 · Paired recovery at 6 and 8 dB, interim results for 3 of 4 follow-up draws
 
 [Report](reports/TokCom_stage86_t3_results.md) · [Vector figure](reports/TokCom_stage86_t3_results.svg) · [Seed pairs](reports/TokCom_stage86_t3_pairs.csv) · [Offline interactive explorer](reports/TokCom_stage86_t3_explorer.html) · [Analysis plan](evidence/stage86_analysis_plan.json) · [CRC edits](reports/TokCom_stage86_t3_edits.md)
