@@ -199,3 +199,8 @@ jobs:
         for file in TokCom_stage86_t1_results.md TokCom_stage86_t1_results.svg TokCom_stage86_t1_pairs.csv TokCom_stage86_t1_explorer.html; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Verify 120 matched TokCom pairs in the third reception at 6 and 8 dB
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python verify_stage86_prefix.py --evidence ../../../evidence --trial 2 --images 20
+        echo "a734274bd97730a37decca9bb29b27d7c50fbd77981b1081eb017c85de79a745  ../../../evidence/stage86_t2_i20_prefix.json" | sha256sum -c -

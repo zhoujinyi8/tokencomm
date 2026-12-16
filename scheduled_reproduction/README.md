@@ -1,5 +1,13 @@
 # Scheduled TokCom reproduction
 
+## Stage 86 · Third reception, 20 of 40 images verified
+
+[Third reception records](evidence/stage86_t2_i20_prefix.json) · [Second reception report](reports/TokCom_stage86_t1_results.md) · [Paired CSV](reports/TokCom_stage86_t1_pairs.csv) · [Analysis plan](evidence/stage86_analysis_plan.json)
+
+Follow-up trial 2 now includes images 00–19 at 6 and 8 dB, with two images per class. Each of 40 frames has three model seeds under both class conditions. This adds 240 generations, 120 matched pairs, 80 unanimous outputs and 320 verified scores. Run `python verify_stage86_prefix.py --trial 2 --images 20` from `experiment/tokencom_inspect/tokencom_reproduction` to check the new records.
+
+The results below still use the complete second reception alone. This midpoint is part of a separate channel draw on the same 40 images. It adds no new model seeds or images. The interim estimates will be updated when all 40 images in trial 2 are verified.
+
 ## Stage 86 · Paired recovery at 6 and 8 dB, interim results for 1 of 4 follow-up draws
 
 [Report](reports/TokCom_stage86_t1_results.md) · [Vector figure](reports/TokCom_stage86_t1_results.svg) · [Seed pairs](reports/TokCom_stage86_t1_pairs.csv) · [Offline interactive explorer](reports/TokCom_stage86_t1_explorer.html) · [Analysis plan](evidence/stage86_analysis_plan.json)

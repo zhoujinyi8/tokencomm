@@ -43,3 +43,5 @@ Stage 86 includes a fixed interim checkpoint of 20 images from all ten classes. 
 Stage 86 also checks the 30-image checkpoint with 360 generations, 120 derived votes and 480 score receipts. CI rebuilds the prior 20-image checkpoint and checks its exact bytes. Both checkpoints contain the same first 20 images.
 
 Stage 86 verifies the first follow-up draw with 640 new score receipts, including the CRC decisions, three-seed votes, generation hashes and label probes. CI replays the paired image bootstrap and checks the exact bytes of the regenerated Markdown, SVG, CSV and offline HTML. A separate CSV implementation checks the stratified intervals, seed effects and paired changes from trial zero. The 40-image panel must reproduce both earlier checkpoints byte for byte.
+
+The first 20 development images in follow-up trial 2 add 240 generation records and 80 votes. CI verifies all 320 scores and pins the exact checkpoint. The trial 1 estimates remain unchanged.
