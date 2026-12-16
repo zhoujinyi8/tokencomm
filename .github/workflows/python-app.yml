@@ -204,3 +204,17 @@ jobs:
       run: |
         python verify_stage86_prefix.py --evidence ../../../evidence --trial 2 --images 20
         echo "a734274bd97730a37decca9bb29b27d7c50fbd77981b1081eb017c85de79a745  ../../../evidence/stage86_t2_i20_prefix.json" | sha256sum -c -
+    - name: Rebuild TokCom follow-up results on 40 images (2 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t2"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 2
+        python verify_stage86_draw2.py --evidence ../../../evidence --images 40
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 2 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 2 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 2 --reports "$R"
+        python report_stage86_edits.py --evidence ../../../evidence --through-trial 2 --out "$R"
+        for file in TokCom_stage86_t2_results.md TokCom_stage86_t2_results.svg TokCom_stage86_t2_pairs.csv TokCom_stage86_t2_explorer.html TokCom_stage86_t2_edits.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

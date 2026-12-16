@@ -1,5 +1,22 @@
 # Scheduled TokCom reproduction
 
+## Stage 86 · Paired recovery at 6 and 8 dB, interim results for 2 of 4 follow-up draws
+
+[Report](reports/TokCom_stage86_t2_results.md) · [Vector figure](reports/TokCom_stage86_t2_results.svg) · [Seed pairs](reports/TokCom_stage86_t2_pairs.csv) · [Offline interactive explorer](reports/TokCom_stage86_t2_explorer.html) · [Analysis plan](evidence/stage86_analysis_plan.json) · [CRC edits](reports/TokCom_stage86_t2_edits.md)
+
+The additional results cover 160 of the 320 follow-up receptions from Stage 85. Each frame is shared by three paired seeds and two class conditions, producing 960 generations in 480 matched comparisons. All 320 unanimous decisions reuse those predictions. The panel still contains 40 images, four per class. True label delivery is excluded from the transmission budget.
+
+CLIP changes below use follow-up trials 1 through 2 only. Pointwise 95% intervals resample images within each of ten fixed classes 20,000 times. Positive values favor the first method in each comparison.
+
+| SNR | Full CRC, supplied minus dropped class | Full CRC with class minus direct | Unanimous with class minus direct |
+|---|---|---|---|
+| 6 dB | +0.06294 [+0.04981, +0.07670] | +0.00676 [-0.00875, +0.02233] | +0.00715 [+0.00329, +0.01129] |
+| 8 dB | +0.01115 [+0.00706, +0.01537] | -0.01235 [-0.01862, -0.00569] | +0.00030 [-0.00122, +0.00205] |
+
+Trial 0 is the previously observed draw. It remains separate from the new estimates and is included only in the descriptive pooled comparison. The CSV marks follow-up rows with `is_followup=1`. Direct and unanimous outputs repeat across seed rows. The experiment uses the development partition. The first two follow-up draws reproduce the earlier checkpoint records. The second contains two undetected token errors in one frame at 6 dB. All six generations and both votes retain these received IDs and count them in residual TER. See the CRC edits table for within-mask rates.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_stage86_panel.py --through-trial 2 --out rebuilt` and `python explore_stage86.py --through-trial 2 --out rebuilt`. Run `python verify_stage86_csv.py --evidence ../../../evidence --through-trial 2 --reports rebuilt` to recompute the primary contrasts and intervals directly from CSV without importing the analysis code. The public evidence supports verification of recorded outputs and score aggregation. Rerunning the models requires the source images and checkpoints.
+
 ## Stage 86 · Third reception, 20 of 40 images verified
 
 [Third reception records](evidence/stage86_t2_i20_prefix.json) · [Second reception report](reports/TokCom_stage86_t1_results.md) · [Paired CSV](reports/TokCom_stage86_t1_pairs.csv) · [Analysis plan](evidence/stage86_analysis_plan.json)

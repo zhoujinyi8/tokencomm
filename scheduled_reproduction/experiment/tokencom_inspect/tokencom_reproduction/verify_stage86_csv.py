@@ -1,6 +1,7 @@
 """Independently audit the Stage 86 CLIP class contrast from paired CSV files.
 
-Run python verify_stage86_csv.py --through-trial 2 for the cumulative CSV through trial 2.
+From the public snapshot's experiment directory, check the CSV through trial 2 with
+python verify_stage86_csv.py --through-trial 2 --evidence ../../../evidence --reports ../../../reports
 Read only. No model, inference, score parser or existing report modules required.
 """
 import argparse
