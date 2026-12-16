@@ -186,3 +186,16 @@ jobs:
       run: |
         python verify_stage86_prefix.py --evidence ../../../evidence --trial 1 --images 30
         python verify_stage86_continuity.py --evidence ../../../evidence --images 30
+    - name: Rebuild TokCom follow-up results on 40 images (1 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t1"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 1
+        python verify_stage86_continuity.py --evidence ../../../evidence --images 40
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 1 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 1 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 1 --reports "$R"
+        for file in TokCom_stage86_t1_results.md TokCom_stage86_t1_results.svg TokCom_stage86_t1_pairs.csv TokCom_stage86_t1_explorer.html; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

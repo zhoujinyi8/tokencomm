@@ -1,5 +1,22 @@
 # Scheduled TokCom reproduction
 
+## Stage 86 · Paired recovery at 6 and 8 dB, interim results for 1 of 4 follow-up draws
+
+[Report](reports/TokCom_stage86_t1_results.md) · [Vector figure](reports/TokCom_stage86_t1_results.svg) · [Seed pairs](reports/TokCom_stage86_t1_pairs.csv) · [Offline interactive explorer](reports/TokCom_stage86_t1_explorer.html) · [Analysis plan](evidence/stage86_analysis_plan.json)
+
+The additional results cover 80 of the 320 follow-up receptions from Stage 85. Each frame is shared by three paired seeds and two class conditions, producing 480 generations in 240 matched comparisons. All 160 unanimous decisions reuse those predictions. The panel still contains 40 images, four per class. True label delivery is excluded from the transmission budget.
+
+CLIP changes below use the first follow-up draw only. Pointwise 95% intervals resample images within each of ten fixed classes 20,000 times. Positive values favor the first method in each comparison.
+
+| SNR | Full CRC, supplied minus dropped class | Full CRC with class minus direct | Unanimous with class minus direct |
+|---|---|---|---|
+| 6 dB | +0.06568 [+0.04746, +0.08492] | +0.01464 [-0.00273, +0.03251] | +0.00702 [+0.00001, +0.01525] |
+| 8 dB | +0.00859 [+0.00375, +0.01379] | -0.01037 [-0.01821, -0.00236] | +0.00103 [-0.00127, +0.00361] |
+
+Trial 0 is the previously observed draw. It remains separate from the new estimates and is included only in the descriptive pooled comparison. The CSV marks follow-up rows with `is_followup=1`. Direct and unanimous outputs repeat across seed rows. The experiment uses the development partition. The earlier 20- and 30-image checkpoints below are nested subsets of the first follow-up draw. The complete 40-image file reproduces each checkpoint byte for byte.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_stage86_panel.py --through-trial 1 --out rebuilt` and `python explore_stage86.py --through-trial 1 --out rebuilt`. Run `python verify_stage86_csv.py --evidence ../../../evidence --through-trial 1 --reports rebuilt` to recompute the primary contrasts and intervals directly from CSV without importing the analysis code. The public evidence supports verification of recorded outputs and score aggregation. Rerunning the models requires the source images and checkpoints.
+
 ## Stage 86 · Verified 30-image checkpoint at 6 and 8 dB
 
 [30-image receipts](evidence/stage86_t1_i30_prefix.json) · [Continuity check](experiment/tokencom_inspect/tokencom_reproduction/verify_stage86_continuity.py) · [Analysis plan](evidence/stage86_analysis_plan.json)

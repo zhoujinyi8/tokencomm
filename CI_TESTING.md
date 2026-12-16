@@ -41,3 +41,5 @@ Stage 84 full replay checks all planned generation and scoring records. It recon
 Stage 86 includes a fixed interim checkpoint of 20 images from all ten classes. The replay checks 240 generation receipts and 80 unanimous outputs including their score digests. Additional tests cover paired uncertainty estimates and reporting. No partial trial effect is inferred.
 
 Stage 86 also checks the 30-image checkpoint with 360 generations, 120 derived votes and 480 score receipts. CI rebuilds the prior 20-image checkpoint and checks its exact bytes. Both checkpoints contain the same first 20 images.
+
+Stage 86 verifies the first follow-up draw with 640 new score receipts, including the CRC decisions, three-seed votes, generation hashes and label probes. CI replays the paired image bootstrap and checks the exact bytes of the regenerated Markdown, SVG, CSV and offline HTML. A separate CSV implementation checks the stratified intervals, seed effects and paired changes from trial zero. The 40-image panel must reproduce both earlier checkpoints byte for byte.
