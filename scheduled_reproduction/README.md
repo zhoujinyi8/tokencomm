@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## TokCom channel layout comparison at 6 and 8 dB
+
+[Layout report](reports/TokCom_stage87_layout.md) · [Protocol comparison](reports/TokCom_stage87_protocol.md) · [Cross-check](evidence/stage87_layout_crosscheck.json)
+
+Four layouts use the same 400 reception coordinates. This adds 1,200 channel calculations with no neural generations. The fixed-stride continuous mapping uses 1,632 symbols per frame, 32 fewer than the shuffled, packet-padded design used for the mask comparison. Across the four additional draws, the paired change in received token error rate is −0.259 percentage points at 6 dB and −0.007 at 8 dB. Both 95% intervals include zero.
+
+The second NumPy decoder matched all 1,600 payloads. One CRC decision differed with double-precision path costs, affecting four mask positions in an 8 dB reference frame. The strict result remains recorded as a mismatch. Matching the original precision reproduced every decision. The public workflow validates the receipts, compares the 400 archived frames and rebuilds the report. Full channel replay requires stage84_tokens.npz.
+
+The following matched-mask analysis holds the existing 1,664-symbol channel fixed. These channel variants are separate from the generated images.
+
 ## Stage 87 · 30-image interim subset of the first follow-up at 6 and 8 dB
 
 [Paired results](reports/stage87_i30/TokCom_stage87_n1_results.md) · [Figure](reports/stage87_i30/TokCom_stage87_n1_results.svg) · [Direct comparison](reports/stage87_i30/TokCom_stage87_n1_direct.md) · [CSV](reports/stage87_i30/TokCom_stage87_n1_pairs.csv) · [Plan](evidence/stage87_analysis_plan.json)

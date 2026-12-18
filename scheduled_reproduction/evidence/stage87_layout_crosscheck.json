@@ -1,0 +1,127 @@
+{
+  "aligned_archive_differences": [],
+  "aligned_layout_differences": [],
+  "aligned_matched_frames": 400,
+  "aligned_matched_rows": 1600,
+  "all_checks_passed": false,
+  "archive_checked_frames": 400,
+  "archive_differences": [
+    {
+      "fields": {
+        "crc_bits": {
+          "calculated": "23a03c08180422500820004041485242414813a4a7e19218087b0a3a00388140",
+          "reference": "23a03c88180422500820004041485342c14813a4a7e19218187b0a3a00388140"
+        }
+      },
+      "image_index": 7,
+      "layout": "shuffled_padded",
+      "snr_db": 8,
+      "trial": 3
+    }
+  ],
+  "archive_fields": [
+    "rx_sha256",
+    "crc_bits",
+    "oracle_bits",
+    "before_bits"
+  ],
+  "archive_matched_frames": 399,
+  "backend": "independent NumPy trellis and separable 4-PAM APP, float64",
+  "checked_layout_rows": 1600,
+  "complete": true,
+  "confirmed_crc_roundoff": true,
+  "cost_comparison": "Both displayed precision variants use the same quantized joint APP LLRs. Lower path cost wins. Packet, token and decoded bit indices start at zero.",
+  "fields": [
+    "rx_sha256",
+    "crc_bits",
+    "oracle_bits",
+    "before_bits",
+    "bit_errors"
+  ],
+  "inputs_sha256": {
+    "stage84_phy.json": "dc03f27003a768d93d7ee8f0b623c52f9d91f5396357653d5660a0484f1398c8",
+    "stage84_tokens.npz": "065c21664401a92b976ffd1d86d4502b6f56c7c991fd8a8b37620a98a45a0f62",
+    "stage85_phy.json": "4eec927b3e658a3cba80ecb09c9fadca1dc4d55e76263e8cd767fdd4f5a15f28"
+  },
+  "layout_bit_errors": {
+    "fixed_continuous": 21733,
+    "fixed_padded": 21809,
+    "shuffled_continuous": 21734,
+    "shuffled_padded": 22014
+  },
+  "layout_differences": [
+    {
+      "fields": {
+        "crc_bits": {
+          "calculated": "23a03c08180422500820004041485242414813a4a7e19218087b0a3a00388140",
+          "reference": "23a03c88180422500820004041485342c14813a4a7e19218187b0a3a00388140"
+        }
+      },
+      "image_index": 7,
+      "layout": "shuffled_padded",
+      "snr_db": 8,
+      "trial": 3
+    }
+  ],
+  "layouts": [
+    "shuffled_padded",
+    "fixed_padded",
+    "shuffled_continuous",
+    "fixed_continuous"
+  ],
+  "mismatch_counts": {
+    "before_bits": 0,
+    "bit_errors": 0,
+    "crc_bits": 1,
+    "oracle_bits": 0,
+    "rx_sha256": 0
+  },
+  "noiseless_layouts_verified": 4,
+  "numeric_diagnostics": [
+    {
+      "aligned_crc_rejected": true,
+      "confirmed_crc_roundoff": true,
+      "differing_word_bits": [
+        45,
+        46,
+        48,
+        50
+      ],
+      "image_index": 7,
+      "independent_crc_rejected": false,
+      "layout": "shuffled_padded",
+      "packet_index": 12,
+      "same_llr_costs": {
+        "float32": {
+          "aligned": -423.63555908203125,
+          "independent": -423.6355285644531,
+          "independent_minus_aligned": 3.0517578125e-05
+        },
+        "float64": {
+          "aligned": -423.63559225201607,
+          "independent": -423.635599642992,
+          "independent_minus_aligned": -7.3909759521484375e-06
+        }
+      },
+      "snr_db": 8,
+      "token_positions": [
+        195,
+        128,
+        119,
+        24
+      ],
+      "trial": 3
+    }
+  ],
+  "numpy": "1.26.4",
+  "precision_aligned_all_passed": true,
+  "precision_control": "joint 16-QAM APP and signed path costs, float32",
+  "rows_sha256": "6a410c6e35af70b7eb21e4ba8529f58eb84eb83923275977f218456368360095",
+  "source_sha256": {
+    "cache_stage84_phy.py": "a3816adcb118b36e46a349e1fe05afbc8dcb29ddb0584ac6331216dc271cbfa6",
+    "cache_stage85_phy.py": "9a56e5e2e87e298b2da3820a342b94641d1cdea6953997269d711f389cd992b0",
+    "crosscheck_mask_layout.py": "c3c5917013935ed760d97d2bf0c77149f5bd53d61070947c658e8ac91336b6e8",
+    "packet_arq_accounting.py": "c271898601e187ca8d249caf4bdf359514fd9a46939c59815d0a1be8e53af391"
+  },
+  "verified_layout_rows": 1599
+}

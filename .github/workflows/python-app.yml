@@ -296,3 +296,15 @@ jobs:
         for file in TokCom_stage87_n1_results.md TokCom_stage87_n1_results.svg TokCom_stage87_n1_pairs.csv TokCom_stage87_n1_direct.md; do
           cmp "$R/$file" "../../../reports/stage87_i30/$file"
         done
+    - name: Check channel layout receipts and recompute the paired CSV independently
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87-layout"
+        mkdir -p "$R"
+        E="../../../evidence"
+        python -m unittest test_report_mask_layout test_mask_layout_crosscheck test_stage87_csv
+        python report_mask_layout.py --evidence "$E" --out "$R"
+        cmp "$R/TokCom_stage87_layout.md" ../../../reports/TokCom_stage87_layout.md
+        python crosscheck_mask_layout.py --evidence "$E" --rows "$E/stage87_layout_rows.json" --verify-public "$E/stage87_layout_crosscheck.json"
+        cp "$E"/stage85_scores.json "$E"/stage87_analysis_plan.json "$E"/stage87_i30/stage87_t1_paired.json "$R/"
+        python verify_stage87_csv.py --through 1 --evidence "$R" --reports ../../../reports/stage87_i30 --previous-csv ../../../reports/stage87_i10/TokCom_stage87_n1_pairs.csv
