@@ -263,3 +263,20 @@ jobs:
         python verify_stage87_design.py --evidence ../../../evidence --out "$R"
         cmp "$R/TokCom_stage87_design.md" "../../../reports/TokCom_stage87_design.md"
         cmp "$R/TokCom_stage87_design.csv" "../../../reports/TokCom_stage87_design.csv"
+    - name: Verify 60 offline TokCom pairs on 10 development images
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87_n1_i10"
+        mkdir -p "$R"
+        E="../../../evidence"
+        python -m unittest test_stage87_pairs test_stage87_analysis test_plot_stage87 test_stage87_direct test_score_stage87
+        mkdir -p "$R/subset"
+        cp "$E"/stage85_phy.json "$E"/stage85_scores.json "$E"/stage86_t1_{public_rows,score_rows}.json "$E"/stage87_{analysis_plan,plan,score_lock}.json "$E"/stage87_i10/stage87_t1_paired.json "$R/subset/"
+        E="$R/subset"
+        python verify_stage87_pairs.py --evidence "$E" --trial 1
+        python analyze_stage87.py --evidence "$E" --through 1 --out "$R"
+        python plot_stage87.py --evidence "$E" --through 1 --out "$R"
+        python report_stage87_direct.py --evidence "$E" --through 1 --out "$R"
+        for file in TokCom_stage87_n1_results.md TokCom_stage87_n1_results.svg TokCom_stage87_n1_pairs.csv TokCom_stage87_n1_direct.md; do
+          cmp "$R/$file" "../../../reports/stage87_i10/$file"
+        done

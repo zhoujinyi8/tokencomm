@@ -1,0 +1,35 @@
+{
+  "lock_sha256": "77d3f1e09b336c46cdff0c6117eabb37a92d7bf958cdd6c70dab3a6714ddaf49",
+  "records": {
+    "im00_db6_t1": {
+      "absolute_drift": {
+        "clip_clipped": 0.0,
+        "lpips_normalized": 0.0,
+        "psnr_raw": 0.0
+      },
+      "reference_sha256": "2a173148e189ddbcf02572b1b5a751c92c45e9a2bb98dbd49ef134acd8bffadb",
+      "score": {
+        "clip_clipped": 0.5889968276023865,
+        "lpips_normalized": 0.2901057004928589,
+        "pixel_sha256": "c30f8bfb1ceab1e7b02e317202a713d8bf343c921b43b82a573858df7c4da694",
+        "psnr_raw": 16.246520084190475
+      }
+    },
+    "im00_db8_t1": {
+      "absolute_drift": {
+        "clip_clipped": 0.0,
+        "lpips_normalized": 0.0,
+        "psnr_raw": 0.0
+      },
+      "reference_sha256": "2cb7ab843dded177b763739f33ed05627c15bfb9e492597a45ecd23a2a4316d4",
+      "score": {
+        "clip_clipped": 0.8294480443000793,
+        "lpips_normalized": 0.17593134939670563,
+        "pixel_sha256": "3e299d1d8d53da1e7cc037cbd1e86a38b6c26690cb8a5529c44ceeb89cce8c33",
+        "psnr_raw": 19.979581672527935
+      }
+    }
+  },
+  "role": "direct_control",
+  "stage": 87
+}
