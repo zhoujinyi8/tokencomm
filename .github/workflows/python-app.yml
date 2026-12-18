@@ -253,3 +253,13 @@ jobs:
         for file in TokCom_stage86_t4_results.md TokCom_stage86_t4_results.svg TokCom_stage86_t4_pairs.csv TokCom_stage86_t4_explorer.html TokCom_stage86_t4_edits.md; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Check 1200 matched CRC controls and the offline mask schedule
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87-design"
+        mkdir -p "$R"
+        echo "a1e20579116eee01e3098843b195e9a3b0d9aa06e4834f6b9fd7c434f7848d3c  ../../../evidence/stage87_analysis_plan.json" | sha256sum -c -
+        python -m unittest test_stage87_design
+        python verify_stage87_design.py --evidence ../../../evidence --out "$R"
+        cmp "$R/TokCom_stage87_design.md" "../../../reports/TokCom_stage87_design.md"
+        cmp "$R/TokCom_stage87_design.csv" "../../../reports/TokCom_stage87_design.csv"

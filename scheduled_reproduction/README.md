@@ -1,5 +1,15 @@
 # Scheduled TokCom reproduction
 
+## Stage 87 · Offline packet localization on the same 400 frames
+
+[Design and counts](reports/TokCom_stage87_design.md) · [Matched controls](reports/TokCom_stage87_design.csv) · [Frozen plan](evidence/stage87_analysis_plan.json)
+
+Hold image, class label, received IDs, model seed and sampling configuration fixed. Compare the CRC mask against the mask of packets containing at least one incorrect token. Only the latter uses transmitter knowledge. It is an offline diagnostic. The 1,200 supplied-label CRC controls can be reconstructed exactly from the published receipts. The same iteration rule predicts 14,769 sampling steps under the alternate mask, compared with 20,439 recorded CRC steps. These counts alone say nothing about image quality or elapsed time.
+
+The design uses ten classes with four images each, 6 and 8 dB, five receptions per image and SNR, and three generation seeds per reception. Draws 1–4 form the main analysis. Draw 0 remains descriptive. Each stored frame uses 1,664 forward symbols. This contrast preserves the existing channel, including its per-packet padding. It does not measure the cost of class information or offline packet localization.
+
+From `experiment/tokencom_inspect/tokencom_reproduction` run `python verify_stage87_design.py --evidence ../../../evidence --out rebuilt` to reconstruct the design. For model reruns copy the corresponding public evidence into `runs/`, rebuild the local control index with `python verify_stage87_design.py --evidence runs --out rebuilt --write-index`, and check `python run_stage87_masks.py --check-inputs`. Actual inference also requires the original model and channel archives.
+
 ## Stage 86 · Paired recovery at 6 and 8 dB, all follow-up draws
 
 [Report](reports/TokCom_stage86_t4_results.md) · [Vector figure](reports/TokCom_stage86_t4_results.svg) · [Seed pairs](reports/TokCom_stage86_t4_pairs.csv) · [Offline interactive explorer](reports/TokCom_stage86_t4_explorer.html) · [Analysis plan](evidence/stage86_analysis_plan.json) · [CRC edits](reports/TokCom_stage86_t4_edits.md) · [Full audit](evidence/stage86_token_audit.json) · [CRC and actual packet damage](reports/TokCom_mask_gap.md)

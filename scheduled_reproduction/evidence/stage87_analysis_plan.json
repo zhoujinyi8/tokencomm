@@ -1,0 +1,36 @@
+{
+  "stage": 87,
+  "created_utc": "2026-12-16 21:48:23 UTC",
+  "previous_commit": "4667e16b7cee7d065e9353370806656e2e0771b5",
+  "design": "Exploratory offline mask-only contrast on the 40 fixed Imagenette development images (4 per class). Stage 86 and earlier pilot results were available when planned. No use of the held-out split. Not the paper's ImageNet100 sample.",
+  "primary": "At each SNR estimate LPIPS (AlexNet, normalized) for true damaged packet mask minus receiver CRC. Negative favors offline masking. Hold the class label, image, reception, model seed, weights and sampling configuration fixed.",
+  "trials": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "snr_db": [
+    6,
+    8
+  ],
+  "seeds": [
+    20261124,
+    20261125,
+    20261126
+  ],
+  "images": 40,
+  "receptions": 400,
+  "planned_pairs": 1200,
+  "class_mode": 1,
+  "analysis": "Main analysis trials 1 to 4 only. Report each cumulative complete draw as interim until four are finished. Trial 0 descriptive only. Balanced first-trial prefixes of 10/20/30 images may be shown descriptively, without intervals at 10. No outcome-dependent selection or stopping.",
+  "statistics": "Average three seeds and main draws within image, then weight images equally. For each of 20,000 replicates, sample four rows by ten fixed classes in row-major order with random.Random(8406).randrange(4), same indices for all metrics and both SNRs. Use n/10 rows and range for smaller balanced prefixes. Pointwise 95% linear percentile intervals. No multiplicity or interim-look correction.",
+  "secondary": "CLIP cosine, PSNR, residual TER = after/256, demo TER_af = correctly predicted masked positions / 256, mask size, repair/spoil counts and realized iterations. No votes or additional training.",
+  "mask": "Use the stored oracle_token_mask from a damaged packet if any of its four IDs are wrong. No CRC union. Only received IDs enter generation with the offline mask and supplied label, never true transmitted IDs or a reference image. Unmasked positions must stay fixed. Only CRC has receiver-side mask availability.",
+  "generation": "Reuse stage 84 MaskGIT inference, step cap 32, sm_temp=1.3, linear randomization, r_temp=7, arccos schedule, 4 CPU threads. Actual lengths vary with mask. One new pass per matched pair. Keep trial and seed separate.",
+  "channel": "Same stored single forward reception of 1,664 symbols per frame. No retransmission. Label delivery, headers, mask side information and feedback excluded. Oracle is a diagnostic only.",
+  "stage86_plan_sha256": "a8e76fbf8d9cda980f2f99e4efc7cbfc25da2ba568427a73630a0b6d2d758c63",
+  "controls_sha256": "b3b41586ecca31c54160598674969b96e75ca38dbd66d2f260f94d80fbd41dfc",
+  "stage86_token_audit_sha256": "e433912f05cb53629429cd455b16b460e7ba12df5d8f64528e0cfee279ec6935"
+}
