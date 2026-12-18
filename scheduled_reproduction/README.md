@@ -1,5 +1,18 @@
 # Scheduled TokCom reproduction
 
+## Stage 87 · 30-image interim subset of the first follow-up at 6 and 8 dB
+
+[Paired results](reports/stage87_i30/TokCom_stage87_n1_results.md) · [Figure](reports/stage87_i30/TokCom_stage87_n1_results.svg) · [Direct comparison](reports/stage87_i30/TokCom_stage87_n1_direct.md) · [CSV](reports/stage87_i30/TokCom_stage87_n1_pairs.csv) · [Plan](evidence/stage87_analysis_plan.json)
+
+The offline arm identifies damaged packets with transmitter knowledge. Both arms use the same received token sequence, true label, generator parameters and three model seeds. For these 30 development images, 60 paired frames yield 180 new generations matched to 180 existing CRC controls. Lower normalized LPIPS is better. Pointwise 95% intervals use 20,000 stratified image resamples. Interim looks and multiple comparisons are unadjusted. The initial reception stays outside the main estimate. This diagnostic does not measure an implementable receiver without side information.
+
+| SNR | CRC LPIPS | Offline LPIPS | Offline − CRC | Images improved |
+|---|---:|---:|---:|---:|
+| 6 dB | 0.36850 | 0.29997 | -0.06853 [-0.07984, -0.05679] | 29/30 |
+| 8 dB | 0.23456 | 0.21012 | -0.02444 [-0.02824, -0.02062] | 30/30 |
+
+The direct-decoding comparison is exploratory. The existing 1,664-symbol frames are kept fixed. Labels, feedback and the cost of identifying true packet damage are excluded. Earlier controls and design checks remain available below.
+
 ## Stage 87 · 10-image interim subset of the first follow-up at 6 and 8 dB
 
 [Paired results](reports/stage87_i10/TokCom_stage87_n1_results.md) · [Figure](reports/stage87_i10/TokCom_stage87_n1_results.svg) · [Direct comparison](reports/stage87_i10/TokCom_stage87_n1_direct.md) · [CSV](reports/stage87_i10/TokCom_stage87_n1_pairs.csv) · [Plan](evidence/stage87_analysis_plan.json)

@@ -1,7 +1,7 @@
 {
   ".gitattributes": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992",
   ".gitignore": "aacc36aca85ef9d2d2d95560c866df023c2fc80f4c274792ff90caab8d532237",
-  "README.md": "88144003c068b954198cd10c8b3690745edec2b1dd6d26684a6feb2d03be77ef",
+  "README.md": "f9061637bd552d10b10e157a037a5f254578d8300179f2d785d6d085afd8216d",
   "evidence/stage30_multitrial_progress.json": "b6295986383d5dfc5f088939a9fc848e7b424b971a80b4f1bd96ce5b363add46",
   "evidence/stage33_author_psnr_10images_5trials.json": "40f787f3c58678d0266fb307a4b1477ca0edaef611d3270f363cf142bf5f34ee",
   "evidence/stage34_lpips_five_trials_summary.json": "01685d48018dd5e739237c0db85534f2822d740074a920a8e575c42336fe8dc9",
@@ -391,6 +391,7 @@
   "evidence/stage86_token_audit.json": "e433912f05cb53629429cd455b16b460e7ba12df5d8f64528e0cfee279ec6935",
   "evidence/stage87_analysis_plan.json": "a1e20579116eee01e3098843b195e9a3b0d9aa06e4834f6b9fd7c434f7848d3c",
   "evidence/stage87_i10/stage87_t1_paired.json": "0a17d5ab0c717b6228bb935eae81c9290411e6d47b1371b24681c5e61ec5b44c",
+  "evidence/stage87_i30/stage87_t1_paired.json": "bc602b0c2bbbc192cc7513893b782235b48a3cd1217ce93d735af1f94273e9fc",
   "evidence/stage87_plan.json": "1d2ef6319fe7a884f4ec85590b93e022455ba22fb0938104635e03270113e5ab",
   "evidence/stage87_score_controls.json": "40941e969c86effda0f9c1a1002e7db969c62363e928ff6963f4065f2ac1367a",
   "evidence/stage87_score_lock.json": "77d3f1e09b336c46cdff0c6117eabb37a92d7bf958cdd6c70dab3a6714ddaf49",
@@ -1076,5 +1077,9 @@
   "reports/stage87_i10/TokCom_stage87_n1_direct.md": "c752e5e59c87f8c6f7ddb965f23f77afc5248b7813e173117bb7e82c988e3a9b",
   "reports/stage87_i10/TokCom_stage87_n1_pairs.csv": "dd2377f0371ea9b5241fc1bc1580106904d5ea5f17177d73b6d07bded0f7fbfb",
   "reports/stage87_i10/TokCom_stage87_n1_results.md": "414c7bfdfdbc6e9be45b3efb3fd3035ef1e8226a69e1154dd89dd8ffa94fe162",
-  "reports/stage87_i10/TokCom_stage87_n1_results.svg": "f596d025a03f16b4247ca211c55f8b0588438e07dd0734ce5dce9aa1b49852ca"
+  "reports/stage87_i10/TokCom_stage87_n1_results.svg": "f596d025a03f16b4247ca211c55f8b0588438e07dd0734ce5dce9aa1b49852ca",
+  "reports/stage87_i30/TokCom_stage87_n1_direct.md": "4b55a4e4ebc6af844a453723e8ae81401fe11a6d3e7a2f885d56b4e6a2e2e973",
+  "reports/stage87_i30/TokCom_stage87_n1_pairs.csv": "e8745fabfbab03fdbc2eb8ef2c5fe9b9e7ba61e506939c450ff1cb70c513c725",
+  "reports/stage87_i30/TokCom_stage87_n1_results.md": "1fe8cb855cdac6cf3aa3943014b193c29cfb0d0211d98b37e2fe4af9f048d482",
+  "reports/stage87_i30/TokCom_stage87_n1_results.svg": "d8626b925d92692b31b806deea6dd19c5a90dd372a1cbea6fa1a9c81ef31f067"
 }
