@@ -322,3 +322,12 @@ jobs:
         for file in TokCom_stage87_n1_results.md TokCom_stage87_n1_results.svg TokCom_stage87_n1_pairs.csv TokCom_stage87_n1_direct.md; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Rebuild paired seed diagnostics for 80 frames
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/seed87n1"
+        python -m unittest test_stage87_seeds
+        python report_stage87_seeds.py --through 1 --reports ../../../reports --evidence ../../../evidence --out "$R"
+        for file in TokCom_stage87_n1_seeds.{md,csv}; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

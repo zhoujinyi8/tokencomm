@@ -1,5 +1,11 @@
 # Scheduled TokCom reproduction
 
+## Stage 87 · Sensitivity to model seeds on the first follow-up draw
+
+[Per-frame diagnostic](reports/TokCom_stage87_n1_seeds.md) · [Seed differences](reports/TokCom_stage87_n1_seeds.csv) · [Main results](reports/TokCom_stage87_n1_results.md)
+
+At 6 and 8 dB, respectively, the offline approach improved mean LPIPS relative to CRC on 39/40 and 40/40 images. Requiring all three model seeds to improve on the same received frame reduces these counts to 37/40 and 34/40. Against direct decoding, all three seeds improved on 21/40 and 19/40 frames. These are exploratory same-frame comparisons.
+
 ## Stage 87 · 1 complete follow-up draw at 6 and 8 dB
 
 [Paired results](reports/TokCom_stage87_n1_results.md) · [Figure](reports/TokCom_stage87_n1_results.svg) · [Direct comparison](reports/TokCom_stage87_n1_direct.md) · [CSV](reports/TokCom_stage87_n1_pairs.csv) · [Plan](evidence/stage87_analysis_plan.json)
