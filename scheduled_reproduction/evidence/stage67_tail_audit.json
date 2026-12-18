@@ -1,0 +1,35 @@
+{
+  "all_checks_passed": true,
+  "script_sha256": "020a8544247f0a44614510efdd11935ff8a5b2ffea54c76315ddf643f02e81be",
+  "plan_sha256": "53b7de39da2e1f0b4560ab6fd32f0282f76409d6ba27f74fbbe86e6de2e521e7",
+  "result_sha256": "2fc85d36a6b2f5cb0a65ffc616cd34aba8aec72f59333deac8e9fe45a88aeeda",
+  "diagnostic_decodes": 6,
+  "groups": {
+    "250": {
+      "byte_exact_control": false,
+      "outcomes": {
+        "unaltered": "decoded_finite",
+        "append_zero": "decoded_finite",
+        "append_55": "decoded_finite"
+      },
+      "unique_finite_pixel_hashes": 3,
+      "all_variants_identical": false,
+      "suffix_sensitive": true
+    },
+    "251": {
+      "byte_exact_control": true,
+      "outcomes": {
+        "unaltered": "decoded_finite",
+        "append_zero": "decoded_finite",
+        "append_55": "decoded_finite"
+      },
+      "unique_finite_pixel_hashes": 1,
+      "all_variants_identical": true,
+      "suffix_sensitive": false
+    }
+  },
+  "received_files_unchanged": true,
+  "no_quality_means": true,
+  "interpretation": "This post-hoc suffix sensitivity probe motivates checking stream exhaustion/bounds; it is not a repaired receiver, a unique causal attribution, or a performance sample.",
+  "paper_baseline_ready": false
+}

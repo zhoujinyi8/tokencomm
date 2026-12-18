@@ -1,0 +1,267 @@
+{
+  "created_utc": "2026-11-28T17:44:21.259581+00:00",
+  "source_sha256": "487629caa3542236dcb4a8d2a888638855ed8f8cc18b152ee40e12a09344b10c",
+  "base_plan_sha256": "20ace1687f40bd66836ffa562ec0f5a802c685cfcf99c51f49468e9d88c35699",
+  "cases": [
+    {
+      "case_index": 0,
+      "primary_case_index": 0,
+      "image_index": 0,
+      "trial": 0,
+      "snr_db": 6.0,
+      "received_path": "runs\\stage67_metadata\\input00.ch65",
+      "received_sha256": "9552be9a961fb3c4a44240a9b77b091f3095c4c84f913380b80983dabd93bec0",
+      "raw_received_sha256": "c3fa8f47fd47ec9689986f667725ef4b435acf43fc62a024dc72ffd05e932161",
+      "original_container_sha256": "1a16d56f119f4e62c5da33fbc6e0602f84cae3b5e7acdd2229aae7bc149eb96b",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\0\\6a58c6b938bf7481b2f8.jpg",
+      "source_image_sha256": "6a58c6b938bf7481b2f859e2506f07f764693022ad026b756643fd983d39b05b",
+      "header_bit_errors": 17,
+      "entropy_payload_bit_errors": 71,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "unknown codec fields"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 1,
+      "primary_case_index": 45,
+      "image_index": 9,
+      "trial": 0,
+      "snr_db": 6.0,
+      "received_path": "runs\\stage67_metadata\\input01.ch65",
+      "received_sha256": "ba61ea4ba5e48ef77f962446da0055a466b03ec0a3e2cf5ff110e44884b23652",
+      "raw_received_sha256": "54c20fa6ff6b1f6b01cd12a7a37ad0202e62ff2e551fb3c79b0543fd067b0ffc",
+      "original_container_sha256": "4f31885fc199e489133006669e5f64f1931d82229d24ff2483cab2c716fadb5a",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\9\\5dba9090d46479f8994d.jpg",
+      "source_image_sha256": "5dba9090d46479f8994d9018cc85741b93c008f830351adc40ff4cfd24a02149",
+      "header_bit_errors": 29,
+      "entropy_payload_bit_errors": 140,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "unknown format"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 2,
+      "primary_case_index": 50,
+      "image_index": 0,
+      "trial": 0,
+      "snr_db": 6.5,
+      "received_path": "runs\\stage67_metadata\\input02.ch65",
+      "received_sha256": "419e1ec98a171dd260f105dd053b6a8e1cac5dc05663fea077e8caac84e7b929",
+      "raw_received_sha256": "0387de466798e525d3b46bb1225920f286ebe10a056b964a98a6a95bdac7c285",
+      "original_container_sha256": "1a16d56f119f4e62c5da33fbc6e0602f84cae3b5e7acdd2229aae7bc149eb96b",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\0\\6a58c6b938bf7481b2f8.jpg",
+      "source_image_sha256": "6a58c6b938bf7481b2f859e2506f07f764693022ad026b756643fd983d39b05b",
+      "header_bit_errors": 25,
+      "entropy_payload_bit_errors": 31,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "invalid geometry"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 3,
+      "primary_case_index": 95,
+      "image_index": 9,
+      "trial": 0,
+      "snr_db": 6.5,
+      "received_path": "runs\\stage67_metadata\\input03.ch65",
+      "received_sha256": "6936fb1f1680fb8a9c4962dc42b53d1a5e6596658cd7855c5af58022e6837ae5",
+      "raw_received_sha256": "7233ff585d8f6cfbae3d1620926b63ced1845d69f8791dd6ff25dd400463c365",
+      "original_container_sha256": "4f31885fc199e489133006669e5f64f1931d82229d24ff2483cab2c716fadb5a",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\9\\5dba9090d46479f8994d.jpg",
+      "source_image_sha256": "5dba9090d46479f8994d9018cc85741b93c008f830351adc40ff4cfd24a02149",
+      "header_bit_errors": 29,
+      "entropy_payload_bit_errors": 75,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "unknown format"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 4,
+      "primary_case_index": 100,
+      "image_index": 0,
+      "trial": 0,
+      "snr_db": 7.0,
+      "received_path": "runs\\stage67_metadata\\input04.ch65",
+      "received_sha256": "58d173efb896f96b33e1221eb873e2c5827266f39f0f76f2059be81904820a3b",
+      "raw_received_sha256": "90aff3bcc4e0a0818a25f34e4a1aec968a0c5cb4b5c236994c8a14e98e650963",
+      "original_container_sha256": "1a16d56f119f4e62c5da33fbc6e0602f84cae3b5e7acdd2229aae7bc149eb96b",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\0\\6a58c6b938bf7481b2f8.jpg",
+      "source_image_sha256": "6a58c6b938bf7481b2f859e2506f07f764693022ad026b756643fd983d39b05b",
+      "header_bit_errors": 14,
+      "entropy_payload_bit_errors": 34,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "invalid geometry"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 5,
+      "primary_case_index": 145,
+      "image_index": 9,
+      "trial": 0,
+      "snr_db": 7.0,
+      "received_path": "runs\\stage67_metadata\\input05.ch65",
+      "received_sha256": "92161d7a28ce218ac6421246ec8aadb3531e62543cd7afe826a51bd555b46617",
+      "raw_received_sha256": "70cf77316f9c1701905dd2e27141b17f9ff7373ffd6b576786bbbe05f302bc60",
+      "original_container_sha256": "4f31885fc199e489133006669e5f64f1931d82229d24ff2483cab2c716fadb5a",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\9\\5dba9090d46479f8994d.jpg",
+      "source_image_sha256": "5dba9090d46479f8994d9018cc85741b93c008f830351adc40ff4cfd24a02149",
+      "header_bit_errors": 6,
+      "entropy_payload_bit_errors": 64,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "invalid geometry"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 6,
+      "primary_case_index": 150,
+      "image_index": 0,
+      "trial": 0,
+      "snr_db": 7.5,
+      "received_path": "runs\\stage67_metadata\\input06.ch65",
+      "received_sha256": "f9ee4832e69d56258d9f42307db16346cde72b42df5c3e64d70a72f90e1589e3",
+      "raw_received_sha256": "e93d082ac09580843d7a465fde669f06aa3459b89933b04a4618d553b1ad7b26",
+      "original_container_sha256": "1a16d56f119f4e62c5da33fbc6e0602f84cae3b5e7acdd2229aae7bc149eb96b",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\0\\6a58c6b938bf7481b2f8.jpg",
+      "source_image_sha256": "6a58c6b938bf7481b2f859e2506f07f764693022ad026b756643fd983d39b05b",
+      "header_bit_errors": 14,
+      "entropy_payload_bit_errors": 16,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "unknown codec fields"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 7,
+      "primary_case_index": 195,
+      "image_index": 9,
+      "trial": 0,
+      "snr_db": 7.5,
+      "received_path": "runs\\stage67_metadata\\input07.ch65",
+      "received_sha256": "84ea978255fd4611bae7bf05b0ea6c23e2153623689dc6405d0780ee3888f1c4",
+      "raw_received_sha256": "7b40f39a11dee8b64e5e775f5afa70f824f3f5baa20d0fe39578c45a115fb415",
+      "original_container_sha256": "4f31885fc199e489133006669e5f64f1931d82229d24ff2483cab2c716fadb5a",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\9\\5dba9090d46479f8994d.jpg",
+      "source_image_sha256": "5dba9090d46479f8994d9018cc85741b93c008f830351adc40ff4cfd24a02149",
+      "header_bit_errors": 4,
+      "entropy_payload_bit_errors": 26,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_geometry"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 8,
+      "primary_case_index": 200,
+      "image_index": 0,
+      "trial": 0,
+      "snr_db": 8.0,
+      "received_path": "runs\\stage67_metadata\\input08.ch65",
+      "received_sha256": "bfebae3da157978209568fbd23f0c6cc9552a6e10028248c6e0853f5eb45cdce",
+      "raw_received_sha256": "1e63d66c0e845a0e50f65cac2d998f7ea5d045c2d55689a120f15d941c627427",
+      "original_container_sha256": "1a16d56f119f4e62c5da33fbc6e0602f84cae3b5e7acdd2229aae7bc149eb96b",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\0\\6a58c6b938bf7481b2f8.jpg",
+      "source_image_sha256": "6a58c6b938bf7481b2f859e2506f07f764693022ad026b756643fd983d39b05b",
+      "header_bit_errors": 8,
+      "entropy_payload_bit_errors": 10,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "unknown format"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 9,
+      "primary_case_index": 245,
+      "image_index": 9,
+      "trial": 0,
+      "snr_db": 8.0,
+      "received_path": "runs\\stage67_metadata\\input09.ch65",
+      "received_sha256": "8f2e800867f29d06472adab961baac616808bef5bbcb1b1354a3f4ae091d759f",
+      "raw_received_sha256": "9730e0c5aae7c1290fadd373f7f81b9a02c8b33482c7d9f0e256ea990b284976",
+      "original_container_sha256": "4f31885fc199e489133006669e5f64f1931d82229d24ff2483cab2c716fadb5a",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\9\\5dba9090d46479f8994d.jpg",
+      "source_image_sha256": "5dba9090d46479f8994d9018cc85741b93c008f830351adc40ff4cfd24a02149",
+      "header_bit_errors": 7,
+      "entropy_payload_bit_errors": 7,
+      "raw_primary_gate": {
+        "eligible": false,
+        "outcome": "erasure_parser",
+        "reason": "invalid geometry"
+      },
+      "header_replacement_changes_bytes": true
+    },
+    {
+      "case_index": 10,
+      "primary_case_index": 250,
+      "image_index": 0,
+      "trial": 0,
+      "snr_db": 9.0,
+      "received_path": "runs\\stage67_metadata\\input10.ch65",
+      "received_sha256": "13b9ad3fff99c11151c6a28611119da6b3d79c44e96319315322788ce4a14bae",
+      "raw_received_sha256": "13b9ad3fff99c11151c6a28611119da6b3d79c44e96319315322788ce4a14bae",
+      "original_container_sha256": "1a16d56f119f4e62c5da33fbc6e0602f84cae3b5e7acdd2229aae7bc149eb96b",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\0\\6a58c6b938bf7481b2f8.jpg",
+      "source_image_sha256": "6a58c6b938bf7481b2f859e2506f07f764693022ad026b756643fd983d39b05b",
+      "header_bit_errors": 0,
+      "entropy_payload_bit_errors": 3,
+      "raw_primary_gate": {
+        "eligible": true,
+        "outcome": "native_decode_required"
+      },
+      "header_replacement_changes_bytes": false
+    },
+    {
+      "case_index": 11,
+      "primary_case_index": 295,
+      "image_index": 9,
+      "trial": 0,
+      "snr_db": 9.0,
+      "received_path": "runs\\stage67_metadata\\input11.ch65",
+      "received_sha256": "4918164d6411a82a9df77b1aa90614ed6b4dcc0ccc81feb42b1e084530cfed97",
+      "raw_received_sha256": "4918164d6411a82a9df77b1aa90614ed6b4dcc0ccc81feb42b1e084530cfed97",
+      "original_container_sha256": "4f31885fc199e489133006669e5f64f1931d82229d24ff2483cab2c716fadb5a",
+      "source_image_path": "data\\imagenette_stage5\\images\\val\\9\\5dba9090d46479f8994d.jpg",
+      "source_image_sha256": "5dba9090d46479f8994d9018cc85741b93c008f830351adc40ff4cfd24a02149",
+      "header_bit_errors": 0,
+      "entropy_payload_bit_errors": 1,
+      "raw_primary_gate": {
+        "eligible": true,
+        "outcome": "native_decode_required"
+      },
+      "header_replacement_changes_bytes": false
+    }
+  ],
+  "checkpoint_path": "pretrained\\cheng_rate_grid66\\lambda_00015.pt",
+  "checkpoint_sha256": "9d06fe8d363b12b18916997469a3076858cab1c73a5d9e7edf00e9107d90c2d7",
+  "decoder_threads": 4,
+  "setup_timeout_seconds": 300,
+  "decode_timeout_seconds": 60,
+  "scope": "Exploratory 12-coordinate perfect metadata sensitivity. First/last development image, trial0, every SNR. No quality-based selection.",
+  "receiver_assumption": "Replace ONLY the custom 34-byte header with exact sender metadata; received entropy-body bytes and prior channel traces are unchanged. Perfect metadata delivery cost is not established.",
+  "no_primary_result_changes": true,
+  "no_error_correction_of_entropy_payload": true,
+  "no_failure_imputation": true,
+  "paper_baseline_ready": false
+}

@@ -1,0 +1,17 @@
+{
+  "phase": "pass2",
+  "complete": true,
+  "rows": 52,
+  "outcomes": {
+    "boundary_eof": 31,
+    "decoded_finite": 20,
+    "boundary_bypass_width": 1
+  },
+  "supervisor_sha256": "70c5cedaafcb7eb5f6394c5db06512d6d70745e5db898a06cda5879a523de6e3",
+  "child_sha256": "a8c8262519498a6934ac6f0a12bd8affd925bb1056113d55117186e91bb1824b",
+  "plan_sha256": "65601b4d1be7444fba6f27ba7f62148e7fec98aba0b303bd5290e32d51c8f651",
+  "worker_exit_code": 0,
+  "all_model_states_unchanged": true,
+  "clean_pixel_hashes_exact": null,
+  "supervisor_change": "Select result files by expected coordinate, excluding worker readiness metadata."
+}

@@ -1,0 +1,35 @@
+{
+  "stage": 68,
+  "created_utc": "2026-11-29T11:32:07.663666+00:00",
+  "builder_sha256": "5139a6d4dec4ae0a589a9bccbd9a2926677d727cbaedc1009219f5c87e5e4fb8",
+  "original_source_sha256": {
+    "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\compressai-1.2.8\\compressai\\cpp_exts\\rans\\rans_interface.cpp": "89c92cada7bd395fdd77915d755649624ee22ed151cba02fc4897496a7a5dc3c",
+    "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\compressai-1.2.8\\compressai\\cpp_exts\\rans\\rans_interface.hpp": "7e6cc7aefdf543c299d357b9d75d7cf579be04266d284467e27ea4d7208e08a7",
+    "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\compressai-1.2.8\\third_party\\ryg_rans\\rans64.h": "e88eef06931af37887b4e8eb29fe18a0caf23f44b4157d57296a8d4b9ce420fa"
+  },
+  "original_sources_unchanged": true,
+  "generated_sources_sha256": {
+    "rans64.h": "b61fa6c91a6a6ca41043d5ab5be1a5aea944a40783a8a23e238c0b05369054e8",
+    "rans_interface.cpp": "493a3a1f3168877a29702cb63eff063d2e7ede587a129e837535b7e3d103a713",
+    "rans_interface.hpp": "bcdff41eaec84f58583e286c89b16617340c0daf92b13808b3b6d4c80276e242"
+  },
+  "output": "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\stage68_bounded\\ans_bound68.cp310-win_amd64.pyd",
+  "binary_sha256": "aee84a4fd36f82e5bb511c3af0e96d6f3d9e5859c9e2f1364d676e016220e030",
+  "compiler_sha256": "83ac337810727bc8561279d762b7dd82104e9e06e8e56b91c2be6002c82fe428",
+  "arguments": [
+    "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang++.exe",
+    "-shared",
+    "-O3",
+    "-std=c++17",
+    "-IC:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python310\\include",
+    "-ID:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_env\\lib\\site-packages\\pybind11\\include",
+    "-ID:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\stage68_bounded",
+    "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\stage68_bounded\\rans_interface.cpp",
+    "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python310\\libs\\python310.lib",
+    "-o",
+    "D:\\\u65b0\u5efa\u6587\u4ef6\u5939 (2)\\2026-10-18\\new-chat\\work\\cheng_build\\stage68_bounded\\ans_bound68.cp310-win_amd64.pyd"
+  ],
+  "diagnostic_variant_only": true,
+  "original_backend_overwritten": false,
+  "complete_hostile_input_safety_claim": false
+}

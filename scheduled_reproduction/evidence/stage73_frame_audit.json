@@ -1,0 +1,69 @@
+{
+  "stage": 73,
+  "all_checks_passed": true,
+  "frames": 300,
+  "mode_cap_frame_comparisons": 15000,
+  "sha256": {
+    "test_stage73_frame_check.py": "2acaa86441f3b2116f208f95dfa323c3129986b8cd4a8432ee96c76e8f06e94f",
+    "audit_stage73_frame_check.py": "b430a5901b60213d4d4d2457cda5e3dae21c605a26f2497814c466300630342a",
+    "runs/stage73_frame_plan.json": "7793e6525700eb7322803145bb04be429ed53569bd82057312f28dc3675972a4",
+    "runs/stage73_frame_summary.json": "050d6566d15e53f09c43cdded1e0efd75a8224dce33d0a38b72382cda4295bb0",
+    "runs/stage73_frame_cases.json": "dcc93e34f5aa685122ea5878a7bd852750c35667dfffd0791a76b10b02818ed5"
+  },
+  "tests_passed": 7,
+  "case19": {
+    "packet_errors": [
+      {
+        "packet_index_zero_based": 9,
+        "crc11_accept_attempt": 2,
+        "earlier_crc_passes": 0,
+        "region": "y",
+        "byte_offsets_zero_based": [
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "bit_errors": 17
+      },
+      {
+        "packet_index_zero_based": 25,
+        "crc11_accept_attempt": 2,
+        "earlier_crc_passes": 0,
+        "region": "y",
+        "byte_offsets_zero_based": [
+          127
+        ],
+        "bit_errors": 1
+      }
+    ],
+    "transmitter_crc32": "3c273596",
+    "received_crc32": "4596ba1c",
+    "original_sha256": "8a0f3d64a4ca3a330aa29d80b42e3795007cea692cdb9f4591e2e4f2455e396d",
+    "raw_sha256": "b7832de4fcdd6dd1ceba9b27cae115cec56b78fd93a1267eeb52d7d7fe957ec8"
+  },
+  "overhead_sensitivity_at_cap32": {
+    "crc32_early": {
+      "added_40bit_metadata_packets": 1,
+      "break_even_mean_metadata_qam": 26.0,
+      "optimistic_equal_frames": 55,
+      "optimistic_cheaper_frames": 66,
+      "optimistic_costlier_frames": 179,
+      "mean_qam_margin_after_one_metadata_transmission": 0.0,
+      "mean_qam_margin_after_two_metadata_transmissions": -26.0
+    },
+    "ecc_early": {
+      "added_40bit_metadata_packets": 5,
+      "break_even_mean_metadata_qam": 138.14666666666668,
+      "optimistic_equal_frames": 24,
+      "optimistic_cheaper_frames": 114,
+      "optimistic_costlier_frames": 162,
+      "mean_qam_margin_after_one_metadata_transmission": 8.14666666666667,
+      "mean_qam_margin_after_two_metadata_transmissions": -121.85333333333332
+    }
+  },
+  "audit_method": "Scalar CRC32 and GF parity. Compare actual decisions, costs, stops and output hashes against offline source-distance oracle. Truth used only by audit and scoring.",
+  "interpretation": "One known miss on development data. Conditional on correctly bound reliable side metadata. Additional traffic and feedback airtime not simulated.",
+  "paper_baseline_ready": false
+}

@@ -26,8 +26,7 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install flake8 pytest
-        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+        pip install -r requirements-ci.txt
     - name: Lint with flake8
       run: |
         # stop the build if there are Python syntax errors or undefined names
@@ -36,4 +35,322 @@ jobs:
         flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
     - name: Test with pytest
       run: |
-        pytest
+        pytest -m "not integration"
+    - name: Verify reproduction protocol contracts
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -c "from test_packet_arq_accounting import verify; result = verify(); assert result['passed'] == 8 and result['failed'] == 0; print(result)"
+        python -c "from test_arq_metric_checks import verify; result = verify(); assert result['passed'] == 6 and result['failed'] == 0; print(result)"
+        python -c "from test_matched_recovery_checks import verify; result = verify(); assert result['passed'] == 6 and result['failed'] == 0; print(result)"
+        python -c "from test_cheng_stream_container import verify; result = verify(); assert result['passed'] == 8 and result['failed'] == 0; print(result)"
+        python -c "from test_cheng_packet_budget import verify; result = verify(); assert result['passed'] == 6 and result['failed'] == 0; print(result)"
+        python -c "from test_imagenet100_manifest import verify; result = verify(); assert result['passed'] == 9 and result['failed'] == 0; print(result)"
+        python -c "from test_cheng_rate_selection import verify; result = verify(); assert result['passed'] == 9 and result['failed'] == 0; print(result)"
+        python -c "from test_cheng_byte_transport import verify; result = verify(); assert result['passed'] == 8 and result['failed'] == 0; print(result)"
+        python -c "from test_cheng_endpoint_policy import verify; result = verify(); assert result['passed'] == 11 and result['failed'] == 0; print(result)"
+        python -c "from test_stage70_replay import verify; result = verify(); assert result['passed'] == 9 and result['failed'] == 0; print(result)"
+        python -c "from test_stage71_receiver import verify; result = verify(); assert result['passed'] == 10 and result['failed'] == 0; print(result)"
+        python -m unittest test_stage72_policies test_stage73_frame_check test_stage74_perceptual test_stage75_statistics
+    - name: Recompute 20 holdout contrasts and uncertainty intervals from public evidence
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: python verify_stage75_published.py
+    - name: Verify paired receiver outcomes and controlled MaskGIT probe counts
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: python verify_stage76_public.py
+    - name: Recount 900 transport decisions and conditional image scores
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: python verify_stage77_transport.py
+    - name: Verify multiseed panel 79 and its paired image statistics
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage79_inputs test_multiseed_public
+        python verify_multiseed.py 79
+    - name: Verify multiseed panel 80 and its paired image statistics
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage80_inputs test_plot_stage80_multiseed
+        python verify_multiseed.py 80
+        python stage80_sensitivity.py
+    - name: Replay six SNRs from the archived class and packet-mask experiment
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_factorial test_stage81_inputs test_score_stage81 test_plot_stage81_cmi
+        python verify_stage81_factorial.py
+        python report_stage81_factorial.py --out "${{ runner.temp }}/factorial"
+        cmp "${{ runner.temp }}/factorial/TokCom_stage81_factorial.md" ../../../reports/TokCom_stage81_factorial.md
+        cmp "${{ runner.temp }}/factorial/TokCom_stage81_factorial.svg" ../../../reports/TokCom_stage81_factorial.svg
+    - name: Verify the matched trial 1 class ablation and rebuild its report
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_cmi
+        python verify_stage81_cmi.py --trial1
+        python report_stage81_cmi.py --out "$RUNNER_TEMP/three-seeds"
+        cmp "$RUNNER_TEMP/three-seeds/TokCom_stage81_trial1.md" ../../../reports/TokCom_stage81_trial1.md
+        cmp "$RUNNER_TEMP/three-seeds/TokCom_stage81_trial1.svg" ../../../reports/TokCom_stage81_trial1.svg
+    - name: Cross-check the other four historical trials and bounded resume plan
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_window
+        python verify_stage81_overlap.py
+    - name: Replay 120 class pairs across two stored trials and compare all three reports
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_block test_stage81_prefix test_stage81_pairs_csv test_plot_stage81_prefix
+        python verify_stage81_prefix.py
+        mkdir -p "$RUNNER_TEMP/class01"
+        python report_stage81_prefix.py --evidence ../../../evidence --out "$RUNNER_TEMP/class01"
+        python plot_stage81_prefix.py --evidence ../../../evidence --output "$RUNNER_TEMP/class01/TokCom_stage81_trials01.svg"
+        python export_stage81_pairs_csv.py --evidence ../../../evidence --output "$RUNNER_TEMP/class01/TokCom_stage81_trials01_120_pairs.csv"
+        for file in TokCom_stage81_trials01.md TokCom_stage81_trials01.svg TokCom_stage81_trials01_120_pairs.csv; do
+          cmp "$RUNNER_TEMP/class01/$file" "../../../reports/$file"
+        done
+    - name: Rebuild exploratory image results for 80 unanimous outputs
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_unanimous test_stage81_vote_receiver
+        mkdir -p "$RUNNER_TEMP/unanimous"
+        python verify_stage81_unanimous.py --out "$RUNNER_TEMP/unanimous"
+        cmp "$RUNNER_TEMP/unanimous/TokCom_stage81_unanimous.md" "../../../reports/TokCom_stage81_unanimous.md"
+    - name: Reconcile the 300-pair class comparison and 120 later consensus outputs
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage81_complete test_stage81_vote_block test_plot_stage81_trials012 test_report_stage81_trials012
+        R="$RUNNER_TEMP/full81"
+        mkdir -p "$R"
+        python verify_stage81_complete.py
+        python report_stage81_trials012.py --trials 5 --out "$R"
+        python plot_stage81_trials012.py --trials 5 --output "$R/TokCom_stage81_trials01234.svg"
+        python export_stage81_pairs_csv.py --trials 5 --evidence ../../../evidence --output "$R/TokCom_stage81_trials01234_300_pairs.csv"
+        python verify_stage81_followup.py --trials 5 --out "$R"
+        for file in TokCom_stage81_trials01234.md TokCom_stage81_trials01234.svg TokCom_stage81_trials01234_300_pairs.csv TokCom_stage81_followup_234.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Recompute the 300-pair packet mask control
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage82_runner test_stage82_inputs test_stage82_public
+        R="$RUNNER_TEMP/full82"
+        mkdir -p "$R"
+        python verify_stage82_public.py
+        python report_stage82_public.py --out "$R"
+        python plot_stage82_public.py --evidence ../../../evidence --output "$R/TokCom_stage82_public.svg"
+        for file in TokCom_stage82_public.md TokCom_stage82_public.svg; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Reconcile all four MaskGIT conditions across 300 matched coordinates
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage83_inputs test_stage83_runner test_stage83_public test_report_stage83
+        R="$RUNNER_TEMP/full83"
+        mkdir -p "$R"
+        python verify_stage83_public.py
+        python report_stage83_public.py --out "$R"
+        python plot_stage83_public.py --evidence ../../../evidence --output "$R/TokCom_stage83_public.svg"
+        for file in TokCom_stage83_public.md TokCom_stage83_public.svg; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Rebuild the 40-image development controls and compare all 80 packet replays
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage84_images test_stage84_phy test_stage84_controls test_stage84_runner test_stage84_generation
+        R="$RUNNER_TEMP/stage84controls"
+        mkdir -p "$R"
+        python prepare_stage84_images.py --verify-public ../../../evidence/stage84_images.json
+        python verify_stage84_phy.py --evidence ../../../evidence --require-sionna
+        python verify_stage84_controls.py --evidence ../../../evidence --out "$R"
+        for file in TokCom_stage84_baseline.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Check 480 generated outputs, 160 consensus decisions and 400 direct transmissions
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage84_public test_stage85_phy test_stage85_scores test_stage85_report test_stage86_runner test_stage86_scores
+        R="$RUNNER_TEMP/stage84full"
+        mkdir -p "$R"
+        python verify_stage84_public.py --evidence ../../../evidence
+        python report_stage84.py --evidence ../../../evidence --out "$R"
+        python plot_stage84.py --evidence ../../../evidence --out "$R"
+        python verify_stage85_phy.py --evidence ../../../evidence --require-sionna
+        python verify_stage85_scores.py --evidence ../../../evidence
+        python report_stage85.py --evidence ../../../evidence --out "$R"
+        for file in TokCom_stage84_results.md TokCom_stage84_results.svg TokCom_stage84_240_pairs.csv TokCom_stage84_images.csv TokCom_stage85_direct.md TokCom_stage85_400_frames.csv; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Check the first 20 images and matched seeds of TokCom follow-up trial 1
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_stage86_receipts test_stage86_analysis test_stage86_report test_stage86_panel
+        python verify_stage86_prefix.py --evidence ../../../evidence --trial 1 --images 20
+    - name: Reconstruct both TokCom trial 1 checkpoints from the 30-image receipts
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python verify_stage86_prefix.py --evidence ../../../evidence --trial 1 --images 30
+        python verify_stage86_continuity.py --evidence ../../../evidence --images 30
+    - name: Rebuild TokCom follow-up results on 40 images (1 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t1"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 1
+        python verify_stage86_continuity.py --evidence ../../../evidence --images 40
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 1 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 1 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 1 --reports "$R"
+        for file in TokCom_stage86_t1_results.md TokCom_stage86_t1_results.svg TokCom_stage86_t1_pairs.csv TokCom_stage86_t1_explorer.html; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Verify 120 matched TokCom pairs in the third reception at 6 and 8 dB
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python verify_stage86_prefix.py --evidence ../../../evidence --trial 2 --images 20
+        echo "a734274bd97730a37decca9bb29b27d7c50fbd77981b1081eb017c85de79a745  ../../../evidence/stage86_t2_i20_prefix.json" | sha256sum -c -
+    - name: Rebuild TokCom follow-up results on 40 images (2 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t2"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 2
+        python verify_stage86_draw2.py --evidence ../../../evidence --images 40
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 2 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 2 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 2 --reports "$R"
+        python report_stage86_edits.py --evidence ../../../evidence --through-trial 2 --out "$R"
+        for file in TokCom_stage86_t2_results.md TokCom_stage86_t2_results.svg TokCom_stage86_t2_pairs.csv TokCom_stage86_t2_explorer.html TokCom_stage86_t2_edits.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Rebuild TokCom follow-up results on 40 images (3 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t3"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 3
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 3 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 3 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 3 --reports "$R"
+        python report_stage86_edits.py --evidence ../../../evidence --through-trial 3 --out "$R"
+        for file in TokCom_stage86_t3_results.md TokCom_stage86_t3_results.svg TokCom_stage86_t3_pairs.csv TokCom_stage86_t3_explorer.html TokCom_stage86_t3_edits.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Compare CRC flags and actual token packet damage on all 400 TokCom frames
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        python -m unittest test_tokcom_mask_gap test_stage86_complete
+        R="$RUNNER_TEMP/mask-comparison"
+        python verify_tokcom_mask_gap.py --evidence ../../../evidence --out "$R"
+        cmp "$R/TokCom_mask_gap.md" "../../../reports/TokCom_mask_gap.md"
+        cmp "$R/TokCom_mask_gap.csv" "../../../reports/TokCom_mask_gap.csv"
+    - name: Rebuild TokCom follow-up results on 40 images (4 of 4 channel draws)
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage86t4"
+        mkdir -p "$R"
+        python verify_stage86_receipts.py --evidence ../../../evidence --trial 4
+        python verify_stage86_complete.py --evidence ../../../evidence
+        python verify_stage86_panel.py --evidence ../../../evidence --through-trial 4 --out "$R"
+        python explore_stage86.py --evidence ../../../evidence --through-trial 4 --out "$R"
+        python verify_stage86_csv.py --evidence ../../../evidence --through-trial 4 --reports "$R"
+        python report_stage86_edits.py --evidence ../../../evidence --through-trial 4 --out "$R"
+        for file in TokCom_stage86_t4_results.md TokCom_stage86_t4_results.svg TokCom_stage86_t4_pairs.csv TokCom_stage86_t4_explorer.html TokCom_stage86_t4_edits.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Check 1200 matched CRC controls and the offline mask schedule
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87-design"
+        mkdir -p "$R"
+        echo "a1e20579116eee01e3098843b195e9a3b0d9aa06e4834f6b9fd7c434f7848d3c  ../../../evidence/stage87_analysis_plan.json" | sha256sum -c -
+        python -m unittest test_stage87_design
+        python verify_stage87_design.py --evidence ../../../evidence --out "$R"
+        cmp "$R/TokCom_stage87_design.md" "../../../reports/TokCom_stage87_design.md"
+        cmp "$R/TokCom_stage87_design.csv" "../../../reports/TokCom_stage87_design.csv"
+    - name: Verify 60 offline TokCom pairs on 10 development images
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87_n1_i10"
+        mkdir -p "$R"
+        E="../../../evidence"
+        python -m unittest test_stage87_pairs test_stage87_analysis test_plot_stage87 test_stage87_direct test_score_stage87
+        mkdir -p "$R/subset"
+        cp "$E"/stage85_phy.json "$E"/stage85_scores.json "$E"/stage86_t1_{public_rows,score_rows}.json "$E"/stage87_{analysis_plan,plan,score_lock}.json "$E"/stage87_i10/stage87_t1_paired.json "$R/subset/"
+        E="$R/subset"
+        python verify_stage87_pairs.py --evidence "$E" --trial 1
+        python analyze_stage87.py --evidence "$E" --through 1 --out "$R"
+        python plot_stage87.py --evidence "$E" --through 1 --out "$R"
+        python report_stage87_direct.py --evidence "$E" --through 1 --out "$R"
+        for file in TokCom_stage87_n1_results.md TokCom_stage87_n1_results.svg TokCom_stage87_n1_pairs.csv TokCom_stage87_n1_direct.md; do
+          cmp "$R/$file" "../../../reports/stage87_i10/$file"
+        done
+    - name: Verify 180 offline TokCom pairs on 30 development images
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87_n1_i30"
+        mkdir -p "$R"
+        E="../../../evidence"
+        mkdir -p "$R/subset"
+        cp "$E"/stage85_phy.json "$E"/stage85_scores.json "$E"/stage86_t1_{public_rows,score_rows}.json "$E"/stage87_{analysis_plan,plan,score_lock}.json "$E"/stage87_i30/stage87_t1_paired.json "$R/subset/"
+        E="$R/subset"
+        python verify_stage87_pairs.py --evidence "$E" --trial 1
+        python analyze_stage87.py --evidence "$E" --through 1 --out "$R"
+        python plot_stage87.py --evidence "$E" --through 1 --out "$R"
+        python report_stage87_direct.py --evidence "$E" --through 1 --out "$R"
+        for file in TokCom_stage87_n1_results.md TokCom_stage87_n1_results.svg TokCom_stage87_n1_pairs.csv TokCom_stage87_n1_direct.md; do
+          cmp "$R/$file" "../../../reports/stage87_i30/$file"
+        done
+    - name: Check channel layout receipts and recompute the paired CSV independently
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87-layout"
+        mkdir -p "$R"
+        E="../../../evidence"
+        python -m unittest test_report_mask_layout test_mask_layout_crosscheck test_stage87_csv
+        python report_mask_layout.py --evidence "$E" --out "$R"
+        cmp "$R/TokCom_stage87_layout.md" ../../../reports/TokCom_stage87_layout.md
+        python crosscheck_mask_layout.py --evidence "$E" --rows "$E/stage87_layout_rows.json" --verify-public "$E/stage87_layout_crosscheck.json"
+        cp "$E"/stage85_scores.json "$E"/stage87_analysis_plan.json "$E"/stage87_i30/stage87_t1_paired.json "$R/"
+        python verify_stage87_csv.py --through 1 --evidence "$R" --reports ../../../reports/stage87_i30 --previous-csv ../../../reports/stage87_i10/TokCom_stage87_n1_pairs.csv
+    - name: Verify 240 offline TokCom pairs on 40 development images
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87_n1"
+        mkdir -p "$R"
+        E="../../../evidence"
+        python verify_stage87_pairs.py --evidence "$E" --trial 1
+        python analyze_stage87.py --evidence "$E" --through 1 --out "$R"
+        python plot_stage87.py --evidence "$E" --through 1 --out "$R"
+        python report_stage87_direct.py --evidence "$E" --through 1 --out "$R"
+        python verify_stage87_csv.py --reports "$R" --through 1 --evidence "$E" --previous-csv ../../../reports/stage87_i10/TokCom_stage87_n1_pairs.csv --previous-csv ../../../reports/stage87_i30/TokCom_stage87_n1_pairs.csv
+        for file in TokCom_stage87_n1_results.md TokCom_stage87_n1_results.svg TokCom_stage87_n1_pairs.csv TokCom_stage87_n1_direct.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Rebuild paired seed diagnostics for 80 frames
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/seed87n1"
+        python -m unittest test_stage87_seeds
+        python report_stage87_seeds.py --through 1 --reports ../../../reports --evidence ../../../evidence --out "$R"
+        for file in TokCom_stage87_n1_seeds.{md,csv}; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Verify 480 offline TokCom pairs on 40 development images
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87_n2"
+        mkdir -p "$R"
+        E="../../../evidence"
+        python verify_stage87_pairs.py --evidence "$E" --trial 1
+        python verify_stage87_pairs.py --evidence "$E" --trial 2
+        python analyze_stage87.py --evidence "$E" --through 2 --out "$R"
+        python plot_stage87.py --evidence "$E" --through 2 --out "$R"
+        python report_stage87_direct.py --evidence "$E" --through 2 --out "$R"
+        python verify_stage87_csv.py --reports "$R" --through 2 --evidence "$E" --previous-csv ../../../reports/stage87_i10/TokCom_stage87_n1_pairs.csv --previous-csv ../../../reports/stage87_i30/TokCom_stage87_n1_pairs.csv --previous-csv ../../../reports/TokCom_stage87_n1_pairs.csv
+        for file in TokCom_stage87_n2_results.md TokCom_stage87_n2_results.svg TokCom_stage87_n2_pairs.csv TokCom_stage87_n2_direct.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Rebuild paired seed diagnostics for 160 frames
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/seed87n2"
+        python report_stage87_seeds.py --through 2 --reports ../../../reports --evidence ../../../evidence --out "$R"
+        for file in TokCom_stage87_n2_seeds.{md,csv}; do
+          cmp "$R/$file" "../../../reports/$file"
+        done

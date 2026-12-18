@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1438" viewBox="0 0 1600 1438" role="img" aria-labelledby="title desc">
+<title id="title">TokCom 阶段 87 的离线掩码对照</title><desc id="desc">主指标为真值掩码减 CRC 的 LPIPS 差。下方比较令牌错误率与掩码内误改。</desc>
+<rect x="0.00" y="0" width="1600.00" height="1438" rx="0" fill="#FFFFFF"/>
+<rect x="0.00" y="0" width="1600.00" height="192" rx="0" fill="#142E40"/>
+<rect x="64.00" y="36" width="7.00" height="22" rx="0" fill="#56D3B9"/>
+<text x="86" y="55" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#A3E9D9">TokCom   /   阶段 87     ·     错包定位对照</text>
+<text x="1536" y="55" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#D9E8F0">追加试次中期结果</text>
+<text x="64" y="118" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="44" font-weight="700" text-anchor="start" fill="#FFFFFF">接收端 CRC 与离线真值掩码的配对比较</text>
+<text x="64" y="164" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#E0EEF6">40 张开发图，10 类各 4 张     /     每图在 6 dB 和 8 dB 各追加接收 1 次     /     每帧 3 个模型种子     /     80 个接收帧，240 组配对</text>
+<text x="64" y="251" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#006E67">01</text>
+<text x="112" y="251" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142E40">更换掩码后的变化</text>
+<text x="1536" y="250" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#466171">圆点为按图平均的配对差，横线为逐项 95% 置信区间。</text>
+<rect x="64.00" y="279" width="1472.00" height="49" rx="0" fill="#EEF3F5"/>
+<text x="82" y="311" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#466171">指标</text>
+<text x="292" y="311" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="start" fill="#466171">信噪比</text>
+<text x="634" y="311" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#466171">离线真值 − CRC</text>
+<text x="1042" y="311" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#466171">平均差</text>
+<text x="1226" y="311" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#466171">95% 区间</text>
+<text x="1512" y="311" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#466171">改善图数</text>
+<rect x="64.00" y="328" width="1472.00" height="148" rx="0" fill="#F2FAF8"/>
+<text x="82" y="391" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142E40">LPIPS</text>
+<text x="82" y="428" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="19" font-weight="500" text-anchor="start" fill="#006E67">主指标 · 越低越好</text>
+<line x1="404.00" y1="341" x2="404.00" y2="432" stroke="#D4DFE3" stroke-width="1"/>
+<text x="404" y="458" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">−0.1</text>
+<line x1="634.00" y1="341" x2="634.00" y2="432" stroke="#8BA2AE" stroke-width="2"/>
+<text x="634" y="458" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">0</text>
+<line x1="864.00" y1="341" x2="864.00" y2="432" stroke="#D4DFE3" stroke-width="1"/>
+<text x="864" y="458" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">+0.1</text>
+<text x="292" y="371" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#006E67">6 dB</text>
+<line x1="404.00" y1="364" x2="864.00" y2="364" stroke="#D4DFE3" stroke-width="1"/>
+<line x1="448.32" y1="364" x2="503.13" y2="364" stroke="#006E67" stroke-width="5"/>
+<line x1="448.32" y1="355" x2="448.32" y2="373" stroke="#006E67" stroke-width="3"/>
+<line x1="503.13" y1="355" x2="503.13" y2="373" stroke="#006E67" stroke-width="3"/>
+<circle cx="476.28" cy="364" r="8" fill="#006E67"/>
+<text x="1042" y="372" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="end" fill="#006E67">−0.06857</text>
+<text x="1226" y="371" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142E40">[−0.08073, −0.05690]</text>
+<text x="1512" y="372" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">39/40</text>
+<text x="292" y="417" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#3853AC">8 dB</text>
+<line x1="404.00" y1="410" x2="864.00" y2="410" stroke="#D4DFE3" stroke-width="1"/>
+<line x1="569.99" y1="410" x2="586.59" y2="410" stroke="#3853AC" stroke-width="5"/>
+<circle cx="578.10" cy="410" r="8" fill="#3853AC"/>
+<text x="1042" y="418" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="end" fill="#3853AC">−0.02430</text>
+<text x="1226" y="417" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142E40">[−0.02783, −0.02061]</text>
+<text x="1512" y="418" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">40/40</text>
+<line x1="64.00" y1="476" x2="1536.00" y2="476" stroke="#D4DFE3" stroke-width="1"/>
+<text x="82" y="539" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142E40">CLIP</text>
+<text x="82" y="576" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="19" font-weight="500" text-anchor="start" fill="#466171">越高越好</text>
+<line x1="404.00" y1="489" x2="404.00" y2="580" stroke="#D4DFE3" stroke-width="1"/>
+<text x="404" y="606" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">−0.1</text>
+<line x1="634.00" y1="489" x2="634.00" y2="580" stroke="#8BA2AE" stroke-width="2"/>
+<text x="634" y="606" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">0</text>
+<line x1="864.00" y1="489" x2="864.00" y2="580" stroke="#D4DFE3" stroke-width="1"/>
+<text x="864" y="606" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">+0.1</text>
+<text x="292" y="519" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#006E67">6 dB</text>
+<line x1="404.00" y1="512" x2="864.00" y2="512" stroke="#D4DFE3" stroke-width="1"/>
+<line x1="692.02" y1="512" x2="748.85" y2="512" stroke="#006E67" stroke-width="5"/>
+<line x1="692.02" y1="503" x2="692.02" y2="521" stroke="#006E67" stroke-width="3"/>
+<line x1="748.85" y1="503" x2="748.85" y2="521" stroke="#006E67" stroke-width="3"/>
+<circle cx="720.40" cy="512" r="8" fill="#006E67"/>
+<text x="1042" y="520" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="end" fill="#006E67">+0.03757</text>
+<text x="1226" y="519" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142E40">[+0.02522, +0.04993]</text>
+<text x="1512" y="520" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">33/40</text>
+<text x="292" y="565" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#3853AC">8 dB</text>
+<line x1="404.00" y1="558" x2="864.00" y2="558" stroke="#D4DFE3" stroke-width="1"/>
+<line x1="646.83" y1="558" x2="673.64" y2="558" stroke="#3853AC" stroke-width="5"/>
+<line x1="646.83" y1="549" x2="646.83" y2="567" stroke="#3853AC" stroke-width="3"/>
+<line x1="673.64" y1="549" x2="673.64" y2="567" stroke="#3853AC" stroke-width="3"/>
+<circle cx="659.95" cy="558" r="8" fill="#3853AC"/>
+<text x="1042" y="566" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="end" fill="#3853AC">+0.01128</text>
+<text x="1226" y="565" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142E40">[+0.00558, +0.01723]</text>
+<text x="1512" y="566" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">26/40</text>
+<line x1="64.00" y1="624" x2="1536.00" y2="624" stroke="#D4DFE3" stroke-width="1"/>
+<text x="82" y="687" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#142E40">残余 TER</text>
+<text x="82" y="724" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="19" font-weight="500" text-anchor="start" fill="#466171">百分点 · 越低越好</text>
+<line x1="404.00" y1="637" x2="404.00" y2="728" stroke="#D4DFE3" stroke-width="1"/>
+<text x="404" y="754" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">−20</text>
+<line x1="634.00" y1="637" x2="634.00" y2="728" stroke="#8BA2AE" stroke-width="2"/>
+<text x="634" y="754" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">0</text>
+<line x1="864.00" y1="637" x2="864.00" y2="728" stroke="#D4DFE3" stroke-width="1"/>
+<text x="864" y="754" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#466171">+20</text>
+<text x="292" y="667" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#006E67">6 dB</text>
+<line x1="404.00" y1="660" x2="864.00" y2="660" stroke="#D4DFE3" stroke-width="1"/>
+<line x1="435.37" y1="660" x2="466.44" y2="660" stroke="#006E67" stroke-width="5"/>
+<line x1="435.37" y1="651" x2="435.37" y2="669" stroke="#006E67" stroke-width="3"/>
+<line x1="466.44" y1="651" x2="466.44" y2="669" stroke="#006E67" stroke-width="3"/>
+<circle cx="450.64" cy="660" r="8" fill="#006E67"/>
+<text x="1042" y="668" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="end" fill="#006E67">−15.944</text>
+<text x="1226" y="667" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142E40">[−17.272, −14.570]</text>
+<text x="1512" y="668" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">40/40</text>
+<text x="292" y="713" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#3853AC">8 dB</text>
+<line x1="404.00" y1="706" x2="864.00" y2="706" stroke="#D4DFE3" stroke-width="1"/>
+<line x1="501.71" y1="706" x2="522.71" y2="706" stroke="#3853AC" stroke-width="5"/>
+<line x1="501.71" y1="697" x2="501.71" y2="715" stroke="#3853AC" stroke-width="3"/>
+<line x1="522.71" y1="697" x2="522.71" y2="715" stroke="#3853AC" stroke-width="3"/>
+<circle cx="512.37" cy="706" r="8" fill="#3853AC"/>
+<text x="1042" y="714" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="end" fill="#3853AC">−10.576</text>
+<text x="1226" y="713" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#142E40">[−11.504, −9.678]</text>
+<text x="1512" y="714" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">40/40</text>
+<line x1="64.00" y1="772" x2="1536.00" y2="772" stroke="#D4DFE3" stroke-width="1"/>
+<text x="64" y="810" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#466171">各指标单独定标。LPIPS 与残余 TER 的负差值表示改善，CLIP 的正差值表示改善。改善图数按每张图的平均差值计算。</text>
+<line x1="788.00" y1="856" x2="788.00" y2="1280" stroke="#D4DFE3" stroke-width="1"/>
+<text x="64" y="881" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#006E67">02</text>
+<text x="112" y="881" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142E40">三种解码方式的残余 TER</text>
+<text x="64" y="921" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#466171">每张图的 256 个位置中，与发送令牌不同的比例</text>
+<text x="64" y="1027" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#006E67">6 dB</text>
+<text x="168" y="983" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">直接解码</text>
+<rect x="284.00" y="967" width="326.00" height="18" rx="0" fill="#E7EEF1"/>
+<rect x="284.00" y="967" width="86.71" height="18" rx="0" fill="#758993"/>
+<text x="748" y="984" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">14.629%</text>
+<text x="168" y="1026" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">CRC</text>
+<rect x="284.00" y="1010" width="326.00" height="18" rx="0" fill="#E7EEF1"/>
+<rect x="284.00" y="1010" width="308.36" height="18" rx="0" fill="#006E67"/>
+<text x="748" y="1027" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">52.025%</text>
+<text x="168" y="1069" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">离线真值</text>
+<rect x="284.00" y="1053" width="326.00" height="18" rx="0" fill="#E7EEF1"/>
+<rect x="284.00" y="1053" width="213.86" height="18" rx="0" fill="#006E67"/>
+<text x="748" y="1070" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">36.081%</text>
+<line x1="64.00" y1="1098" x2="748.00" y2="1098" stroke="#D4DFE3" stroke-width="1"/>
+<text x="64" y="1185" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#3853AC">8 dB</text>
+<text x="168" y="1141" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">直接解码</text>
+<rect x="284.00" y="1125" width="326.00" height="18" rx="0" fill="#E7EEF1"/>
+<rect x="284.00" y="1125" width="10.36" height="18" rx="0" fill="#758993"/>
+<text x="748" y="1142" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">1.748%</text>
+<text x="168" y="1184" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">CRC</text>
+<rect x="284.00" y="1168" width="326.00" height="18" rx="0" fill="#E7EEF1"/>
+<rect x="284.00" y="1168" width="95.04" height="18" rx="0" fill="#3853AC"/>
+<text x="748" y="1185" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">16.035%</text>
+<text x="168" y="1227" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">离线真值</text>
+<rect x="284.00" y="1211" width="326.00" height="18" rx="0" fill="#E7EEF1"/>
+<rect x="284.00" y="1211" width="32.36" height="18" rx="0" fill="#3853AC"/>
+<text x="748" y="1228" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">5.459%</text>
+<text x="64" y="1278" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#466171">两档共用 0 至 55% 的刻度，计入所有漏检错误。</text>
+<text x="828" y="881" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#006E67">03</text>
+<text x="876" y="881" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#142E40">修正与误改</text>
+<text x="828" y="921" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#466171">前三项为每份模型输出的平均令牌数</text>
+<text x="1062" y="971" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#466171">掩码选中</text>
+<text x="1180" y="971" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#466171">修正</text>
+<text x="1298" y="971" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#466171">误改</text>
+<text x="1536" y="971" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="600" text-anchor="end" fill="#466171">误改率</text>
+<line x1="828.00" y1="988" x2="1536.00" y2="988" stroke="#D4DFE3" stroke-width="1"/>
+<text x="828" y="1030" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#006E67">6 dB</text>
+<text x="903" y="1030" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">CRC</text>
+<text x="1062" y="1030" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">142.50</text>
+<text x="1180" y="1030" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">2.39</text>
+<text x="1298" y="1030" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">98.12</text>
+<text x="1536" y="1030" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">93.41%</text>
+<text x="828" y="1076" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#006E67">6 dB</text>
+<text x="903" y="1076" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">真值</text>
+<text x="1062" y="1076" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">101.00</text>
+<text x="1180" y="1076" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">3.33</text>
+<text x="1298" y="1076" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">58.25</text>
+<text x="1536" y="1076" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">91.66%</text>
+<line x1="828.00" y1="1100" x2="1536.00" y2="1100" stroke="#D4DFE3" stroke-width="1"/>
+<text x="828" y="1145" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#3853AC">8 dB</text>
+<text x="903" y="1145" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">CRC</text>
+<text x="1062" y="1145" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">46.00</text>
+<text x="1180" y="1145" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">0.47</text>
+<text x="1298" y="1145" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">37.04</text>
+<text x="1536" y="1145" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">89.20%</text>
+<text x="828" y="1191" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#3853AC">8 dB</text>
+<text x="903" y="1191" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#142E40">真值</text>
+<text x="1062" y="1191" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">15.80</text>
+<text x="1180" y="1191" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">0.56</text>
+<text x="1298" y="1191" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="21" font-weight="500" text-anchor="end" fill="#142E40">10.06</text>
+<text x="1536" y="1191" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="end" fill="#142E40">88.82%</text>
+<text x="828" y="1241" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#466171">修正为错变对，误改为对变错。</text>
+<text x="828" y="1278" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#466171">误改率 = 误改总数 ÷ 掩码内原本正确的位置总数。</text>
+<line x1="64.00" y1="1315" x2="1536.00" y2="1315" stroke="#142E40" stroke-width="2"/>
+<text x="64" y="1360" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#466171">两组固定接收帧、真实类别与模型种子，仅更换整包掩码。真值掩码需要发送端参考，仅用于离线诊断。</text>
+<text x="64" y="1397" font-family="Segoe UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#466171">图内平均种子与试次后，按类别分层、按图配对重采样 20,000 次。区间未校正多重比较或中期查看。</text>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-11-29T11:39:01.509526+00:00",
+  "source_sha256": "ee461b137ea2cbb96e9a7a1018dfca01cd4e82ee12b8921acd5529b0fefbe15b",
+  "seed": 680029,
+  "cases": 1000,
+  "lengths": [
+    16,
+    32,
+    63,
+    128,
+    257,
+    512,
+    768,
+    1024
+  ],
+  "cdf": [
+    [
+      0,
+      10000,
+      35000,
+      65536
+    ],
+    [
+      0,
+      100,
+      65500,
+      65536
+    ]
+  ],
+  "cdf_sizes": [
+    4,
+    4
+  ],
+  "offsets": [
+    -2,
+    5
+  ],
+  "symbol_values": [
+    -100000,
+    -20,
+    -1,
+    0,
+    1,
+    2,
+    5,
+    20,
+    1000,
+    100000
+  ],
+  "truncation": "Remove one final 32-bit word, then request the original full symbol sequence through both bounded APIs. Every truncation must be rejected; original backend is never called on malformed inputs.",
+  "acceptance": "Every complete input has identical encoder bytes and exact original/bounded decoded symbols through bulk and interleaved streaming APIs.",
+  "no_model_inference": true,
+  "no_training": true,
+  "does_not_replace_110_clean_image_gate": true
+}

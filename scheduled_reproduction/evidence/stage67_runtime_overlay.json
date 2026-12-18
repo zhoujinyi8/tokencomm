@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-11-28T17:34:08.504280+00:00",
+  "base_plan_sha256": "20ace1687f40bd66836ffa562ec0f5a802c685cfcf99c51f49468e9d88c35699",
+  "original_worker_sha256": "7ab2c8bc8cfeab8544c5777dd75e53350c42668b5eed80fb19ee7df5a5dd3005",
+  "worker_sha256": "86c692eb6abbf1617832d47cb95d1b4b1fe1927ec2652b946f09d01e7f40d59c",
+  "bootstrap_sha256": "8ac553bee6ea56c605a5dd149dd5f07c72261ea25cbced26409e68cb249c7b7a",
+  "setup_timeout_seconds": 300,
+  "decoder_timeout_seconds": 60,
+  "concurrent_children": 1,
+  "reason": "Original combined 60-second limit expired before verified setup in two children. Preserve both attempts, separate startup from native decoding, and serialize model loading. Scientific inputs, decoder, geometry, thread count and quality/erasure gates remain unchanged.",
+  "failed_attempt_receipt_sha256": {
+    "case101.attempt1.json": "edca07f6150431bcf40b5041d5700ba0fbfc70569dcc7d5d6d44d874817505f5",
+    "case113.attempt1.json": "b941093ef903ce2f930d57eb507773d8d2f2470b7611a8d509971dd0a7d12c62"
+  }
+}

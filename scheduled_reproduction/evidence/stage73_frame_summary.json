@@ -1,0 +1,2011 @@
+{
+  "stage": 73,
+  "plan_sha256": "7793e6525700eb7322803145bb04be429ed53569bd82057312f28dc3675972a4",
+  "cases_sha256": "dcc93e34f5aa685122ea5878a7bd852750c35667dfffd0791a76b10b02818ed5",
+  "pooled": {
+    "1": {
+      "packet": {
+        "frames": 300,
+        "exact": 0,
+        "wrong": 0,
+        "erased": 300,
+        "corrected_exact": 0,
+        "mean_data_qam": 1783.6,
+        "mean_data_feedback_events": 68.6,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 1783.6
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 8,
+        "wrong": 0,
+        "erased": 292,
+        "corrected_exact": 0,
+        "mean_data_qam": 1783.6,
+        "mean_data_feedback_events": 68.6,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 1809.6
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 8,
+        "wrong": 0,
+        "erased": 292,
+        "corrected_exact": 0,
+        "mean_data_qam": 1783.6,
+        "mean_data_feedback_events": 68.6,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 1809.6
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 43,
+        "wrong": 0,
+        "erased": 257,
+        "corrected_exact": 35,
+        "mean_data_qam": 1783.6,
+        "mean_data_feedback_events": 68.6,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 1913.6
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 43,
+        "wrong": 0,
+        "erased": 257,
+        "corrected_exact": 35,
+        "mean_data_qam": 1783.6,
+        "mean_data_feedback_events": 68.6,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 1913.6
+      }
+    },
+    "2": {
+      "packet": {
+        "frames": 300,
+        "exact": 28,
+        "wrong": 0,
+        "erased": 272,
+        "corrected_exact": 0,
+        "mean_data_qam": 2391.653333333333,
+        "mean_data_feedback_events": 91.98666666666666,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2391.653333333333
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 67,
+        "wrong": 0,
+        "erased": 233,
+        "corrected_exact": 0,
+        "mean_data_qam": 2391.653333333333,
+        "mean_data_feedback_events": 91.98666666666666,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2417.653333333333
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 67,
+        "wrong": 0,
+        "erased": 233,
+        "corrected_exact": 0,
+        "mean_data_qam": 2388.4466666666667,
+        "mean_data_feedback_events": 91.86333333333333,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2414.4466666666667
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 123,
+        "wrong": 0,
+        "erased": 177,
+        "corrected_exact": 56,
+        "mean_data_qam": 2391.653333333333,
+        "mean_data_feedback_events": 91.98666666666666,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2521.653333333333
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 123,
+        "wrong": 0,
+        "erased": 177,
+        "corrected_exact": 86,
+        "mean_data_qam": 2368.6,
+        "mean_data_feedback_events": 91.1,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2498.6
+      }
+    },
+    "3": {
+      "packet": {
+        "frames": 300,
+        "exact": 92,
+        "wrong": 0,
+        "erased": 208,
+        "corrected_exact": 0,
+        "mean_data_qam": 2654.7733333333335,
+        "mean_data_feedback_events": 102.10666666666667,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2654.7733333333335
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 113,
+        "wrong": 0,
+        "erased": 187,
+        "corrected_exact": 0,
+        "mean_data_qam": 2654.7733333333335,
+        "mean_data_feedback_events": 102.10666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2680.7733333333335
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 116,
+        "wrong": 0,
+        "erased": 184,
+        "corrected_exact": 0,
+        "mean_data_qam": 2645.326666666667,
+        "mean_data_feedback_events": 101.74333333333334,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2671.326666666667
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 181,
+        "wrong": 0,
+        "erased": 119,
+        "corrected_exact": 68,
+        "mean_data_qam": 2654.7733333333335,
+        "mean_data_feedback_events": 102.10666666666667,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2784.7733333333335
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 181,
+        "wrong": 0,
+        "erased": 119,
+        "corrected_exact": 132,
+        "mean_data_qam": 2611.0066666666667,
+        "mean_data_feedback_events": 100.42333333333333,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2741.0066666666667
+      }
+    },
+    "4": {
+      "packet": {
+        "frames": 300,
+        "exact": 140,
+        "wrong": 0,
+        "erased": 160,
+        "corrected_exact": 0,
+        "mean_data_qam": 2784.2533333333336,
+        "mean_data_feedback_events": 107.08666666666667,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2784.2533333333336
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 153,
+        "wrong": 0,
+        "erased": 147,
+        "corrected_exact": 0,
+        "mean_data_qam": 2784.2533333333336,
+        "mean_data_feedback_events": 107.08666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2810.2533333333336
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 157,
+        "wrong": 0,
+        "erased": 143,
+        "corrected_exact": 0,
+        "mean_data_qam": 2772.38,
+        "mean_data_feedback_events": 106.63,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2798.38
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 223,
+        "wrong": 0,
+        "erased": 77,
+        "corrected_exact": 70,
+        "mean_data_qam": 2784.2533333333336,
+        "mean_data_feedback_events": 107.08666666666667,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2914.2533333333336
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 223,
+        "wrong": 0,
+        "erased": 77,
+        "corrected_exact": 168,
+        "mean_data_qam": 2723.5,
+        "mean_data_feedback_events": 104.75,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2853.5
+      }
+    },
+    "6": {
+      "packet": {
+        "frames": 300,
+        "exact": 205,
+        "wrong": 0,
+        "erased": 95,
+        "corrected_exact": 0,
+        "mean_data_qam": 2892.326666666667,
+        "mean_data_feedback_events": 111.24333333333334,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2892.326666666667
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 217,
+        "wrong": 0,
+        "erased": 83,
+        "corrected_exact": 0,
+        "mean_data_qam": 2892.326666666667,
+        "mean_data_feedback_events": 111.24333333333334,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2918.326666666667
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 218,
+        "wrong": 0,
+        "erased": 82,
+        "corrected_exact": 0,
+        "mean_data_qam": 2877.68,
+        "mean_data_feedback_events": 110.68,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2903.68
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 273,
+        "wrong": 0,
+        "erased": 27,
+        "corrected_exact": 56,
+        "mean_data_qam": 2892.326666666667,
+        "mean_data_feedback_events": 111.24333333333334,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 3022.326666666667
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 276,
+        "wrong": 0,
+        "erased": 24,
+        "corrected_exact": 215,
+        "mean_data_qam": 2805.4866666666667,
+        "mean_data_feedback_events": 107.90333333333334,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2935.4866666666667
+      }
+    },
+    "8": {
+      "packet": {
+        "frames": 300,
+        "exact": 240,
+        "wrong": 0,
+        "erased": 60,
+        "corrected_exact": 0,
+        "mean_data_qam": 2930.98,
+        "mean_data_feedback_events": 112.73,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2930.98
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 250,
+        "wrong": 0,
+        "erased": 50,
+        "corrected_exact": 0,
+        "mean_data_qam": 2930.98,
+        "mean_data_feedback_events": 112.73,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2956.98
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 255,
+        "wrong": 0,
+        "erased": 45,
+        "corrected_exact": 0,
+        "mean_data_qam": 2913.9933333333333,
+        "mean_data_feedback_events": 112.07666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2939.9933333333333
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 290,
+        "wrong": 0,
+        "erased": 10,
+        "corrected_exact": 40,
+        "mean_data_qam": 2930.98,
+        "mean_data_feedback_events": 112.73,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 3060.98
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 292,
+        "wrong": 0,
+        "erased": 8,
+        "corrected_exact": 229,
+        "mean_data_qam": 2821.0,
+        "mean_data_feedback_events": 108.5,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2951.0
+      }
+    },
+    "12": {
+      "packet": {
+        "frames": 300,
+        "exact": 275,
+        "wrong": 0,
+        "erased": 25,
+        "corrected_exact": 0,
+        "mean_data_qam": 2955.68,
+        "mean_data_feedback_events": 113.68,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2955.68
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 281,
+        "wrong": 0,
+        "erased": 19,
+        "corrected_exact": 0,
+        "mean_data_qam": 2955.68,
+        "mean_data_feedback_events": 113.68,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2981.68
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 287,
+        "wrong": 0,
+        "erased": 13,
+        "corrected_exact": 0,
+        "mean_data_qam": 2933.7533333333336,
+        "mean_data_feedback_events": 112.83666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2959.7533333333336
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 299,
+        "wrong": 0,
+        "erased": 1,
+        "corrected_exact": 18,
+        "mean_data_qam": 2955.68,
+        "mean_data_feedback_events": 113.68,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 3085.68
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 300,
+        "wrong": 0,
+        "erased": 0,
+        "corrected_exact": 237,
+        "mean_data_qam": 2826.286666666667,
+        "mean_data_feedback_events": 108.70333333333333,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2956.286666666667
+      }
+    },
+    "16": {
+      "packet": {
+        "frames": 300,
+        "exact": 292,
+        "wrong": 1,
+        "erased": 7,
+        "corrected_exact": 0,
+        "mean_data_qam": 2962.3533333333335,
+        "mean_data_feedback_events": 113.93666666666667,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2962.3533333333335
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 293,
+        "wrong": 0,
+        "erased": 7,
+        "corrected_exact": 0,
+        "mean_data_qam": 2962.3533333333335,
+        "mean_data_feedback_events": 113.93666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2988.3533333333335
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 296,
+        "wrong": 0,
+        "erased": 4,
+        "corrected_exact": 0,
+        "mean_data_qam": 2937.5666666666666,
+        "mean_data_feedback_events": 112.98333333333333,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2963.5666666666666
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 300,
+        "wrong": 0,
+        "erased": 0,
+        "corrected_exact": 7,
+        "mean_data_qam": 2962.3533333333335,
+        "mean_data_feedback_events": 113.93666666666667,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 3092.3533333333335
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 300,
+        "wrong": 0,
+        "erased": 0,
+        "corrected_exact": 237,
+        "mean_data_qam": 2826.286666666667,
+        "mean_data_feedback_events": 108.70333333333333,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2956.286666666667
+      }
+    },
+    "24": {
+      "packet": {
+        "frames": 300,
+        "exact": 299,
+        "wrong": 1,
+        "erased": 0,
+        "corrected_exact": 0,
+        "mean_data_qam": 2964.4333333333334,
+        "mean_data_feedback_events": 114.01666666666667,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2964.4333333333334
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 299,
+        "wrong": 0,
+        "erased": 1,
+        "corrected_exact": 0,
+        "mean_data_qam": 2964.4333333333334,
+        "mean_data_feedback_events": 114.01666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2990.4333333333334
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 299,
+        "wrong": 0,
+        "erased": 1,
+        "corrected_exact": 0,
+        "mean_data_qam": 2938.4333333333334,
+        "mean_data_feedback_events": 113.01666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2964.4333333333334
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 300,
+        "wrong": 0,
+        "erased": 0,
+        "corrected_exact": 1,
+        "mean_data_qam": 2964.4333333333334,
+        "mean_data_feedback_events": 114.01666666666667,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 3094.4333333333334
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 300,
+        "wrong": 0,
+        "erased": 0,
+        "corrected_exact": 237,
+        "mean_data_qam": 2826.286666666667,
+        "mean_data_feedback_events": 108.70333333333333,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2956.286666666667
+      }
+    },
+    "32": {
+      "packet": {
+        "frames": 300,
+        "exact": 299,
+        "wrong": 1,
+        "erased": 0,
+        "corrected_exact": 0,
+        "mean_data_qam": 2964.4333333333334,
+        "mean_data_feedback_events": 114.01666666666667,
+        "extra_control_bits": 0,
+        "optimistic_mean_qam_with_metadata": 2964.4333333333334
+      },
+      "crc32": {
+        "frames": 300,
+        "exact": 299,
+        "wrong": 0,
+        "erased": 1,
+        "corrected_exact": 0,
+        "mean_data_qam": 2964.4333333333334,
+        "mean_data_feedback_events": 114.01666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2990.4333333333334
+      },
+      "crc32_early": {
+        "frames": 300,
+        "exact": 299,
+        "wrong": 0,
+        "erased": 1,
+        "corrected_exact": 0,
+        "mean_data_qam": 2938.4333333333334,
+        "mean_data_feedback_events": 113.01666666666667,
+        "extra_control_bits": 32,
+        "optimistic_mean_qam_with_metadata": 2964.4333333333334
+      },
+      "ecc": {
+        "frames": 300,
+        "exact": 300,
+        "wrong": 0,
+        "erased": 0,
+        "corrected_exact": 1,
+        "mean_data_qam": 2964.4333333333334,
+        "mean_data_feedback_events": 114.01666666666667,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 3094.4333333333334
+      },
+      "ecc_early": {
+        "frames": 300,
+        "exact": 300,
+        "wrong": 0,
+        "erased": 0,
+        "corrected_exact": 237,
+        "mean_data_qam": 2826.286666666667,
+        "mean_data_feedback_events": 108.70333333333333,
+        "extra_control_bits": 192,
+        "optimistic_mean_qam_with_metadata": 2956.286666666667
+      }
+    }
+  },
+  "per_snr": {
+    "6.0": {
+      "1": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1783.6
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        }
+      },
+      "4": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 3926.52,
+          "mean_data_feedback_events": 151.02,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 3926.52
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 3926.52,
+          "mean_data_feedback_events": 151.02,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3952.52
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 3926.52,
+          "mean_data_feedback_events": 151.02,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3952.52
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 2,
+          "wrong": 0,
+          "erased": 48,
+          "corrected_exact": 2,
+          "mean_data_qam": 3926.52,
+          "mean_data_feedback_events": 151.02,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 4056.52
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 2,
+          "wrong": 0,
+          "erased": 48,
+          "corrected_exact": 2,
+          "mean_data_qam": 3926.52,
+          "mean_data_feedback_events": 151.02,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 4056.52
+        }
+      },
+      "8": {
+        "packet": {
+          "frames": 50,
+          "exact": 10,
+          "wrong": 0,
+          "erased": 40,
+          "corrected_exact": 0,
+          "mean_data_qam": 4507.88,
+          "mean_data_feedback_events": 173.38,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 4507.88
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 16,
+          "wrong": 0,
+          "erased": 34,
+          "corrected_exact": 0,
+          "mean_data_qam": 4507.88,
+          "mean_data_feedback_events": 173.38,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 4533.88
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 16,
+          "wrong": 0,
+          "erased": 34,
+          "corrected_exact": 0,
+          "mean_data_qam": 4507.36,
+          "mean_data_feedback_events": 173.36,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 4533.36
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 40,
+          "wrong": 0,
+          "erased": 10,
+          "corrected_exact": 24,
+          "mean_data_qam": 4507.88,
+          "mean_data_feedback_events": 173.38,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 4637.88
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 42,
+          "wrong": 0,
+          "erased": 8,
+          "corrected_exact": 39,
+          "mean_data_qam": 4409.08,
+          "mean_data_feedback_events": 169.58,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 4539.08
+        }
+      },
+      "32": {
+        "packet": {
+          "frames": 50,
+          "exact": 49,
+          "wrong": 1,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 4668.56,
+          "mean_data_feedback_events": 179.56,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 4668.56
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 49,
+          "wrong": 0,
+          "erased": 1,
+          "corrected_exact": 0,
+          "mean_data_qam": 4668.56,
+          "mean_data_feedback_events": 179.56,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 4694.56
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 49,
+          "wrong": 0,
+          "erased": 1,
+          "corrected_exact": 0,
+          "mean_data_qam": 4636.32,
+          "mean_data_feedback_events": 178.32,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 4662.32
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 1,
+          "mean_data_qam": 4668.56,
+          "mean_data_feedback_events": 179.56,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 4798.56
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 47,
+          "mean_data_qam": 4440.8,
+          "mean_data_feedback_events": 170.8,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 4570.8
+        }
+      }
+    },
+    "6.5": {
+      "1": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1783.6
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        }
+      },
+      "4": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 3282.76,
+          "mean_data_feedback_events": 126.26,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 3282.76
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 3,
+          "wrong": 0,
+          "erased": 47,
+          "corrected_exact": 0,
+          "mean_data_qam": 3282.76,
+          "mean_data_feedback_events": 126.26,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3308.76
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 3,
+          "wrong": 0,
+          "erased": 47,
+          "corrected_exact": 0,
+          "mean_data_qam": 3282.76,
+          "mean_data_feedback_events": 126.26,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3308.76
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 23,
+          "wrong": 0,
+          "erased": 27,
+          "corrected_exact": 20,
+          "mean_data_qam": 3282.76,
+          "mean_data_feedback_events": 126.26,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3412.76
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 23,
+          "wrong": 0,
+          "erased": 27,
+          "corrected_exact": 22,
+          "mean_data_qam": 3274.96,
+          "mean_data_feedback_events": 125.96,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3404.96
+        }
+      },
+      "8": {
+        "packet": {
+          "frames": 50,
+          "exact": 32,
+          "wrong": 0,
+          "erased": 18,
+          "corrected_exact": 0,
+          "mean_data_qam": 3501.16,
+          "mean_data_feedback_events": 134.66,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 3501.16
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 36,
+          "wrong": 0,
+          "erased": 14,
+          "corrected_exact": 0,
+          "mean_data_qam": 3501.16,
+          "mean_data_feedback_events": 134.66,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3527.16
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 40,
+          "wrong": 0,
+          "erased": 10,
+          "corrected_exact": 0,
+          "mean_data_qam": 3489.2,
+          "mean_data_feedback_events": 134.2,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3515.2
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 14,
+          "mean_data_qam": 3501.16,
+          "mean_data_feedback_events": 134.66,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3631.16
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 45,
+          "mean_data_qam": 3372.72,
+          "mean_data_feedback_events": 129.72,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3502.72
+        }
+      },
+      "32": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 3537.04,
+          "mean_data_feedback_events": 136.04,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 3537.04
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 3537.04,
+          "mean_data_feedback_events": 136.04,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3563.04
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 3506.36,
+          "mean_data_feedback_events": 134.86,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 3532.36
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 3537.04,
+          "mean_data_feedback_events": 136.04,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3667.04
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 45,
+          "mean_data_qam": 3372.72,
+          "mean_data_feedback_events": 129.72,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3502.72
+        }
+      }
+    },
+    "7.0": {
+      "1": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1783.6
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        }
+      },
+      "4": {
+        "packet": {
+          "frames": 50,
+          "exact": 12,
+          "wrong": 0,
+          "erased": 38,
+          "corrected_exact": 0,
+          "mean_data_qam": 2827.76,
+          "mean_data_feedback_events": 108.76,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2827.76
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 16,
+          "wrong": 0,
+          "erased": 34,
+          "corrected_exact": 0,
+          "mean_data_qam": 2827.76,
+          "mean_data_feedback_events": 108.76,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2853.76
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 16,
+          "wrong": 0,
+          "erased": 34,
+          "corrected_exact": 0,
+          "mean_data_qam": 2826.72,
+          "mean_data_feedback_events": 108.72,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2852.72
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 48,
+          "wrong": 0,
+          "erased": 2,
+          "corrected_exact": 32,
+          "mean_data_qam": 2827.76,
+          "mean_data_feedback_events": 108.76,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2957.76
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 48,
+          "wrong": 0,
+          "erased": 2,
+          "corrected_exact": 41,
+          "mean_data_qam": 2775.76,
+          "mean_data_feedback_events": 106.76,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2905.76
+        }
+      },
+      "8": {
+        "packet": {
+          "frames": 50,
+          "exact": 48,
+          "wrong": 0,
+          "erased": 2,
+          "corrected_exact": 0,
+          "mean_data_qam": 2891.72,
+          "mean_data_feedback_events": 111.22,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2891.72
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 48,
+          "wrong": 0,
+          "erased": 2,
+          "corrected_exact": 0,
+          "mean_data_qam": 2891.72,
+          "mean_data_feedback_events": 111.22,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2917.72
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 49,
+          "wrong": 0,
+          "erased": 1,
+          "corrected_exact": 0,
+          "mean_data_qam": 2879.76,
+          "mean_data_feedback_events": 110.76,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2905.76
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 2,
+          "mean_data_qam": 2891.72,
+          "mean_data_feedback_events": 111.22,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3021.72
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 42,
+          "mean_data_qam": 2780.44,
+          "mean_data_feedback_events": 106.94,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2910.44
+        }
+      },
+      "32": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2895.88,
+          "mean_data_feedback_events": 111.38,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2895.88
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2895.88,
+          "mean_data_feedback_events": 111.38,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2921.88
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2880.28,
+          "mean_data_feedback_events": 110.78,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2906.28
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2895.88,
+          "mean_data_feedback_events": 111.38,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 3025.88
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 42,
+          "mean_data_qam": 2780.44,
+          "mean_data_feedback_events": 106.94,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2910.44
+        }
+      }
+    },
+    "7.5": {
+      "1": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1783.6
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        }
+      },
+      "4": {
+        "packet": {
+          "frames": 50,
+          "exact": 30,
+          "wrong": 0,
+          "erased": 20,
+          "corrected_exact": 0,
+          "mean_data_qam": 2485.6,
+          "mean_data_feedback_events": 95.6,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2485.6
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 35,
+          "wrong": 0,
+          "erased": 15,
+          "corrected_exact": 0,
+          "mean_data_qam": 2485.6,
+          "mean_data_feedback_events": 95.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2511.6
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 38,
+          "wrong": 0,
+          "erased": 12,
+          "corrected_exact": 0,
+          "mean_data_qam": 2473.64,
+          "mean_data_feedback_events": 95.14,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2499.64
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 15,
+          "mean_data_qam": 2485.6,
+          "mean_data_feedback_events": 95.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2615.6
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 39,
+          "mean_data_qam": 2403.44,
+          "mean_data_feedback_events": 92.44,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2533.44
+        }
+      },
+      "8": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2501.2,
+          "mean_data_feedback_events": 96.2,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2501.2
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2501.2,
+          "mean_data_feedback_events": 96.2,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2527.2
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2483.0,
+          "mean_data_feedback_events": 95.5,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2509.0
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2501.2,
+          "mean_data_feedback_events": 96.2,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2631.2
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 39,
+          "mean_data_qam": 2403.44,
+          "mean_data_feedback_events": 92.44,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2533.44
+        }
+      },
+      "32": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2501.2,
+          "mean_data_feedback_events": 96.2,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2501.2
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2501.2,
+          "mean_data_feedback_events": 96.2,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2527.2
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2483.0,
+          "mean_data_feedback_events": 95.5,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2509.0
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2501.2,
+          "mean_data_feedback_events": 96.2,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2631.2
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 39,
+          "mean_data_qam": 2403.44,
+          "mean_data_feedback_events": 92.44,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2533.44
+        }
+      }
+    },
+    "8.0": {
+      "1": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1783.6
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 5,
+          "wrong": 0,
+          "erased": 45,
+          "corrected_exact": 5,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 5,
+          "wrong": 0,
+          "erased": 45,
+          "corrected_exact": 5,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        }
+      },
+      "4": {
+        "packet": {
+          "frames": 50,
+          "exact": 48,
+          "wrong": 0,
+          "erased": 2,
+          "corrected_exact": 0,
+          "mean_data_qam": 2207.4,
+          "mean_data_feedback_events": 84.9,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2207.4
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 49,
+          "wrong": 0,
+          "erased": 1,
+          "corrected_exact": 0,
+          "mean_data_qam": 2207.4,
+          "mean_data_feedback_events": 84.9,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2233.4
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2184.0,
+          "mean_data_feedback_events": 84.0,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2210.0
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 1,
+          "mean_data_qam": 2207.4,
+          "mean_data_feedback_events": 84.9,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2337.4
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 33,
+          "mean_data_qam": 2118.48,
+          "mean_data_feedback_events": 81.48,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2248.48
+        }
+      },
+      "8": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2208.44,
+          "mean_data_feedback_events": 84.94,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2208.44
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2208.44,
+          "mean_data_feedback_events": 84.94,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2234.44
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2184.0,
+          "mean_data_feedback_events": 84.0,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2210.0
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2208.44,
+          "mean_data_feedback_events": 84.94,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2338.44
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 33,
+          "mean_data_qam": 2118.48,
+          "mean_data_feedback_events": 81.48,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2248.48
+        }
+      },
+      "32": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2208.44,
+          "mean_data_feedback_events": 84.94,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 2208.44
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2208.44,
+          "mean_data_feedback_events": 84.94,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2234.44
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2184.0,
+          "mean_data_feedback_events": 84.0,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2210.0
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 2208.44,
+          "mean_data_feedback_events": 84.94,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2338.44
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 33,
+          "mean_data_qam": 2118.48,
+          "mean_data_feedback_events": 81.48,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2248.48
+        }
+      }
+    },
+    "9.0": {
+      "1": {
+        "packet": {
+          "frames": 50,
+          "exact": 0,
+          "wrong": 0,
+          "erased": 50,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1783.6
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 8,
+          "wrong": 0,
+          "erased": 42,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 8,
+          "wrong": 0,
+          "erased": 42,
+          "corrected_exact": 0,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1809.6
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 38,
+          "wrong": 0,
+          "erased": 12,
+          "corrected_exact": 30,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 38,
+          "wrong": 0,
+          "erased": 12,
+          "corrected_exact": 30,
+          "mean_data_qam": 1783.6,
+          "mean_data_feedback_events": 68.6,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1913.6
+        }
+      },
+      "4": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1975.48
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2001.48
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1940.64,
+          "mean_data_feedback_events": 74.64,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1966.64
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2105.48
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 31,
+          "mean_data_qam": 1841.84,
+          "mean_data_feedback_events": 70.84,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1971.84
+        }
+      },
+      "8": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1975.48
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2001.48
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1940.64,
+          "mean_data_feedback_events": 74.64,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1966.64
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2105.48
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 31,
+          "mean_data_qam": 1841.84,
+          "mean_data_feedback_events": 70.84,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1971.84
+        }
+      },
+      "32": {
+        "packet": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 0,
+          "optimistic_mean_qam_with_metadata": 1975.48
+        },
+        "crc32": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 2001.48
+        },
+        "crc32_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1940.64,
+          "mean_data_feedback_events": 74.64,
+          "extra_control_bits": 32,
+          "optimistic_mean_qam_with_metadata": 1966.64
+        },
+        "ecc": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 0,
+          "mean_data_qam": 1975.48,
+          "mean_data_feedback_events": 75.98,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 2105.48
+        },
+        "ecc_early": {
+          "frames": 50,
+          "exact": 50,
+          "wrong": 0,
+          "erased": 0,
+          "corrected_exact": 31,
+          "mean_data_qam": 1841.84,
+          "mean_data_feedback_events": 70.84,
+          "extra_control_bits": 192,
+          "optimistic_mean_qam_with_metadata": 1971.84
+        }
+      }
+    }
+  },
+  "case19_at_32": {
+    "packet": {
+      "rounds": 13,
+      "attempts": 213,
+      "raw_exact": false,
+      "accepted": true,
+      "exact": false,
+      "corrected": false,
+      "delivered_sha256": "b7832de4fcdd6dd1ceba9b27cae115cec56b78fd93a1267eeb52d7d7fe957ec8"
+    },
+    "crc32": {
+      "rounds": 13,
+      "attempts": 213,
+      "raw_exact": false,
+      "accepted": false,
+      "exact": false,
+      "corrected": false,
+      "delivered_sha256": null
+    },
+    "crc32_early": {
+      "rounds": 13,
+      "attempts": 213,
+      "raw_exact": false,
+      "accepted": false,
+      "exact": false,
+      "corrected": false,
+      "delivered_sha256": null
+    },
+    "ecc": {
+      "rounds": 13,
+      "attempts": 213,
+      "raw_exact": false,
+      "accepted": true,
+      "exact": true,
+      "corrected": true,
+      "delivered_sha256": "8a0f3d64a4ca3a330aa29d80b42e3795007cea692cdb9f4591e2e4f2455e396d"
+    },
+    "ecc_early": {
+      "rounds": 11,
+      "attempts": 211,
+      "raw_exact": false,
+      "accepted": true,
+      "exact": true,
+      "corrected": true,
+      "delivered_sha256": "8a0f3d64a4ca3a330aa29d80b42e3795007cea692cdb9f4591e2e4f2455e396d"
+    }
+  },
+  "physical_metadata_tested": false,
+  "feedback_airtime_included": false,
+  "model_calls": 0,
+  "new_phy": false,
+  "paper_baseline_ready": false
+}

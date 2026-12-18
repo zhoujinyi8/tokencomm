@@ -1,0 +1,18 @@
+{
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    "First success and last-attempt success remain distinct from censoring",
+    "An inactive observation after a stop has no effect",
+    "Missing initial attempt rejected",
+    "Observation gap before CRC success rejected",
+    "Aligned z packet start",
+    "Shared y/z boundary packet included",
+    "Single-pass and full-protection masks bracket selective replay",
+    "Unreadable received lengths never trigger a truth-driven retransmission",
+    "Do not count header or packet padding as entropy payload"
+  ],
+  "no_model_inference": true,
+  "no_new_phy": true,
+  "source_sha256": "6b12e2d5b85121ef7a4416b1aa533ac474bc0fdd0c7cf95aeb980742b313adcb"
+}

@@ -1,0 +1,87 @@
+{
+  "all_checks_passed": true,
+  "script_sha256": "c7793ac75eada0005b10d43b1c26a04bf240f0d037001e7b91235b8a8d9d8212",
+  "plan_sha256": "f9712826bf218ee02a2cb2dabc22f41ee27c684cb6d56ecf25f5b051044b5779",
+  "source_transport_audit_sha256": "f2858a71db1b2add83e8cbb31956d3fb6da80ea7da97e662e0ee155d3ba29fdf",
+  "frames": 300,
+  "per_snr": {
+    "6.0": {
+      "frames": 50,
+      "header_exact_frames": 50,
+      "parseable_geometry_frames": 50,
+      "container_exact_frames": 0,
+      "header_wrong_crc_accepted_packets": 0,
+      "header_censored_packets": 0,
+      "mean_forward_qam_symbols": 2366.0,
+      "mean_logical_feedback_events": 29.4,
+      "mean_single_pass_qam_symbols": 1783.6,
+      "mean_full_crc_qam_symbols": 4668.56
+    },
+    "6.5": {
+      "frames": 50,
+      "header_exact_frames": 50,
+      "parseable_geometry_frames": 50,
+      "container_exact_frames": 0,
+      "header_wrong_crc_accepted_packets": 0,
+      "header_censored_packets": 0,
+      "mean_forward_qam_symbols": 2109.12,
+      "mean_logical_feedback_events": 19.52,
+      "mean_single_pass_qam_symbols": 1783.6,
+      "mean_full_crc_qam_symbols": 3537.04
+    },
+    "7.0": {
+      "frames": 50,
+      "header_exact_frames": 50,
+      "parseable_geometry_frames": 50,
+      "container_exact_frames": 0,
+      "header_wrong_crc_accepted_packets": 0,
+      "header_censored_packets": 0,
+      "mean_forward_qam_symbols": 1971.32,
+      "mean_logical_feedback_events": 14.22,
+      "mean_single_pass_qam_symbols": 1783.6,
+      "mean_full_crc_qam_symbols": 2895.88
+    },
+    "7.5": {
+      "frames": 50,
+      "header_exact_frames": 50,
+      "parseable_geometry_frames": 50,
+      "container_exact_frames": 0,
+      "header_wrong_crc_accepted_packets": 0,
+      "header_censored_packets": 0,
+      "mean_forward_qam_symbols": 1893.84,
+      "mean_logical_feedback_events": 11.24,
+      "mean_single_pass_qam_symbols": 1783.6,
+      "mean_full_crc_qam_symbols": 2501.2
+    },
+    "8.0": {
+      "frames": 50,
+      "header_exact_frames": 50,
+      "parseable_geometry_frames": 50,
+      "container_exact_frames": 1,
+      "header_wrong_crc_accepted_packets": 0,
+      "header_censored_packets": 0,
+      "mean_forward_qam_symbols": 1842.88,
+      "mean_logical_feedback_events": 9.28,
+      "mean_single_pass_qam_symbols": 1783.6,
+      "mean_full_crc_qam_symbols": 2208.44
+    },
+    "9.0": {
+      "frames": 50,
+      "header_exact_frames": 50,
+      "parseable_geometry_frames": 50,
+      "container_exact_frames": 10,
+      "header_wrong_crc_accepted_packets": 0,
+      "header_censored_packets": 0,
+      "mean_forward_qam_symbols": 1809.6,
+      "mean_logical_feedback_events": 8.0,
+      "mean_single_pass_qam_symbols": 1783.6,
+      "mean_full_crc_qam_symbols": 1975.48
+    }
+  },
+  "no_new_phy": true,
+  "new_native_decodes": 0,
+  "feedback_airtime_included": false,
+  "not_image_quality_results": true,
+  "paper_baseline_ready": false,
+  "detailed_rows_sha256": "ef670e1c8ea99c5c9628cb8ec5eb1cad48784be590c328c7017d8e3950ccf43e"
+}

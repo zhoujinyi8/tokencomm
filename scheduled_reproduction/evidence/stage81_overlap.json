@@ -1,0 +1,106 @@
+{
+  "seed": 20261124,
+  "excluded_trial": 1,
+  "other_trials": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "only_archived": true,
+  "other_receptions_at_6_and_8": 80,
+  "independent_images_added": 0,
+  "metric": "Supplied minus absent CLIP. Each trial first averages within image, then uses 10 paired images. The two panels share the same development images. This sensitivity calculation is post hoc.",
+  "by_snr": {
+    "6": {
+      "single_seed_by_trial": [
+        0.02849568724632263,
+        0.08185518383979798,
+        0.1033514142036438,
+        0.0744414508342743,
+        0.07244002819061279
+      ],
+      "archived_other_four": {
+        "mean": 0.06968214511871337,
+        "positive_images": 10,
+        "pointwise95": [
+          0.04477771289646625,
+          0.09442465007305145
+        ]
+      },
+      "three_seeds_one_trial": {
+        "mean": 0.08379398286342622,
+        "positive_images": 8,
+        "pointwise95": [
+          0.03406179835398992,
+          0.1344566722710927
+        ]
+      },
+      "single_seed_trial1": {
+        "mean": 0.08185518383979798,
+        "positive_images": 8,
+        "pointwise95": [
+          0.03345358937978745,
+          0.13829904526472075
+        ]
+      },
+      "trial1_minus_others_same_seed": {
+        "mean": 0.012173038721084595,
+        "positive_images": 4,
+        "pointwise95": [
+          -0.030534134805202486,
+          0.06370021339505909
+        ]
+      }
+    },
+    "8": {
+      "single_seed_by_trial": [
+        0.012680542469024659,
+        -0.0011242330074310303,
+        0.012132859230041504,
+        0.019310039281845093,
+        0.021818649768829346
+      ],
+      "archived_other_four": {
+        "mean": 0.01648552268743515,
+        "positive_images": 7,
+        "pointwise95": [
+          0.0046480891108512876,
+          0.032786571197211734
+        ]
+      },
+      "three_seeds_one_trial": {
+        "mean": 0.0022340854008992507,
+        "positive_images": 6,
+        "pointwise95": [
+          -0.00865908662478129,
+          0.012246994376182554
+        ]
+      },
+      "single_seed_trial1": {
+        "mean": -0.0011242330074310303,
+        "positive_images": 5,
+        "pointwise95": [
+          -0.012650651037693023,
+          0.00923498719930648
+        ]
+      },
+      "trial1_minus_others_same_seed": {
+        "mean": -0.01760975569486618,
+        "positive_images": 5,
+        "pointwise95": [
+          -0.04418796118348837,
+          0.001356678046286103
+        ]
+      }
+    }
+  },
+  "effect_8_minus_6_other_four": {
+    "mean": -0.05319662243127823,
+    "positive_images": 1,
+    "pointwise95": [
+      -0.07801393833011389,
+      -0.02915958732366562
+    ]
+  }
+}

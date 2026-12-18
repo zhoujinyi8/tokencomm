@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-14T10:10:12.166937+00:00",
+  "stage": 72,
+  "manifest_sha256": "6404485ee0d2325630aa63058b9fbcd6a5cfd9b4b8c8270e16f531d8de2abff6",
+  "backend_sha256": "aee84a4fd36f82e5bb511c3af0e96d6f3d9e5859c9e2f1364d676e016220e030",
+  "checkpoint_sha256": "9d06fe8d363b12b18916997469a3076858cab1c73a5d9e7edf00e9107d90c2d7",
+  "compatibility_plan_sha256": "65601b4d1be7444fba6f27ba7f62148e7fec98aba0b303bd5290e32d51c8f651",
+  "runner_sha256": "b37d107a53ec8bdd56c47caeb0e8103d9c625d3e542187212c8075924d440780",
+  "audit_sha256": "63b8f5fc0e4ade3d51456b2aefea93732198ce1f6bf66bf7db40d6c065a77cb8",
+  "setup_threads": 1,
+  "decoder_threads": 4,
+  "workers": 3,
+  "setup_timeout_seconds": 360,
+  "decode_timeout_seconds": 60,
+  "coordinates": 900,
+  "unique_inputs": 596,
+  "order": "sorted SHA256, strided shards",
+  "eligibility": "Require 110/110 original clean pixel hashes. Bounded decoder only. Independent worker from stage68.",
+  "endpoints": "All 300 coordinates per policy. Count erasures. Report PSNR on finite outputs and common support only.",
+  "limitations": "Development data. Reused equal bytes inside a single pass are not independent repeats. No paper baseline claim."
+}

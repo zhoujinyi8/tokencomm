@@ -1,0 +1,40 @@
+{
+  "all_checks_passed": true,
+  "stage": 70,
+  "plan_sha256": "9d2810b1228a92815d50d82745de7ee7dd9f76844dc0403fb32888b228cd54e1",
+  "summary_sha256": "138d0e9b538fbbf95425254fe4c73d1cdb99f9894240d214f6d2aa7cd0172896",
+  "case_receipt_sha256": "abd426156298e12e343df8060a6ceccf67a6189611afc7a3433e34489b099fef",
+  "scalar_auditor_sha256": "6b01d13a6bd35c07959050b017ff205b7197165a47b7081fe96a8f50d96f2e9b",
+  "scalar_packet_packer_source_sha256": "448b1299f0387342fe5dab24dd6e3315a1bc94b885b14f85b4921041127a9cde",
+  "cases_verified": 300,
+  "policy_frame_pairs_verified": 4500,
+  "wrong_admission_indices": {
+    "single": [],
+    "header": [],
+    "header_z": [],
+    "header_front": [],
+    "full_crc": [
+      19
+    ],
+    "cap_1": [],
+    "cap_2": [],
+    "cap_3": [],
+    "cap_4": [],
+    "cap_6": [],
+    "cap_8": [],
+    "cap_12": [],
+    "cap_16": [
+      19
+    ],
+    "cap_24": [
+      19
+    ],
+    "cap_32": [
+      19
+    ]
+  },
+  "cap_24_and_32_identical_on_all_cases": true,
+  "no_model_inference": true,
+  "no_new_phy": true,
+  "paper_baseline_ready": false
+}

@@ -1,0 +1,34 @@
+{
+  "weight_sha256": {
+    "clip": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "alex": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "lpips": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+    "vq": "e38a3aed8c86e8d47436f611325b3a23888cab70a0cc56c13cd84e8d4aab6e71"
+  },
+  "packages": {
+    "torch": "2.14.0",
+    "torchvision": "0.29.0",
+    "numpy": "1.26.4",
+    "omegaconf": "2.4.0",
+    "Pillow": "10.3.0",
+    "lpips": "0.1.4",
+    "clip": "1.0"
+  },
+  "threads": 4,
+  "validation_manifest_sha256": "0c2b11e0fdb7fd8925f75f9686632aa578982f835a81081295e0137d1c41dfdb",
+  "convention": "CPU raw VQGAN PSNR, [0,1] LPIPS Alex normalize=True and PIL CLIP ViT-B/32 cosine",
+  "stage79_scorer_sha256": "1353e3b558d0038bfeb3b15293cd04eee72bf0dee8a66e8be276be5ccef1feb1",
+  "stage": 84,
+  "stage81_score_lock_sha256": "ea4609b27bbba3f856a75e5a71d1e53deb691aa6481a635eb11b03ae7aafc5b4",
+  "analysis_plan_sha256": "1d12edce3859753aca618a366c768d6248ad1e14b9b48e32c69300ca64f264d5",
+  "plan_sha256": "b655e548d87c2d9c41dee7a1b0db29a8dde784c83b574ad88ca7b0f20f47b65a",
+  "scorer_sha256": "fe5fa0d02ca1fefd7deb94f5bde03044e7ab295fa39f547701723da0495e063a",
+  "expected_records": 760,
+  "expected_generations": 480,
+  "input_counts": {
+    "vq_only": 40,
+    "direct": 80,
+    "generated": 480,
+    "unanimous": 160
+  }
+}

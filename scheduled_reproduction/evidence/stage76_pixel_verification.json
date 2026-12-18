@@ -1,0 +1,31 @@
+{
+  "stage": 76,
+  "source_sha256": "0d505874193b341f66ca2f3d692a694b00214be9aa6870c84ccad7c7bf76569d",
+  "report_sha256": "bd673e9a86285c8697c1d42ad7e7ef06f4db1fad1ad946afacfdd4445808f0dd",
+  "ids_sha256": "53851b79842e5b7f38d42c901a708ef45dbe992b24fad21b159866f901ed0c21",
+  "scores": [
+    {
+      "condition": "original",
+      "pixel_sha256": "9d70906fc9301de56d80b280c22df448457fabfa2582ce0afa49b64f65f34ab6",
+      "pixel_exact": true,
+      "psnr_db": 18.778950721692794,
+      "psnr_abs_delta": 0.0
+    },
+    {
+      "condition": "shifted_reference",
+      "pixel_sha256": "9d70906fc9301de56d80b280c22df448457fabfa2582ce0afa49b64f65f34ab6",
+      "pixel_exact": true,
+      "psnr_db": 18.778950721692794,
+      "psnr_abs_delta": 0.0
+    },
+    {
+      "condition": "next_seed",
+      "pixel_sha256": "96017355505e1104da1975a7822ce8724a771d6cbbecb1ca25adffba3eaa0806",
+      "pixel_exact": true,
+      "psnr_db": 19.587614837307886,
+      "psnr_abs_delta": 0.0
+    }
+  ],
+  "all_three_exact": true,
+  "scope": "Fresh CPU VQGAN from saved probe IDs. No transformer or channel rerun."
+}

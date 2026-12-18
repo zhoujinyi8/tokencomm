@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">TokCom 8 dB 留出集上五种方法与直接解码的二十项配对差值</title>
+  <desc id="desc">实心圆为改善，方块为退化，空心圆为同时区间包含零。五种方法的正确 token 数均减少。三档门控的 PSNR 和 CLIP 均升高，LPIPS 均降低。末列为均值改善的类别数。</desc>
+  <rect x="0" y="0" width="1920" height="1080" fill="white" />
+  <text x="48" y="45" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#007864" font-weight="700" text-anchor="start">TOKCOM     /     75      ·      IMAGENETTE     /     8 dB</text>
+  <circle cx="1315" cy="37" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1333" y="45" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#007864" font-weight="700" text-anchor="start">11 项改善</text>
+  <rect x="1483" y="32" width="10" height="10" fill="#B84916" />
+  <text x="1506" y="45" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#B84916" font-weight="700" text-anchor="start">7 项退化</text>
+  <circle cx="1647" cy="37" r="5.5" fill="white" stroke="#5B6482" stroke-width="2.5" />
+  <text x="1665" y="45" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#5B6482" font-weight="700" text-anchor="start">2 项区间含零</text>
+  <text x="46" y="102" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="42" fill="#142F46" font-weight="700" text-anchor="start">三档门控均改善三项图像指标，正确 token 数均下降</text>
+  <text x="48" y="149" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="23" fill="#4E6579" font-weight="400" text-anchor="start">8 dB 留出集    /    10 个固定类别，每类 10 张图，每图 5 次接收    /    配对均值差 = 各方法 − 直接解码    /    横线为 20 项比较的近似 95% 同时置信区间</text>
+  <line x1="46" x2="1874" y1="173" y2="173" stroke="#D9E3EA" stroke-width="2" />
+  <text x="48" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="26" fill="#142F46" font-weight="700" text-anchor="start">A    每帧正确 token 数</text>
+  <text x="533" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#007864" font-weight="700" text-anchor="end">向右改善 →</text>
+  <text x="690" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">均值差  [同时区间]</text>
+  <text x="894" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">改善类数</text>
+  <line x1="48" x2="942" y1="234" y2="234" stroke="#D9E3EA" stroke-width="1" />
+  <line x1="195.0" x2="195.0" y1="244" y2="469" stroke="#D9E3EA" stroke-width="1" />
+  <text x="195.0" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-30</text>
+  <line x1="301.667" x2="301.667" y1="244" y2="469" stroke="#D9E3EA" stroke-width="1" />
+  <text x="301.667" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-20</text>
+  <line x1="408.333" x2="408.333" y1="244" y2="469" stroke="#D9E3EA" stroke-width="1" />
+  <text x="408.333" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-10</text>
+  <line x1="515.0" x2="515.0" y1="244" y2="469" stroke="#4E6579" stroke-width="2.2" />
+  <text x="515.0" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#142F46" font-weight="700" text-anchor="middle">0</text>
+  <text x="48" y="273" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">真值掩码</text>
+  <line x1="395.683" x2="411.683" y1="266" y2="266" stroke="#B84916" stroke-width="3.6" />
+  <line x1="395.683" x2="395.683" y1="259" y2="273" stroke="#B84916" stroke-width="2.4" />
+  <line x1="411.683" x2="411.683" y1="259" y2="273" stroke="#B84916" stroke-width="2.4" />
+  <rect x="398.683" y="261" width="10" height="10" fill="#B84916" />
+  <text x="690" y="273" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#B84916" font-weight="400" text-anchor="middle">-10.436 [-11.186, -9.686]</text>
+  <text x="894" y="273" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">0/10</text>
+  <text x="48" y="318" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">CRC 全量</text>
+  <line x1="200.378" x2="223.67" y1="311" y2="311" stroke="#B84916" stroke-width="3.6" />
+  <line x1="200.378" x2="200.378" y1="304" y2="318" stroke="#B84916" stroke-width="2.4" />
+  <line x1="223.67" x2="223.67" y1="304" y2="318" stroke="#B84916" stroke-width="2.4" />
+  <rect x="207.024" y="306" width="10" height="10" fill="#B84916" />
+  <text x="690" y="318" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#B84916" font-weight="400" text-anchor="middle">-28.404 [-29.496, -27.312]</text>
+  <text x="894" y="318" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">0/10</text>
+  <text x="48" y="363" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 5%</text>
+  <line x1="507.515" x2="509.899" y1="356" y2="356" stroke="#B84916" stroke-width="3.6" />
+  <line x1="507.515" x2="507.515" y1="349" y2="363" stroke="#B84916" stroke-width="2.4" />
+  <line x1="509.899" x2="509.899" y1="349" y2="363" stroke="#B84916" stroke-width="2.4" />
+  <rect x="503.707" y="351" width="10" height="10" fill="#B84916" />
+  <text x="690" y="363" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#B84916" font-weight="400" text-anchor="middle">-0.590 [-0.702, -0.478]</text>
+  <text x="894" y="363" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">0/10</text>
+  <text x="48" y="408" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 10%</text>
+  <line x1="498.434" x2="501.784" y1="401" y2="401" stroke="#B84916" stroke-width="3.6" />
+  <line x1="498.434" x2="498.434" y1="394" y2="408" stroke="#B84916" stroke-width="2.4" />
+  <line x1="501.784" x2="501.784" y1="394" y2="408" stroke="#B84916" stroke-width="2.4" />
+  <rect x="495.109" y="396" width="10" height="10" fill="#B84916" />
+  <text x="690" y="408" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#B84916" font-weight="400" text-anchor="middle">-1.396 [-1.553, -1.239]</text>
+  <text x="894" y="408" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">0/10</text>
+  <text x="48" y="453" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 25%</text>
+  <line x1="463.462" x2="469.429" y1="446" y2="446" stroke="#B84916" stroke-width="3.6" />
+  <line x1="463.462" x2="463.462" y1="439" y2="453" stroke="#B84916" stroke-width="2.4" />
+  <line x1="469.429" x2="469.429" y1="439" y2="453" stroke="#B84916" stroke-width="2.4" />
+  <rect x="461.445" y="441" width="10" height="10" fill="#B84916" />
+  <text x="690" y="453" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#B84916" font-weight="400" text-anchor="middle">-4.552 [-4.832, -4.272]</text>
+  <text x="894" y="453" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">0/10</text>
+  <text x="978" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="26" fill="#142F46" font-weight="700" text-anchor="start">B    PSNR（dB）</text>
+  <text x="1463" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#007864" font-weight="700" text-anchor="end">向右改善 →</text>
+  <text x="1620" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">均值差  [同时区间]</text>
+  <text x="1824" y="216" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">改善类数</text>
+  <line x1="978" x2="1872" y1="234" y2="234" stroke="#D9E3EA" stroke-width="1" />
+  <line x1="1151.087" x2="1151.087" y1="244" y2="469" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1151.087" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-0.4</text>
+  <line x1="1227.609" x2="1227.609" y1="244" y2="469" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1227.609" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-0.2</text>
+  <line x1="1304.13" x2="1304.13" y1="244" y2="469" stroke="#4E6579" stroke-width="2.2" />
+  <text x="1304.13" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#142F46" font-weight="700" text-anchor="middle">0</text>
+  <line x1="1380.652" x2="1380.652" y1="244" y2="469" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1380.652" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">0.2</text>
+  <line x1="1457.174" x2="1457.174" y1="244" y2="469" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1457.174" y="496" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">0.4</text>
+  <text x="978" y="273" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">真值掩码</text>
+  <line x1="1354.094" x2="1425.365" y1="266" y2="266" stroke="#007864" stroke-width="3.6" />
+  <line x1="1354.094" x2="1354.094" y1="259" y2="273" stroke="#007864" stroke-width="2.4" />
+  <line x1="1425.365" x2="1425.365" y1="259" y2="273" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1389.73" cy="266" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="273" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+0.224 [+0.131, +0.317]</text>
+  <text x="1824" y="273" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">9/10</text>
+  <text x="978" y="318" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">CRC 全量</text>
+  <line x1="1132.99" x2="1225.005" y1="311" y2="311" stroke="#B84916" stroke-width="3.6" />
+  <line x1="1132.99" x2="1132.99" y1="304" y2="318" stroke="#B84916" stroke-width="2.4" />
+  <line x1="1225.005" x2="1225.005" y1="304" y2="318" stroke="#B84916" stroke-width="2.4" />
+  <rect x="1173.998" y="306" width="10" height="10" fill="#B84916" />
+  <text x="1620" y="318" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#B84916" font-weight="400" text-anchor="middle">-0.327 [-0.447, -0.207]</text>
+  <text x="1824" y="318" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">0/10</text>
+  <text x="978" y="363" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 5%</text>
+  <line x1="1337.608" x2="1366.368" y1="356" y2="356" stroke="#007864" stroke-width="3.6" />
+  <line x1="1337.608" x2="1337.608" y1="349" y2="363" stroke="#007864" stroke-width="2.4" />
+  <line x1="1366.368" x2="1366.368" y1="349" y2="363" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1351.988" cy="356" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="363" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+0.125 [+0.087, +0.163]</text>
+  <text x="1824" y="363" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">9/10</text>
+  <text x="978" y="408" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 10%</text>
+  <line x1="1354.354" x2="1393.016" y1="401" y2="401" stroke="#007864" stroke-width="3.6" />
+  <line x1="1354.354" x2="1354.354" y1="394" y2="408" stroke="#007864" stroke-width="2.4" />
+  <line x1="1393.016" x2="1393.016" y1="394" y2="408" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1373.685" cy="401" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="408" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+0.182 [+0.131, +0.232]</text>
+  <text x="1824" y="408" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">10/10</text>
+  <text x="978" y="453" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 25%</text>
+  <line x1="1362.441" x2="1414.192" y1="446" y2="446" stroke="#007864" stroke-width="3.6" />
+  <line x1="1362.441" x2="1362.441" y1="439" y2="453" stroke="#007864" stroke-width="2.4" />
+  <line x1="1414.192" x2="1414.192" y1="439" y2="453" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1388.316" cy="446" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="453" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+0.220 [+0.152, +0.288]</text>
+  <text x="1824" y="453" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">9/10</text>
+  <text x="48" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="26" fill="#142F46" font-weight="700" text-anchor="start">C    LPIPS 差值 × 1,000</text>
+  <text x="533" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#007864" font-weight="700" text-anchor="end">← 向左改善</text>
+  <text x="690" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">均值差  [同时区间]</text>
+  <text x="894" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">改善类数</text>
+  <line x1="48" x2="942" y1="586" y2="586" stroke="#D9E3EA" stroke-width="1" />
+  <line x1="211.0" x2="211.0" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="211.0" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-5</text>
+  <line x1="275.0" x2="275.0" y1="596" y2="821" stroke="#4E6579" stroke-width="2.2" />
+  <text x="275.0" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#142F46" font-weight="700" text-anchor="middle">0</text>
+  <line x1="339.0" x2="339.0" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="339.0" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">5</text>
+  <line x1="403.0" x2="403.0" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="403.0" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">10</text>
+  <line x1="467.0" x2="467.0" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="467.0" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">15</text>
+  <line x1="531.0" x2="531.0" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="531.0" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">20</text>
+  <text x="48" y="625" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">真值掩码</text>
+  <line x1="223.725" x2="275.649" y1="618" y2="618" stroke="#5B6482" stroke-width="3.6" />
+  <line x1="223.725" x2="223.725" y1="611" y2="625" stroke="#5B6482" stroke-width="2.4" />
+  <line x1="275.649" x2="275.649" y1="611" y2="625" stroke="#5B6482" stroke-width="2.4" />
+  <circle cx="249.687" cy="618" r="5.5" fill="white" stroke="#5B6482" stroke-width="2.5" />
+  <text x="690" y="625" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#5B6482" font-weight="400" text-anchor="middle">-1.978 [-4.006, +0.051]</text>
+  <text x="894" y="625" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">6/10</text>
+  <text x="48" y="670" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">CRC 全量</text>
+  <line x1="433.319" x2="504.061" y1="663" y2="663" stroke="#B84916" stroke-width="3.6" />
+  <line x1="433.319" x2="433.319" y1="656" y2="670" stroke="#B84916" stroke-width="2.4" />
+  <line x1="504.061" x2="504.061" y1="656" y2="670" stroke="#B84916" stroke-width="2.4" />
+  <rect x="463.69" y="658" width="10" height="10" fill="#B84916" />
+  <text x="690" y="670" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#B84916" font-weight="400" text-anchor="middle">+15.132 [+12.369, +17.895]</text>
+  <text x="894" y="670" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">0/10</text>
+  <text x="48" y="715" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 5%</text>
+  <line x1="229.235" x2="247.786" y1="708" y2="708" stroke="#007864" stroke-width="3.6" />
+  <line x1="229.235" x2="229.235" y1="701" y2="715" stroke="#007864" stroke-width="2.4" />
+  <line x1="247.786" x2="247.786" y1="701" y2="715" stroke="#007864" stroke-width="2.4" />
+  <circle cx="238.51" cy="708" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="690" y="715" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">-2.851 [-3.575, -2.126]</text>
+  <text x="894" y="715" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">9/10</text>
+  <text x="48" y="760" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 10%</text>
+  <line x1="209.723" x2="236.901" y1="753" y2="753" stroke="#007864" stroke-width="3.6" />
+  <line x1="209.723" x2="209.723" y1="746" y2="760" stroke="#007864" stroke-width="2.4" />
+  <line x1="236.901" x2="236.901" y1="746" y2="760" stroke="#007864" stroke-width="2.4" />
+  <circle cx="223.312" cy="753" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="690" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">-4.038 [-5.100, -2.976]</text>
+  <text x="894" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">10/10</text>
+  <text x="48" y="805" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 25%</text>
+  <line x1="206.577" x2="241.925" y1="798" y2="798" stroke="#007864" stroke-width="3.6" />
+  <line x1="206.577" x2="206.577" y1="791" y2="805" stroke="#007864" stroke-width="2.4" />
+  <line x1="241.925" x2="241.925" y1="791" y2="805" stroke="#007864" stroke-width="2.4" />
+  <circle cx="224.251" cy="798" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="690" y="805" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">-3.965 [-5.346, -2.584]</text>
+  <text x="894" y="805" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">8/10</text>
+  <text x="978" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="26" fill="#142F46" font-weight="700" text-anchor="start">D    CLIP 差值 × 1,000</text>
+  <text x="1463" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#007864" font-weight="700" text-anchor="end">向右改善 →</text>
+  <text x="1620" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">均值差  [同时区间]</text>
+  <text x="1824" y="568" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="20" fill="#4E6579" font-weight="400" text-anchor="middle">改善类数</text>
+  <line x1="978" x2="1872" y1="586" y2="586" stroke="#D9E3EA" stroke-width="1" />
+  <line x1="1122.538" x2="1122.538" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1122.538" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-12</text>
+  <line x1="1203.769" x2="1203.769" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1203.769" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">-6</text>
+  <line x1="1285.0" x2="1285.0" y1="596" y2="821" stroke="#4E6579" stroke-width="2.2" />
+  <text x="1285.0" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#142F46" font-weight="700" text-anchor="middle">0</text>
+  <line x1="1366.231" x2="1366.231" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1366.231" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">6</text>
+  <line x1="1447.462" x2="1447.462" y1="596" y2="821" stroke="#D9E3EA" stroke-width="1" />
+  <text x="1447.462" y="848" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#4E6579" font-weight="400" text-anchor="middle">12</text>
+  <text x="978" y="625" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">真值掩码</text>
+  <line x1="1305.582" x2="1433.612" y1="618" y2="618" stroke="#007864" stroke-width="3.6" />
+  <line x1="1305.582" x2="1305.582" y1="611" y2="625" stroke="#007864" stroke-width="2.4" />
+  <line x1="1433.612" x2="1433.612" y1="611" y2="625" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1369.597" cy="618" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="625" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+6.249 [+1.520, +10.977]</text>
+  <text x="1824" y="625" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">8/10</text>
+  <text x="978" y="670" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">CRC 全量</text>
+  <line x1="1132.009" x2="1319.071" y1="663" y2="663" stroke="#5B6482" stroke-width="3.6" />
+  <line x1="1132.009" x2="1132.009" y1="656" y2="670" stroke="#5B6482" stroke-width="2.4" />
+  <line x1="1319.071" x2="1319.071" y1="656" y2="670" stroke="#5B6482" stroke-width="2.4" />
+  <circle cx="1225.54" cy="663" r="5.5" fill="white" stroke="#5B6482" stroke-width="2.5" />
+  <text x="1620" y="670" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#5B6482" font-weight="400" text-anchor="middle">-4.392 [-11.300, +2.517]</text>
+  <text x="1824" y="670" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">3/10</text>
+  <text x="978" y="715" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 5%</text>
+  <line x1="1296.493" x2="1351.795" y1="708" y2="708" stroke="#007864" stroke-width="3.6" />
+  <line x1="1296.493" x2="1296.493" y1="701" y2="715" stroke="#007864" stroke-width="2.4" />
+  <line x1="1351.795" x2="1351.795" y1="701" y2="715" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1324.144" cy="708" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="715" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+2.891 [+0.849, +4.934]</text>
+  <text x="1824" y="715" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">9/10</text>
+  <text x="978" y="760" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 10%</text>
+  <line x1="1314.447" x2="1388.163" y1="753" y2="753" stroke="#007864" stroke-width="3.6" />
+  <line x1="1314.447" x2="1314.447" y1="746" y2="760" stroke="#007864" stroke-width="2.4" />
+  <line x1="1388.163" x2="1388.163" y1="746" y2="760" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1351.305" cy="753" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+4.898 [+2.175, +7.620]</text>
+  <text x="1824" y="760" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">9/10</text>
+  <text x="978" y="805" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="21" fill="#142F46" font-weight="400" text-anchor="start">门控 25%</text>
+  <line x1="1308.365" x2="1409.26" y1="798" y2="798" stroke="#007864" stroke-width="3.6" />
+  <line x1="1308.365" x2="1308.365" y1="791" y2="805" stroke="#007864" stroke-width="2.4" />
+  <line x1="1409.26" x2="1409.26" y1="791" y2="805" stroke="#007864" stroke-width="2.4" />
+  <circle cx="1358.812" cy="798" r="5.5" fill="#007864" stroke="#007864" stroke-width="2.5" />
+  <text x="1620" y="805" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#007864" font-weight="400" text-anchor="middle">+5.452 [+1.726, +9.178]</text>
+  <text x="1824" y="805" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" fill="#142F46" font-weight="400" text-anchor="middle">9/10</text>
+  <line x1="960" x2="960" y1="197" y2="853" stroke="#D9E3EA" stroke-width="1" />
+  <line x1="46" x2="1874" y1="521" y2="521" stroke="#D9E3EA" stroke-width="1" />
+  <rect x="0" y="891" width="1920" height="189" fill="#F0F5F7" />
+  <text x="48" y="938" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" fill="#142F46" font-weight="700" text-anchor="start">门控比例</text>
+  <text x="185" y="938" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" fill="#142F46" font-weight="400" text-anchor="start">每次接收只在 CRC 标记的 token 中按软信息代价从高到低排序，取前 5%、10% 或 25%（向上取整），写入 CRC 全量生成的候选值。</text>
+  <text x="48" y="990" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" fill="#142F46" font-weight="700" text-anchor="start">图中零线</text>
+  <text x="185" y="990" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" fill="#142F46" font-weight="400" text-anchor="start">深色竖线表示与直接解码持平。空心点的区间含零，变化方向仍不确定。改善类数按各类均值方向统计，不代表该类单独通过检验。</text>
+  <text x="48" y="1042" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" fill="#142F46" font-weight="700" text-anchor="start">解读范围</text>
+  <text x="185" y="1042" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif" font-size="22" fill="#142F46" font-weight="400" text-anchor="start">生成时已知真实类别，固定生成种子。真值掩码额外使用发送端信息。类内按图像重采样 50,000 次。事后分析不可用于留出集选参。</text>
+</svg>

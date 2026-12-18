@@ -1,0 +1,511 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1300" viewBox="0 0 1920 1300" role="img" aria-labelledby="title desc">
+  <title id="title">TokCom 第 81 阶段｜五次接收下的 CLIP 配对差值</title>
+  <desc id="desc">每张图分别标出五次接收时有类别减无类别的 CLIP 差值与五次均值。6 dB 类别效应为 +0.07947。8 dB 类别效应为 +0.01098。下表同时给出两条生成路径相对直接解码的配对差值及区间。</desc>
+  <metadata>{"block_sha256": {"stage81_trial0_public_rows.json": "db71156ce0d4e39acd52b43f5a7d0fb1cab0fac9ad8ee1cd0bf3c2753bf5d31c", "stage81_trial0_score_summary.json": "9ed76c39d650a2956f5ba5d7a1d4fa11a6ceee6f32c6d8caf0577ad7608e4d7f", "stage81_trial0_token_audit.json": "80e6a37f04cf3132bc52c2f9f81ac70f421c9406f742954d79bff57a9ab4625b", "stage81_trial1_public_rows.json": "12543b0fe8550341a57569c2d65d0a9ce08e4d026b3d0654e994bb59a0c5e56c", "stage81_trial1_score_summary.json": "34bc942b97cacf0fec1ee7f4d827480cde1fd84de722ecddf379d66cd1bc86ee", "stage81_trial1_token_audit.json": "e48ef1981e5fc15b8313f86b5797392e1e48a0542ecfac83ae4b657fab982b93", "stage81_trial2_public_rows.json": "e6cd914792226886821aec30f7b1e2f9228be69b7e31231475f82f77660e33b2", "stage81_trial2_score_summary.json": "d1097a283c6576d20c6c5f6a35b77b280a01c38e4ef2ff396576c61f6e775b73", "stage81_trial2_token_audit.json": "96f5863697417e7a0bf69cb9f31b9c44ed0131831f49a89ce50433d3a9e501d8", "stage81_trial3_public_rows.json": "a028e9bef6c2d48b3075bf01be656872870f173d8bf76025de4722ef6062d3a7", "stage81_trial3_score_summary.json": "dd32ad371b245123e29d439a3c180e60a881a6bd686e27faee22f5fa9c3ac887", "stage81_trial3_token_audit.json": "96a2eab8825555a6b875092ebb73938611b6195b84ff05ea4465749f67576536", "stage81_trial4_public_rows.json": "ef8e32e000d7006078820ea325318e4aebea8cc4844e53444796247493945d13", "stage81_trial4_score_summary.json": "154033045e3c0b403641cff49be7e257f8ee560bd5b9d357f21aa01defc6fdc3", "stage81_trial4_token_audit.json": "b73f039c3c932e2720ab51bedaa8aaa19347dc1b948f7f8962afc10f36d298bd"}, "stage80_public_sha256": "d54b089f86857eb9259b6b093e11fcac697f2480e2036fe1cdc0823be6656f7f", "trials": [0, 1, 2, 3, 4]}</metadata>
+  <rect width="1920" height="1300" fill="#FFFFFF" />
+  <rect width="1920" height="154" fill="#122C3C" />
+  <text x="60" y="68" font-size="43" fill="#FFFFFF" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">提供真实类别后，CLIP 相似度如何变化？</text>
+  <text x="60" y="119" font-size="24" fill="#CCE2E8" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">10 张开发图  ×  2 档信噪比  ×  5 次接收  ×  3 个生成种子</text>
+  <text x="1858" y="64" font-size="26" fill="#9DE2D6" font-weight="700" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">TokCom　 / 　第 81 阶段</text>
+  <text x="1858" y="118" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">100 条接收记录　·　300 对结果</text>
+  <text x="60" y="208" font-size="26" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">逐图差值    有类别 − 无类别</text>
+  <circle cx="499" cy="200" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" />
+  <text x="518" y="207" font-size="20" fill="#2469AA" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">接收 0</text>
+  <rect x="643" y="196" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" />
+  <text x="666" y="207" font-size="20" fill="#BC5B13" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">接收 1</text>
+  <path transform="translate(795 200)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" />
+  <text x="814" y="207" font-size="20" fill="#7D4AA5" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">接收 2</text>
+  <path transform="translate(943 200)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" />
+  <text x="962" y="207" font-size="20" fill="#007F76" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">接收 3</text>
+  <path transform="translate(1091 200)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" />
+  <text x="1110" y="207" font-size="20" fill="#B22D58" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">接收 4</text>
+  <path transform="translate(1239 200)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" />
+  <text x="1258" y="207" font-size="20" fill="#122C3C" font-weight="600" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">五次均值</text>
+  <text x="1858" y="207" font-size="21" fill="#486273" font-weight="400" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">两图共用横轴，零线右侧表示相似度提高</text>
+  <rect x="56" y="237" width="880" height="638" rx="10" fill="#F3F7F8" />
+  <text x="76" y="282" font-size="32" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6 dB</text>
+  <text x="914" y="281" font-size="22" fill="#486273" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">五次均提高的图像    7 / 10</text>
+  <text x="914" y="329" font-size="19" fill="#486273" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">均值</text>
+  <rect x="64" y="344" width="864" height="52" fill="#FFFFFF" />
+  <text x="76" y="377" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 0</text>
+  <text x="76" y="429" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 1</text>
+  <rect x="64" y="448" width="864" height="52" fill="#FFFFFF" />
+  <text x="76" y="481" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 2</text>
+  <text x="76" y="533" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 3</text>
+  <rect x="64" y="552" width="864" height="52" fill="#FFFFFF" />
+  <text x="76" y="585" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 4</text>
+  <text x="76" y="637" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 5</text>
+  <rect x="64" y="656" width="864" height="52" fill="#FFFFFF" />
+  <text x="76" y="689" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 6</text>
+  <text x="76" y="741" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 7</text>
+  <rect x="64" y="760" width="864" height="52" fill="#FFFFFF" />
+  <text x="76" y="793" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 8</text>
+  <text x="76" y="845" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 9</text>
+  <text x="159.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">-0.05</text>
+  <line x1="159.0" y1="344" x2="159.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="264.0" y="329" font-size="18" fill="#122C3C" font-weight="600" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0</text>
+  <line x1="264.0" y1="344" x2="264.0" y2="864" stroke="#53737E" stroke-width="2" />
+  <text x="369.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.05</text>
+  <line x1="369.0" y1="344" x2="369.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="474.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.1</text>
+  <line x1="474.0" y1="344" x2="474.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="579.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.15</text>
+  <line x1="579.0" y1="344" x2="579.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="684.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.2</text>
+  <line x1="684.0" y1="344" x2="684.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="789.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.25</text>
+  <line x1="789.0" y1="344" x2="789.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <circle cx="540.301" cy="350" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image0-point0">
+    <title>6 dB，图 0，接收 0，CLIP 差值 +0.1315719</title>
+  </circle>
+  <rect x="720.817" y="354" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image0-point1">
+    <title>6 dB，图 0，接收 1，CLIP 差值 +0.2194369</title>
+  </rect>
+  <path transform="translate(652.804 366)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image0-point2">
+    <title>6 dB，图 0，接收 2，CLIP 差值 +0.1851447</title>
+  </path>
+  <path transform="translate(481.218 374)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image0-point3">
+    <title>6 dB，图 0，接收 3，CLIP 差值 +0.1034373</title>
+  </path>
+  <path transform="translate(671.294 382)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image0-point4">
+    <title>6 dB，图 0，接收 4，CLIP 差值 +0.1939495</title>
+  </path>
+  <path transform="translate(614.087 390)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image0-point5">
+    <title>6 dB，图 0，五次均值，CLIP 差值 +0.1667081</title>
+  </path>
+  <text x="914" y="377" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.16671</text>
+  <circle cx="489.586" cy="402" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image1-point0">
+    <title>6 dB，图 1，接收 0，CLIP 差值 +0.1074221</title>
+  </circle>
+  <rect x="540.843" y="406" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image1-point1">
+    <title>6 dB，图 1，接收 1，CLIP 差值 +0.1337348</title>
+  </rect>
+  <path transform="translate(440.304 418)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image1-point2">
+    <title>6 dB，图 1，接收 2，CLIP 差值 +0.0839543</title>
+  </path>
+  <path transform="translate(551.39 426)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image1-point3">
+    <title>6 dB，图 1，接收 3，CLIP 差值 +0.1368523</title>
+  </path>
+  <path transform="translate(387.906 434)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image1-point4">
+    <title>6 dB，图 1，接收 4，CLIP 差值 +0.0590029</title>
+  </path>
+  <path transform="translate(482.806 442)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image1-point5">
+    <title>6 dB，图 1，五次均值，CLIP 差值 +0.1041933</title>
+  </path>
+  <text x="914" y="429" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.10419</text>
+  <circle cx="260.915" cy="454" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image2-point0">
+    <title>6 dB，图 2，接收 0，CLIP 差值 -0.0014690</title>
+  </circle>
+  <rect x="520.987" y="458" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image2-point1">
+    <title>6 dB，图 2，接收 1，CLIP 差值 +0.1242794</title>
+  </rect>
+  <path transform="translate(416.019 470)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image2-point2">
+    <title>6 dB，图 2，接收 2，CLIP 差值 +0.0723902</title>
+  </path>
+  <path transform="translate(280.938 478)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image2-point3">
+    <title>6 dB，图 2，接收 3，CLIP 差值 +0.0080658</title>
+  </path>
+  <path transform="translate(282.081 486)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image2-point4">
+    <title>6 dB，图 2，接收 4，CLIP 差值 +0.0086101</title>
+  </path>
+  <path transform="translate(352.988 494)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image2-point5">
+    <title>6 dB，图 2，五次均值，CLIP 差值 +0.0423753</title>
+  </path>
+  <text x="914" y="481" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.04238</text>
+  <circle cx="462.711" cy="506" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image3-point0">
+    <title>6 dB，图 3，接收 0，CLIP 差值 +0.0946245</title>
+  </circle>
+  <rect x="277.186" y="510" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image3-point1">
+    <title>6 dB，图 3，接收 1，CLIP 差值 +0.0081840</title>
+  </rect>
+  <path transform="translate(320.314 522)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image3-point2">
+    <title>6 dB，图 3，接收 2，CLIP 差值 +0.0268160</title>
+  </path>
+  <path transform="translate(370.07 530)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image3-point3">
+    <title>6 dB，图 3，接收 3，CLIP 差值 +0.0505098</title>
+  </path>
+  <path transform="translate(428.737 538)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image3-point4">
+    <title>6 dB，图 3，接收 4，CLIP 差值 +0.0784461</title>
+  </path>
+  <path transform="translate(372.604 546)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image3-point5">
+    <title>6 dB，图 3，五次均值，CLIP 差值 +0.0517161</title>
+  </path>
+  <text x="914" y="533" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.05172</text>
+  <circle cx="493.488" cy="558" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image4-point0">
+    <title>6 dB，图 4，接收 0，CLIP 差值 +0.1092798</title>
+  </circle>
+  <rect x="634.326" y="562" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image4-point1">
+    <title>6 dB，图 4，接收 1，CLIP 差值 +0.1782507</title>
+  </rect>
+  <path transform="translate(433.082 574)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image4-point2">
+    <title>6 dB，图 4，接收 2，CLIP 差值 +0.0805155</title>
+  </path>
+  <path transform="translate(463.773 582)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image4-point3">
+    <title>6 dB，图 4，接收 3，CLIP 差值 +0.0951300</title>
+  </path>
+  <path transform="translate(469.94 590)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image4-point4">
+    <title>6 dB，图 4，接收 4，CLIP 差值 +0.0980668</title>
+  </path>
+  <path transform="translate(499.722 598)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image4-point5">
+    <title>6 dB，图 4，五次均值，CLIP 差值 +0.1122485</title>
+  </path>
+  <text x="914" y="585" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.11225</text>
+  <circle cx="354.405" cy="610" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image5-point0">
+    <title>6 dB，图 5，接收 0，CLIP 差值 +0.0430502</title>
+  </circle>
+  <rect x="245.022" y="614" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image5-point1">
+    <title>6 dB，图 5，接收 1，CLIP 差值 -0.0071326</title>
+  </rect>
+  <path transform="translate(350.376 626)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image5-point2">
+    <title>6 dB，图 5，接收 2，CLIP 差值 +0.0411313</title>
+  </path>
+  <path transform="translate(414.198 634)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image5-point3">
+    <title>6 dB，图 5，接收 3，CLIP 差值 +0.0715227</title>
+  </path>
+  <path transform="translate(488.17 642)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image5-point4">
+    <title>6 dB，图 5，接收 4，CLIP 差值 +0.1067477</title>
+  </path>
+  <path transform="translate(371.234 650)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image5-point5">
+    <title>6 dB，图 5，五次均值，CLIP 差值 +0.0510639</title>
+  </path>
+  <text x="914" y="637" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.05106</text>
+  <circle cx="434.035" cy="662" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image6-point0">
+    <title>6 dB，图 6，接收 0，CLIP 差值 +0.0809690</title>
+  </circle>
+  <rect x="546.264" y="666" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image6-point1">
+    <title>6 dB，图 6，接收 1，CLIP 差值 +0.1363162</title>
+  </rect>
+  <path transform="translate(482.879 678)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image6-point2">
+    <title>6 dB，图 6，接收 2，CLIP 差值 +0.1042280</title>
+  </path>
+  <path transform="translate(686.332 686)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image6-point3">
+    <title>6 dB，图 6，接收 3，CLIP 差值 +0.2011107</title>
+  </path>
+  <path transform="translate(456.593 694)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image6-point4">
+    <title>6 dB，图 6，接收 4，CLIP 差值 +0.0917108</title>
+  </path>
+  <path transform="translate(522.021 702)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image6-point5">
+    <title>6 dB，图 6，五次均值，CLIP 差值 +0.1228669</title>
+  </path>
+  <text x="914" y="689" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.12287</text>
+  <circle cx="572.797" cy="714" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image7-point0">
+    <title>6 dB，图 7，接收 0，CLIP 差值 +0.1470461</title>
+  </circle>
+  <rect x="400.682" y="718" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image7-point1">
+    <title>6 dB，图 7，接收 1，CLIP 差值 +0.0669916</title>
+  </rect>
+  <path transform="translate(510.751 730)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image7-point2">
+    <title>6 dB，图 7，接收 2，CLIP 差值 +0.1175006</title>
+  </path>
+  <path transform="translate(409.927 738)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image7-point3">
+    <title>6 dB，图 7，接收 3，CLIP 差值 +0.0694889</title>
+  </path>
+  <path transform="translate(341.812 746)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image7-point4">
+    <title>6 dB，图 7，接收 4，CLIP 差值 +0.0370532</title>
+  </path>
+  <path transform="translate(447.994 754)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image7-point5">
+    <title>6 dB，图 7，五次均值，CLIP 差值 +0.0876161</title>
+  </path>
+  <text x="914" y="741" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.08762</text>
+  <circle cx="217.442" cy="766" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image8-point0">
+    <title>6 dB，图 8，接收 0，CLIP 差值 -0.0221704</title>
+  </circle>
+  <rect x="208.817" y="770" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image8-point1">
+    <title>6 dB，图 8，接收 1，CLIP 差值 -0.0243729</title>
+  </rect>
+  <path transform="translate(393.078 782)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image8-point2">
+    <title>6 dB，图 8，接收 2，CLIP 差值 +0.0614655</title>
+  </path>
+  <path transform="translate(168.265 790)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image8-point3">
+    <title>6 dB，图 8，接收 3，CLIP 差值 -0.0455879</title>
+  </path>
+  <path transform="translate(259.028 798)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image8-point4">
+    <title>6 dB，图 8，接收 4，CLIP 差值 -0.0023676</title>
+  </path>
+  <path transform="translate(250.126 806)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image8-point5">
+    <title>6 dB，图 8，五次均值，CLIP 差值 -0.0066067</title>
+  </path>
+  <text x="914" y="793" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">-0.00661</text>
+  <circle cx="350.709" cy="818" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image9-point0">
+    <title>6 dB，图 9，接收 0，CLIP 差值 +0.0412901</title>
+  </circle>
+  <rect x="264.729" y="822" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image9-point1">
+    <title>6 dB，图 9，接收 1，CLIP 差值 +0.0022519</title>
+  </rect>
+  <path transform="translate(459.219 834)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image9-point2">
+    <title>6 dB，图 9，接收 2，CLIP 差值 +0.0929616</title>
+  </path>
+  <path transform="translate(412.257 842)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image9-point3">
+    <title>6 dB，图 9，接收 3，CLIP 差值 +0.0705987</title>
+  </path>
+  <path transform="translate(485.836 850)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr6-image9-point4">
+    <title>6 dB，图 9，接收 4，CLIP 差值 +0.1056364</title>
+  </path>
+  <path transform="translate(395.35 858)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr6-image9-point5">
+    <title>6 dB，图 9，五次均值，CLIP 差值 +0.0625478</title>
+  </path>
+  <text x="914" y="845" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.06255</text>
+  <rect x="984" y="237" width="880" height="638" rx="10" fill="#F3F7F8" />
+  <text x="1004" y="282" font-size="32" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">8 dB</text>
+  <text x="1842" y="281" font-size="22" fill="#486273" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">五次均提高的图像    0 / 10</text>
+  <text x="1842" y="329" font-size="19" fill="#486273" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">均值</text>
+  <rect x="992" y="344" width="864" height="52" fill="#FFFFFF" />
+  <text x="1004" y="377" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 0</text>
+  <text x="1004" y="429" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 1</text>
+  <rect x="992" y="448" width="864" height="52" fill="#FFFFFF" />
+  <text x="1004" y="481" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 2</text>
+  <text x="1004" y="533" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 3</text>
+  <rect x="992" y="552" width="864" height="52" fill="#FFFFFF" />
+  <text x="1004" y="585" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 4</text>
+  <text x="1004" y="637" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 5</text>
+  <rect x="992" y="656" width="864" height="52" fill="#FFFFFF" />
+  <text x="1004" y="689" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 6</text>
+  <text x="1004" y="741" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 7</text>
+  <rect x="992" y="760" width="864" height="52" fill="#FFFFFF" />
+  <text x="1004" y="793" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 8</text>
+  <text x="1004" y="845" font-size="20" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">图 9</text>
+  <text x="1087.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">-0.05</text>
+  <line x1="1087.0" y1="344" x2="1087.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="1192.0" y="329" font-size="18" fill="#122C3C" font-weight="600" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0</text>
+  <line x1="1192.0" y1="344" x2="1192.0" y2="864" stroke="#53737E" stroke-width="2" />
+  <text x="1297.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.05</text>
+  <line x1="1297.0" y1="344" x2="1297.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="1402.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.1</text>
+  <line x1="1402.0" y1="344" x2="1402.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="1507.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.15</text>
+  <line x1="1507.0" y1="344" x2="1507.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="1612.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.2</text>
+  <line x1="1612.0" y1="344" x2="1612.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <text x="1717.0" y="329" font-size="18" fill="#486273" font-weight="400" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">0.25</text>
+  <line x1="1717.0" y1="344" x2="1717.0" y2="864" stroke="#D3E0E4" stroke-width="1" />
+  <circle cx="1290.09" cy="350" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image0-point0">
+    <title>8 dB，图 0，接收 0，CLIP 差值 +0.0467095</title>
+  </circle>
+  <rect x="1137.194" y="354" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image0-point1">
+    <title>8 dB，图 0，接收 1，CLIP 差值 -0.0241934</title>
+  </rect>
+  <path transform="translate(1364.248 366)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image0-point2">
+    <title>8 dB，图 0，接收 2，CLIP 差值 +0.0820228</title>
+  </path>
+  <path transform="translate(1348.25 374)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image0-point3">
+    <title>8 dB，图 0，接收 3，CLIP 差值 +0.0744049</title>
+  </path>
+  <path transform="translate(1201.849 382)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image0-point4">
+    <title>8 dB，图 0，接收 4，CLIP 差值 +0.0046900</title>
+  </path>
+  <path transform="translate(1269.126 390)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image0-point5">
+    <title>8 dB，图 0，五次均值，CLIP 差值 +0.0367268</title>
+  </path>
+  <text x="1842" y="377" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.03673</text>
+  <circle cx="1259.508" cy="402" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image1-point0">
+    <title>8 dB，图 1，接收 0，CLIP 差值 +0.0321465</title>
+  </circle>
+  <rect x="1212.932" y="406" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image1-point1">
+    <title>8 dB，图 1，接收 1，CLIP 差值 +0.0118724</title>
+  </rect>
+  <path transform="translate(1257.562 418)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image1-point2">
+    <title>8 dB，图 1，接收 2，CLIP 差值 +0.0312202</title>
+  </path>
+  <path transform="translate(1206.704 426)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image1-point3">
+    <title>8 dB，图 1，接收 3，CLIP 差值 +0.0070021</title>
+  </path>
+  <path transform="translate(1191.066 434)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image1-point4">
+    <title>8 dB，图 1，接收 4，CLIP 差值 -0.0004446</title>
+  </path>
+  <path transform="translate(1226.355 442)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image1-point5">
+    <title>8 dB，图 1，五次均值，CLIP 差值 +0.0163593</title>
+  </path>
+  <text x="1842" y="429" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.01636</text>
+  <circle cx="1185.721" cy="454" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image2-point0">
+    <title>8 dB，图 2，接收 0，CLIP 差值 -0.0029898</title>
+  </circle>
+  <rect x="1179.498" y="458" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image2-point1">
+    <title>8 dB，图 2，接收 1，CLIP 差值 -0.0040486</title>
+  </rect>
+  <path transform="translate(1241.821 470)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image2-point2">
+    <title>8 dB，图 2，接收 2，CLIP 差值 +0.0237242</title>
+  </path>
+  <path transform="translate(1183.045 478)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image2-point3">
+    <title>8 dB，图 2，接收 3，CLIP 差值 -0.0042641</title>
+  </path>
+  <path transform="translate(1195.675 486)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image2-point4">
+    <title>8 dB，图 2，接收 4，CLIP 差值 +0.0017499</title>
+  </path>
+  <path transform="translate(1197.952 494)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image2-point5">
+    <title>8 dB，图 2，五次均值，CLIP 差值 +0.0028343</title>
+  </path>
+  <text x="1842" y="481" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.00283</text>
+  <circle cx="1158.117" cy="506" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image3-point0">
+    <title>8 dB，图 3，接收 0，CLIP 差值 -0.0161346</title>
+  </circle>
+  <rect x="1208.026" y="510" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image3-point1">
+    <title>8 dB，图 3，接收 1，CLIP 差值 +0.0095360</title>
+  </rect>
+  <path transform="translate(1231.181 522)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image3-point2">
+    <title>8 dB，图 3，接收 2，CLIP 差值 +0.0186577</title>
+  </path>
+  <path transform="translate(1188.979 530)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image3-point3">
+    <title>8 dB，图 3，接收 3，CLIP 差值 -0.0014387</title>
+  </path>
+  <path transform="translate(1236.874 538)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image3-point4">
+    <title>8 dB，图 3，接收 4，CLIP 差值 +0.0213684</title>
+  </path>
+  <path transform="translate(1205.435 546)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image3-point5">
+    <title>8 dB，图 3，五次均值，CLIP 差值 +0.0063978</title>
+  </path>
+  <text x="1842" y="533" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.00640</text>
+  <circle cx="1220.655" cy="558" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image4-point0">
+    <title>8 dB，图 4，接收 0，CLIP 差值 +0.0136451</title>
+  </circle>
+  <rect x="1240.907" y="562" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image4-point1">
+    <title>8 dB，图 4，接收 1，CLIP 差值 +0.0251937</title>
+  </rect>
+  <path transform="translate(1261.417 574)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image4-point2">
+    <title>8 dB，图 4，接收 2，CLIP 差值 +0.0330556</title>
+  </path>
+  <path transform="translate(1325.722 582)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image4-point3">
+    <title>8 dB，图 4，接收 3，CLIP 差值 +0.0636770</title>
+  </path>
+  <path transform="translate(1174.77 590)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image4-point4">
+    <title>8 dB，图 4，接收 4，CLIP 差值 -0.0082049</title>
+  </path>
+  <path transform="translate(1245.494 598)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image4-point5">
+    <title>8 dB，图 4，五次均值，CLIP 差值 +0.0254733</title>
+  </path>
+  <text x="1842" y="585" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.02547</text>
+  <circle cx="1194.318" cy="610" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image5-point0">
+    <title>8 dB，图 5，接收 0，CLIP 差值 +0.0011040</title>
+  </circle>
+  <rect x="1127.268" y="614" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image5-point1">
+    <title>8 dB，图 5，接收 1，CLIP 差值 -0.0289201</title>
+  </rect>
+  <path transform="translate(1145.536 626)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image5-point2">
+    <title>8 dB，图 5，接收 2，CLIP 差值 -0.0221257</title>
+  </path>
+  <path transform="translate(1222.14 634)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image5-point3">
+    <title>8 dB，图 5，接收 3，CLIP 差值 +0.0143525</title>
+  </path>
+  <path transform="translate(1141.236 642)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image5-point4">
+    <title>8 dB，图 5，接收 4，CLIP 差值 -0.0241734</title>
+  </path>
+  <path transform="translate(1166.9 650)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image5-point5">
+    <title>8 dB，图 5，五次均值，CLIP 差值 -0.0119526</title>
+  </path>
+  <text x="1842" y="637" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">-0.01195</text>
+  <circle cx="1234.056" cy="662" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image6-point0">
+    <title>8 dB，图 6，接收 0，CLIP 差值 +0.0200268</title>
+  </circle>
+  <rect x="1186.386" y="666" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image6-point1">
+    <title>8 dB，图 6，接收 1，CLIP 差值 -0.0007686</title>
+  </rect>
+  <path transform="translate(1251.58 678)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image6-point2">
+    <title>8 dB，图 6，接收 2，CLIP 差值 +0.0283716</title>
+  </path>
+  <path transform="translate(1212.425 686)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image6-point3">
+    <title>8 dB，图 6，接收 3，CLIP 差值 +0.0097263</title>
+  </path>
+  <path transform="translate(1224.098 694)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image6-point4">
+    <title>8 dB，图 6，接收 4，CLIP 差值 +0.0152849</title>
+  </path>
+  <path transform="translate(1222.509 702)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image6-point5">
+    <title>8 dB，图 6，五次均值，CLIP 差值 +0.0145282</title>
+  </path>
+  <text x="1842" y="689" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.01453</text>
+  <circle cx="1242.794" cy="714" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image7-point0">
+    <title>8 dB，图 7，接收 0，CLIP 差值 +0.0241878</title>
+  </circle>
+  <rect x="1237.06" y="718" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image7-point1">
+    <title>8 dB，图 7，接收 1，CLIP 差值 +0.0233618</title>
+  </rect>
+  <path transform="translate(1100.119 730)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image7-point2">
+    <title>8 dB，图 7，接收 2，CLIP 差值 -0.0437531</title>
+  </path>
+  <path transform="translate(1262.405 738)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image7-point3">
+    <title>8 dB，图 7，接收 3，CLIP 差值 +0.0335261</title>
+  </path>
+  <path transform="translate(1229.572 746)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image7-point4">
+    <title>8 dB，图 7，接收 4，CLIP 差值 +0.0178915</title>
+  </path>
+  <path transform="translate(1215.19 754)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image7-point5">
+    <title>8 dB，图 7，五次均值，CLIP 差值 +0.0110428</title>
+  </path>
+  <text x="1842" y="741" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.01104</text>
+  <circle cx="1190.116" cy="766" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image8-point0">
+    <title>8 dB，图 8，接收 0，CLIP 差值 -0.0008971</title>
+  </circle>
+  <rect x="1196.008" y="770" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image8-point1">
+    <title>8 dB，图 8，接收 1，CLIP 差值 +0.0038135</title>
+  </rect>
+  <path transform="translate(1155.657 782)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image8-point2">
+    <title>8 dB，图 8，接收 2，CLIP 差值 -0.0173060</title>
+  </path>
+  <path transform="translate(1212.27 790)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image8-point3">
+    <title>8 dB，图 8，接收 3，CLIP 差值 +0.0096522</title>
+  </path>
+  <path transform="translate(1246.424 798)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image8-point4">
+    <title>8 dB，图 8，接收 4，CLIP 差值 +0.0259161</title>
+  </path>
+  <path transform="translate(1200.895 806)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image8-point5">
+    <title>8 dB，图 8，五次均值，CLIP 差值 +0.0042357</title>
+  </path>
+  <text x="1842" y="793" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.00424</text>
+  <circle cx="1189.983" cy="818" r="4.3" fill="#2469AA" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image9-point0">
+    <title>8 dB，图 9，接收 0，CLIP 差值 -0.0009604</title>
+  </circle>
+  <rect x="1201.638" y="822" width="8" height="8" fill="#BC5B13" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image9-point1">
+    <title>8 dB，图 9，接收 1，CLIP 差值 +0.0064941</title>
+  </rect>
+  <path transform="translate(1202.595 834)" d="M0 -5 L5 4 L-5 4 Z" fill="#7D4AA5" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image9-point2">
+    <title>8 dB，图 9，接收 2，CLIP 差值 +0.0050451</title>
+  </path>
+  <path transform="translate(1205.876 842)" d="M0 5 L5 -4 L-5 -4 Z" fill="#007F76" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image9-point3">
+    <title>8 dB，图 9，接收 3，CLIP 差值 +0.0066075</title>
+  </path>
+  <path transform="translate(1199.591 850)" d="M-5 -2 H-2 V-5 H2 V-2 H5 V2 H2 V5 H-2 V2 H-5 Z" fill="#B22D58" stroke="#FFFFFF" stroke-width="1" class="trial" id="snr8-image9-point4">
+    <title>8 dB，图 9，接收 4，CLIP 差值 +0.0036147</title>
+  </path>
+  <path transform="translate(1200.736 858)" d="M0 -5 L7 0 L0 5 L-7 0 Z" fill="#122C3C" stroke="#FFFFFF" stroke-width="1" class="average" id="snr8-image9-point5">
+    <title>8 dB，图 9，五次均值，CLIP 差值 +0.0041602</title>
+  </path>
+  <text x="1842" y="845" font-size="20" fill="#122C3C" font-weight="600" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.00416</text>
+  <text x="60" y="927" font-size="27" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">整体比较</text>
+  <text x="245" y="927" font-size="22" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">均值差与 95% 配对区间</text>
+  <text x="570" y="927" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6 dB</text>
+  <text x="1159" y="927" font-size="20" fill="#486273" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">提高图数</text>
+  <text x="1240" y="927" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">8 dB</text>
+  <text x="1829" y="927" font-size="20" fill="#486273" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">提高图数</text>
+  <line x1="60" y1="948" x2="1860" y2="948" stroke="#A4B8BE" stroke-width="2" />
+  <rect x="60" y="950" width="1800" height="56" fill="#ECF6F4" />
+  <text x="76" y="989" font-size="23" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">有类别 − 无类别</text>
+  <text x="570" y="989" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.07947</text>
+  <text x="725" y="989" font-size="23" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">[+0.05058, +0.10824]</text>
+  <text x="1159" y="989" font-size="22" fill="#122C3C" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">9 / 10</text>
+  <text x="1240" y="989" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.01098</text>
+  <text x="1395" y="989" font-size="23" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">[+0.00338, +0.01900]</text>
+  <text x="1829" y="989" font-size="22" fill="#122C3C" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">9 / 10</text>
+  <line x1="60" y1="1007" x2="1860" y2="1007" stroke="#D3E0E4" stroke-width="1" />
+  <text x="76" y="1047" font-size="23" fill="#122C3C" font-weight="500" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">有类别 − 直接解码</text>
+  <text x="570" y="1047" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.06428</text>
+  <text x="725" y="1047" font-size="23" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">[+0.04088, +0.08630]</text>
+  <text x="1159" y="1047" font-size="22" fill="#122C3C" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">9 / 10</text>
+  <text x="1240" y="1047" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">+0.00180</text>
+  <text x="1395" y="1047" font-size="23" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">[-0.00860, +0.01215]</text>
+  <text x="1829" y="1047" font-size="22" fill="#122C3C" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">6 / 10</text>
+  <line x1="60" y1="1065" x2="1860" y2="1065" stroke="#D3E0E4" stroke-width="1" />
+  <text x="76" y="1105" font-size="23" fill="#122C3C" font-weight="500" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">无类别 − 直接解码</text>
+  <text x="570" y="1105" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">-0.01519</text>
+  <text x="725" y="1105" font-size="23" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">[-0.03423, +0.00233]</text>
+  <text x="1159" y="1105" font-size="22" fill="#122C3C" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">3 / 10</text>
+  <text x="1240" y="1105" font-size="24" fill="#122C3C" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">-0.00918</text>
+  <text x="1395" y="1105" font-size="23" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">[-0.01533, -0.00309]</text>
+  <text x="1829" y="1105" font-size="22" fill="#122C3C" font-weight="500" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">2 / 10</text>
+  <line x1="60" y1="1123" x2="1860" y2="1123" stroke="#D3E0E4" stroke-width="1" />
+  <rect x="0" y="1150" width="1920" height="150" fill="#ECF2F4" />
+  <text x="60" y="1190" font-size="21" fill="#00695E" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">配对</text>
+  <text x="149" y="1190" font-size="21" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">每对共用接收记录、CRC 掩码和生成种子。每个接收点取三个种子的均值，再对五次接收求均值。直接解码沿用收到的 ID。</text>
+  <text x="60" y="1233" font-size="21" fill="#00695E" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">区间</text>
+  <text x="149" y="1233" font-size="21" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">以 10 张图为单位配对重采样 20,000 次，保留图内的全部接收、种子和信噪比。各区间未经多重比较校正。</text>
+  <text x="60" y="1276" font-size="21" fill="#00695E" font-weight="700" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">范围</text>
+  <text x="149" y="1276" font-size="21" fill="#486273" font-weight="400" text-anchor="start" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',Arial,sans-serif" style="font-variant-numeric:tabular-nums">提高图数按未舍入的逐图均值差统计。真实类别的传输成本尚未计入，结论仅适用于这组开发图。</text>
+</svg>

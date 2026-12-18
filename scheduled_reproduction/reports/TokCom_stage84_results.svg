@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1100" viewBox="0 0 1540 1100" role="img" aria-labelledby="title desc">
+<title id="title">40 张开发图的类别增益与残余 token 错误率</title>
+<desc id="desc">两档信噪比，左侧为按图配对的 CLIP 差值及分层区间，右侧为残余错误率。下方按类别给出每组四张图的平均类别增益。</desc>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0.00" y="0.00" width="1540.00" height="1100.00" rx="0" fill="#f4f7f5"/>
+<rect x="0.00" y="0.00" width="1540.00" height="155.00" rx="0" fill="#10373a"/>
+<text x="50.00" y="39.00" font-weight="600" text-anchor="start" font-size="18" fill="#b0e5d4">TokCom    /    40 张追加开发图    ·    10 类    ·    80 帧    ·    3 个生成种子</text>
+<text x="48.00" y="102.00" font-weight="700" text-anchor="start" font-size="38" fill="#ffffff">类别信息带来的语义增益与重建后的错误率</text>
+<rect x="1220.00" y="59.00" width="114.00" height="46.00" rx="23" fill="#f0f6ef"/>
+<circle cx="1243.00" cy="82.00" r="8" fill="#006d61" stroke="white" stroke-width="1.5"/>
+<text x="1261.00" y="89.00" font-weight="700" text-anchor="start" font-size="21" fill="#006d61">6 dB</text>
+<rect x="1355.00" y="59.00" width="114.00" height="46.00" rx="23" fill="#f0f6ef"/>
+<circle cx="1378.00" cy="82.00" r="8" fill="#ba4c25" stroke="white" stroke-width="1.5"/>
+<text x="1396.00" y="89.00" font-weight="700" text-anchor="start" font-size="21" fill="#ba4c25">8 dB</text>
+<rect x="36.00" y="182.00" width="827.00" height="572.00" rx="20" fill="white"/>
+<rect x="886.00" y="182.00" width="618.00" height="572.00" rx="20" fill="white"/>
+<text x="64.00" y="230.00" font-weight="700" text-anchor="start" font-size="26" fill="#132e36">CLIP 配对差值</text>
+<text x="64.00" y="264.00" font-weight="400" text-anchor="start" font-size="17" fill="#516b70">横线为逐项 95% 区间。差值大于零表示左侧条件的 CLIP 更高。</text>
+<text x="915.00" y="230.00" font-weight="700" text-anchor="start" font-size="26" fill="#132e36">残余 TER</text>
+<text x="915.00" y="264.00" font-weight="400" text-anchor="start" font-size="17" fill="#516b70">直接与发送 ID 逐位置比较，数值越低越好。</text>
+<rect x="48.00" y="321.00" width="802.00" height="70.00" rx="9" fill="#f7faf9"/>
+<rect x="899.00" y="321.00" width="593.00" height="70.00" rx="9" fill="#f7faf9"/>
+<rect x="48.00" y="477.00" width="802.00" height="70.00" rx="9" fill="#f7faf9"/>
+<rect x="899.00" y="477.00" width="593.00" height="70.00" rx="9" fill="#f7faf9"/>
+<rect x="48.00" y="633.00" width="802.00" height="70.00" rx="9" fill="#f7faf9"/>
+<rect x="899.00" y="633.00" width="593.00" height="70.00" rx="9" fill="#f7faf9"/>
+<path d="M282.00 317.00 L282.00 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="282.00" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">-0.08</text>
+<path d="M330.11 317.00 L330.11 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M378.22 317.00 L378.22 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="378.22" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">-0.04</text>
+<path d="M426.33 317.00 L426.33 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M474.44 317.00 L474.44 705.00" stroke="#70878a" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="474.44" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">0</text>
+<path d="M522.56 317.00 L522.56 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M570.67 317.00 L570.67 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="570.67" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">+0.04</text>
+<path d="M618.78 317.00 L618.78 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M666.89 317.00 L666.89 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="666.89" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">+0.08</text>
+<path d="M715.00 317.00 L715.00 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<path d="M1100.00 317.00 L1100.00 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="1100.00" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">0%</text>
+<path d="M1196.00 317.00 L1196.00 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="1196.00" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">20%</text>
+<path d="M1292.00 317.00 L1292.00 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="1292.00" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">40%</text>
+<path d="M1388.00 317.00 L1388.00 705.00" stroke="#d6e3e3" stroke-width="1" stroke-linecap="round" fill="none"/>
+<text x="1388.00" y="307.00" font-weight="400" text-anchor="middle" font-size="15" fill="#516b70">60%</text>
+<text x="64.00" y="362.00" font-weight="600" text-anchor="start" font-size="18" fill="#132e36">整包恢复中加入类别</text>
+<text x="915.00" y="362.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">直接解码</text>
+<path d="M581.74 343.00 L676.62 343.00" stroke="#006d61" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="628.27" cy="343.00" r="6.5" fill="#006d61" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="349.00" font-weight="600" text-anchor="end" font-size="18" fill="#006d61">+0.06395</text>
+<rect x="1100.00" y="336.00" width="75.19" height="14.00" rx="4" fill="#006d61"/>
+<text x="1478.00" y="349.00" font-weight="600" text-anchor="end" font-size="17" fill="#006d61">15.66%</text>
+<path d="M482.83 369.00 L520.32 369.00" stroke="#ba4c25" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="500.33" cy="369.00" r="6.5" fill="#ba4c25" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="375.00" font-weight="600" text-anchor="end" font-size="18" fill="#ba4c25">+0.01076</text>
+<rect x="1100.00" y="362.00" width="10.88" height="14.00" rx="4" fill="#ba4c25"/>
+<text x="1478.00" y="375.00" font-weight="600" text-anchor="end" font-size="17" fill="#ba4c25">2.27%</text>
+<text x="64.00" y="440.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">整包无类别 − 直接</text>
+<text x="915.00" y="440.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">整包，无类别</text>
+<path d="M293.40 421.00 L391.18 421.00" stroke="#006d61" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="342.94" cy="421.00" r="6.5" fill="#006d61" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="427.00" font-weight="600" text-anchor="end" font-size="18" fill="#006d61">-0.05467</text>
+<rect x="1100.00" y="414.00" width="273.17" height="14.00" rx="4" fill="#006d61"/>
+<text x="1478.00" y="427.00" font-weight="600" text-anchor="end" font-size="17" fill="#006d61">56.91%</text>
+<path d="M397.00 447.00 L446.84 447.00" stroke="#ba4c25" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="422.40" cy="447.00" r="6.5" fill="#ba4c25" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="453.00" font-weight="600" text-anchor="end" font-size="18" fill="#ba4c25">-0.02164</text>
+<rect x="1100.00" y="440.00" width="78.44" height="14.00" rx="4" fill="#ba4c25"/>
+<text x="1478.00" y="453.00" font-weight="600" text-anchor="end" font-size="17" fill="#ba4c25">16.34%</text>
+<text x="64.00" y="518.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">整包有类别 − 直接</text>
+<text x="915.00" y="518.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">整包，有类别</text>
+<path d="M452.08 499.00 L542.53 499.00" stroke="#006d61" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="496.77" cy="499.00" r="6.5" fill="#006d61" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="505.00" font-weight="600" text-anchor="end" font-size="18" fill="#006d61">+0.00928</text>
+<rect x="1100.00" y="492.00" width="272.27" height="14.00" rx="4" fill="#006d61"/>
+<text x="1478.00" y="505.00" font-weight="600" text-anchor="end" font-size="17" fill="#006d61">56.72%</text>
+<path d="M425.37 525.00 L470.49 525.00" stroke="#ba4c25" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="448.29" cy="525.00" r="6.5" fill="#ba4c25" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="531.00" font-weight="600" text-anchor="end" font-size="18" fill="#ba4c25">-0.01087</text>
+<rect x="1100.00" y="518.00" width="78.17" height="14.00" rx="4" fill="#ba4c25"/>
+<text x="1478.00" y="531.00" font-weight="600" text-anchor="end" font-size="17" fill="#ba4c25">16.29%</text>
+<text x="64.00" y="596.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">全票无类别 − 直接</text>
+<text x="915.00" y="596.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">全票，无类别</text>
+<path d="M460.87 577.00 L493.68 577.00" stroke="#006d61" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="477.66" cy="577.00" r="6.5" fill="#006d61" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="583.00" font-weight="600" text-anchor="end" font-size="18" fill="#006d61">+0.00134</text>
+<rect x="1100.00" y="570.00" width="79.08" height="14.00" rx="4" fill="#006d61"/>
+<text x="1478.00" y="583.00" font-weight="600" text-anchor="end" font-size="17" fill="#006d61">16.47%</text>
+<path d="M475.09 603.00 L485.82 603.00" stroke="#ba4c25" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="480.25" cy="603.00" r="6.5" fill="#ba4c25" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="609.00" font-weight="600" text-anchor="end" font-size="18" fill="#ba4c25">+0.00241</text>
+<rect x="1100.00" y="596.00" width="13.59" height="14.00" rx="4" fill="#ba4c25"/>
+<text x="1478.00" y="609.00" font-weight="600" text-anchor="end" font-size="17" fill="#ba4c25">2.83%</text>
+<text x="64.00" y="674.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">全票有类别 − 直接</text>
+<text x="915.00" y="674.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">全票，有类别</text>
+<path d="M477.81 655.00 L505.08 655.00" stroke="#006d61" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="490.77" cy="655.00" r="6.5" fill="#006d61" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="661.00" font-weight="600" text-anchor="end" font-size="18" fill="#006d61">+0.00679</text>
+<rect x="1100.00" y="648.00" width="79.08" height="14.00" rx="4" fill="#006d61"/>
+<text x="1478.00" y="661.00" font-weight="600" text-anchor="end" font-size="17" fill="#006d61">16.47%</text>
+<path d="M474.75 681.00 L482.57 681.00" stroke="#ba4c25" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="478.67" cy="681.00" r="6.5" fill="#ba4c25" stroke="white" stroke-width="1.5"/>
+<text x="832.00" y="687.00" font-weight="600" text-anchor="end" font-size="18" fill="#ba4c25">+0.00176</text>
+<rect x="1100.00" y="674.00" width="13.50" height="14.00" rx="4" fill="#ba4c25"/>
+<text x="1478.00" y="687.00" font-weight="600" text-anchor="end" font-size="17" fill="#ba4c25">2.81%</text>
+<text x="64.00" y="735.00" font-weight="400" text-anchor="start" font-size="16" fill="#516b70">首行为提供真实类别减去关闭类别。其余四行均采用直接解码作基线。</text>
+<text x="915.00" y="735.00" font-weight="400" text-anchor="start" font-size="16" fill="#516b70">三个生成种子共享一条接收记录。</text>
+<rect x="36.00" y="780.00" width="1468.00" height="222.00" rx="20" fill="white"/>
+<text x="64.00" y="822.00" font-weight="700" text-anchor="start" font-size="24" fill="#132e36">各类别的 CLIP 增益</text>
+<text x="393.00" y="822.00" font-weight="400" text-anchor="start" font-size="17" fill="#516b70">每格为四张图的整包恢复均值之差，有类别减无类别，列号为开发集类别编号。</text>
+<text x="245.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">00</text>
+<text x="65.00" y="904.00" font-weight="700" text-anchor="start" font-size="20" fill="#006d61">6 dB</text>
+<rect x="184.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="244.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.2171</text>
+<text x="65.00" y="959.00" font-weight="700" text-anchor="start" font-size="20" fill="#ba4c25">8 dB</text>
+<rect x="184.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="244.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0437</text>
+<text x="375.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">01</text>
+<rect x="314.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="374.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0500</text>
+<rect x="314.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="374.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0088</text>
+<text x="505.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">02</text>
+<rect x="444.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="504.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0331</text>
+<rect x="444.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="504.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0025</text>
+<text x="635.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">03</text>
+<rect x="574.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="634.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0314</text>
+<rect x="574.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="634.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0028</text>
+<text x="765.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">04</text>
+<rect x="704.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="764.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0419</text>
+<rect x="704.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="764.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0199</text>
+<text x="895.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">05</text>
+<rect x="834.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="894.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0445</text>
+<rect x="834.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="894.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0047</text>
+<text x="1025.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">06</text>
+<rect x="964.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="1024.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0872</text>
+<rect x="964.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="1024.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0004</text>
+<text x="1155.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">07</text>
+<rect x="1094.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#f9e6de"/>
+<text x="1154.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#893f26">-0.0038</text>
+<rect x="1094.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="1154.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0084</text>
+<text x="1285.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">08</text>
+<rect x="1224.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="1284.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0886</text>
+<rect x="1224.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="1284.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0047</text>
+<text x="1415.00" y="860.00" font-weight="500" text-anchor="middle" font-size="16" fill="#516b70">09</text>
+<rect x="1354.00" y="874.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="1414.50" y="902.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0493</text>
+<rect x="1354.00" y="929.00" width="121.00" height="43.00" rx="6" fill="#dff1e9"/>
+<text x="1414.50" y="957.00" font-weight="600" text-anchor="middle" font-size="18" fill="#105c52">+0.0117</text>
+<text x="48.00" y="1043.00" font-weight="400" text-anchor="start" font-size="18" fill="#132e36">按类别有放回抽样 20,000 次，每类固定 4 张图。全票仅在三个生成 ID 相同时替换，其他位置保留接收 ID。</text>
+<text x="48.00" y="1076.00" font-weight="400" text-anchor="start" font-size="17" fill="#516b70">每图每档仅一次接收。真实类别的传输成本未计入。结果限于 Imagenette 开发划分，未用于估计独立测试集表现。</text>
+</g></svg>

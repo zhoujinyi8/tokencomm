@@ -1,0 +1,45 @@
+{
+  "stage": 70,
+  "scope": "Post-hoc receiver diagnostic on the locked ten-image development traces.",
+  "code": {
+    "stage70_crc_admission.py": "968ac8ba8d6a28075399b9aa157f4b43f07a12473877767dcf51db81c5f80de2",
+    "cheng_endpoint_policy.py": "407a39cbda9e1e542622592f21dd68aa303fb9bcf5fe6b3a4711c9318365029e",
+    "cheng_byte_transport.py": "a6942c03ba5de217a47a197dae92ace1142e0ca249f101485fc3caa418d06630",
+    "cheng_stream_container.py": "8a5ebdbe708e3c1d299d1affcb5cafe04b9c0904e5b09ce998ffec8491f2bfbe"
+  },
+  "sources": {
+    "stage70_header_manifest.json": "6404485ee0d2325630aa63058b9fbcd6a5cfd9b4b8c8270e16f531d8de2abff6",
+    "stage70_header_audit.json": "dbc970ede3d008aff7d44eaa9540936b136e81e5e952f7fd14a2c2959c5f0d1e",
+    "stage70_header_plan.json": "f8b641fbf9aaf1483c77820fe8b80c05bef82e44bf01e40f49c07ed75d403bb5",
+    "stage67_replication_audit.json": "983e6bd8280e80d597bd979514c5a66538eb20aacea15bc01dbbc02e628a6386",
+    "stage67_endpoint_plan.json": "20ace1687f40bd66836ffa562ec0f5a802c685cfcf99c51f49468e9d88c35699",
+    "stage66_transport_plan.json": "ea772f966d429357627a759eff947c550a74b16962cbe5178462dde79a6267ec"
+  },
+  "modes": [
+    "single",
+    "header",
+    "header_z",
+    "header_front",
+    "full_crc"
+  ],
+  "full_crc_per_packet_caps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "admission": "At the end of the specified policy, require every submitted packet to have receiver-valid CRC and the received CH65 geometry to pass. Never use sender truth to choose packets, request retries or decide admission.",
+  "accounting": "Each complete frame incurs all scheduled transmissions, including packets after a failed one. Each protected attempt gets one logical feedback event. Full-CRC cap=1 charges logical event per packet while single-pass charges none. No reverse-channel airtime or early abort credit.",
+  "classification": "Exact means unpadded container bytes equal the sent container. Count both erroneous admissions and exact rejections. No decoder calls, no inference that admission proves image correctness.",
+  "replay_test": "Apply the single-pass rule to the stage67 paired rows. Count changed statuses, changed finite pixel hashes, and both clean controls separately.",
+  "denominator": "Fifty frames in each of six SNR groups, each with ten images and five trials. Report all fixed caps without selecting an optimal cap.",
+  "new_channel_simulations": 0,
+  "new_native_decodes": 0,
+  "paper_baseline_ready": false
+}

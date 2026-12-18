@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-11-29T11:39:46.193872+00:00",
+  "expected_checkpoint_sha256": "9d06fe8d363b12b18916997469a3076858cab1c73a5d9e7edf00e9107d90c2d7",
+  "original_path_exists": false,
+  "recycle_metadata_examined": 8,
+  "access_errors": 0,
+  "relevant_matches": [],
+  "matching_payloads": 0,
+  "recovery_writes_performed": false
+}

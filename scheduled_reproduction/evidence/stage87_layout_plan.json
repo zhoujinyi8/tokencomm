@@ -1,0 +1,27 @@
+{
+  "scope": "Exploratory 2x2 channel-only sensitivity analysis independent of the frozen Stage 87 neural comparison. No additional labels, training, model seeds, or regenerated test data.",
+  "created_utc": "2026-12-18 01:56:39 UTC",
+  "source": "liqiao19/TokenCom_Code@0422ed32dcde3347e0bb6697f343f7a9ff7b3214 TokCom_Demo.ipynb cell index 10",
+  "notebook_sha256": "47e2cd9aed662c3016817e9de21737513eab46480eab6f8dc7518bea2a678925",
+  "images": 40,
+  "trials": [
+    1,
+    2,
+    3,
+    4,
+    0
+  ],
+  "snr_db": [
+    6,
+    8
+  ],
+  "layouts": [
+    "shuffled_padded",
+    "fixed_padded",
+    "shuffled_continuous",
+    "fixed_continuous"
+  ],
+  "common_noise": "Keep stage 84/85 per-reception AWGN. Flatten the 64 x 26 noise samples in row-major order and use the first 1632 for continuous and all 1664 for padded. Pair random draws, not bit or symbol identities. Hold nominal SNR per symbol fixed. No energy or throughput normalization.",
+  "treatment": "Fixed stride packet k uses k, k+64, k+128, k+192. Shuffled inserts the stage 84/85 PCG64 permutation before the stride. Each packet yields 102 coded bits via CRC11 and rate-1/2 convolution. Padded appends two zeros to each packet. Continuous concatenates the 64 coded words before 16-QAM. Both demap and split LLRs before independent Viterbi decoding.",
+  "evaluation": "Compare received TER, BER over 2560 payload bits, damaged packets, empty CRC flags and missed damaged packets. Average four additional draws within each image, then weight images equally. Report paired TER differences (percentage points) with unadjusted 95% stratified intervals using Stage 87 resampling. Trial zero kept apart. No image-quality prediction."
+}

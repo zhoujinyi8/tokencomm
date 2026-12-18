@@ -1,0 +1,15 @@
+{
+  "all_checks_passed": true,
+  "script_sha256": "3e54bb095a2bfb5926f15da3297420a89eb2318e4377d38533887b0765bdf755",
+  "plan_sha256": "f9712826bf218ee02a2cb2dabc22f41ee27c684cb6d56ecf25f5b051044b5779",
+  "ledger_sha256": "ef670e1c8ea99c5c9628cb8ec5eb1cad48784be590c328c7017d8e3950ccf43e",
+  "summary_sha256": "252fc928ae82d9229d9662d9847af3dab30bd97cc46ce29d8d3ad1410011ab7e",
+  "frames_verified": 300,
+  "header_correct_frames": 300,
+  "all_frames_parseable": true,
+  "no_new_phy": true,
+  "no_new_image_inference": true,
+  "feedback_airtime_included": false,
+  "quality_equivalence_established": false,
+  "paper_baseline_ready": false
+}

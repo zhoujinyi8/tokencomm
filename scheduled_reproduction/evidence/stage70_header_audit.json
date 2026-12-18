@@ -1,0 +1,17 @@
+{
+  "stage": 70,
+  "all_checks_passed": true,
+  "script_sha256": "448b1299f0387342fe5dab24dd6e3315a1bc94b885b14f85b4921041127a9cde",
+  "plan_sha256": "f8b641fbf9aaf1483c77820fe8b80c05bef82e44bf01e40f49c07ed75d403bb5",
+  "manifest_sha256": "6404485ee0d2325630aa63058b9fbcd6a5cfd9b4b8c8270e16f531d8de2abff6",
+  "summary_sha256": "c4d9e9bee593966b0b279ca70f5d4c1475a018ab69d31a1901b2f9005b7d6929",
+  "frames_verified": 300,
+  "policy_frame_pairs_verified": 1500,
+  "received_files_verified": 900,
+  "full_groups_verified": 6,
+  "independent_scalar_packet_reassembly": true,
+  "new_native_decodes": 0,
+  "no_new_phy": true,
+  "equal_feedback_airtime_established": false,
+  "paper_baseline_ready": false
+}

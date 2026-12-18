@@ -1,0 +1,44 @@
+{
+  "stage": 70,
+  "scope": "Paired trace replay on ten prior development images, five trials at each of six SNRs.",
+  "sources": {
+    "stage66_transport_audit.json": "f2858a71db1b2add83e8cbb31956d3fb6da80ea7da97e662e0ee155d3ba29fdf",
+    "stage66_transport_plan.json": "ea772f966d429357627a759eff947c550a74b16962cbe5178462dde79a6267ec",
+    "stage67_endpoint_plan.json": "20ace1687f40bd66836ffa562ec0f5a802c685cfcf99c51f49468e9d88c35699",
+    "stage67_header_arq_ledger.json": "ef670e1c8ea99c5c9628cb8ec5eb1cad48784be590c328c7017d8e3950ccf43e",
+    "stage67_header_arq_summary.json": "252fc928ae82d9229d9662d9847af3dab30bd97cc46ce29d8d3ad1410011ab7e",
+    "stage67_header_arq_audit.json": "0f5a28d7746ac85b2a648a3a2e58f629c95025b4e280972bd8be5e7656d8c241",
+    "stage67_header_arq_plan.json": "f9712826bf218ee02a2cb2dabc22f41ee27c684cb6d56ecf25f5b051044b5779"
+  },
+  "code": {
+    "replay_stage70_headers.py": "7098b939a8839738a43eaee03e89ab752559375bfb193d5f92e9d011f2d5c4fc",
+    "cheng_byte_transport.py": "a6942c03ba5de217a47a197dae92ace1142e0ca249f101485fc3caa418d06630",
+    "cheng_stream_container.py": "8a5ebdbe708e3c1d299d1affcb5cafe04b9c0904e5b09ce998ffec8491f2bfbe",
+    "cheng_endpoint_policy.py": "407a39cbda9e1e542622592f21dd68aa303fb9bcf5fe6b3a4711c9318365029e"
+  },
+  "snr_db": [
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    9.0
+  ],
+  "num_cases": 300,
+  "policies": [
+    "single",
+    "header",
+    "header_z",
+    "header_front",
+    "full_crc"
+  ],
+  "header_rule": "Packets 0..6 cover 34 CH65 bytes and the first y byte. Stop on first valid receiver CRC, capped at 32.",
+  "additional_rules": "Using received header lengths after header ARQ, protect all remaining packets touching z or the same number of leading body packets. If header gate fails, keep header-only. Remaining packets are single pass. Single and full CRC are reference policies.",
+  "cost": "26 forward 16-QAM symbols per 40-bit packet attempt. Each protected attempt has one logical feedback event. Reverse airtime and control overhead unknown.",
+  "measurements": "Compare header, y and z bytes only after decisions. Payload BER pools erroneous bits over unpadded y+z bits. Split by sender boundaries even on parser failures. No failed frame is discarded.",
+  "limitations": "The length of the unpadded container and checkpoint identity are externally shared. Equal protected packet counts do not force equal airtime. No claims of image quality, paper resource matching or independent test-set generalization.",
+  "feedback_airtime_included": false,
+  "no_new_phy": true,
+  "no_model_inference": true,
+  "paper_baseline_ready": false
+}
