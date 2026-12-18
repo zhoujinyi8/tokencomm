@@ -331,3 +331,26 @@ jobs:
         for file in TokCom_stage87_n1_seeds.{md,csv}; do
           cmp "$R/$file" "../../../reports/$file"
         done
+    - name: Verify 480 offline TokCom pairs on 40 development images
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/stage87_n2"
+        mkdir -p "$R"
+        E="../../../evidence"
+        python verify_stage87_pairs.py --evidence "$E" --trial 1
+        python verify_stage87_pairs.py --evidence "$E" --trial 2
+        python analyze_stage87.py --evidence "$E" --through 2 --out "$R"
+        python plot_stage87.py --evidence "$E" --through 2 --out "$R"
+        python report_stage87_direct.py --evidence "$E" --through 2 --out "$R"
+        python verify_stage87_csv.py --reports "$R" --through 2 --evidence "$E" --previous-csv ../../../reports/stage87_i10/TokCom_stage87_n1_pairs.csv --previous-csv ../../../reports/stage87_i30/TokCom_stage87_n1_pairs.csv --previous-csv ../../../reports/TokCom_stage87_n1_pairs.csv
+        for file in TokCom_stage87_n2_results.md TokCom_stage87_n2_results.svg TokCom_stage87_n2_pairs.csv TokCom_stage87_n2_direct.md; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
+    - name: Rebuild paired seed diagnostics for 160 frames
+      working-directory: scheduled_reproduction/experiment/tokencom_inspect/tokencom_reproduction
+      run: |
+        R="$RUNNER_TEMP/seed87n2"
+        python report_stage87_seeds.py --through 2 --reports ../../../reports --evidence ../../../evidence --out "$R"
+        for file in TokCom_stage87_n2_seeds.{md,csv}; do
+          cmp "$R/$file" "../../../reports/$file"
+        done
